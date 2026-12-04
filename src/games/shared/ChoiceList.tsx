@@ -44,7 +44,7 @@ export function ChoiceList({
             type="button"
             disabled={locked}
             onClick={() => onSelect(option)}
-            className={`press flex min-h-14 items-center gap-3 rounded-2xl border-2 px-4 py-3 text-left text-lg font-bold disabled:cursor-default ${tone}`}
+            className={`press flex min-h-14 items-center gap-3 rounded-2xl border-2 px-4 py-3 text-start text-lg font-bold disabled:cursor-default ${tone}`}
           >
             <span
               aria-hidden="true"

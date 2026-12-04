@@ -11,7 +11,7 @@ interface Props<T extends string> {
 export function ChoiceCards<T extends string>({ label, value, options, onChange }: Props<T>) {
   const name = useId();
   return (
-    <fieldset className="flex flex-col gap-2 text-left">
+    <fieldset className="flex flex-col gap-2 text-start">
       <legend className="sr-only">{label}</legend>
       {options.map((o) => {
         const selected = value === o.value;

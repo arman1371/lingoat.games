@@ -181,6 +181,14 @@ Word photos come from [Pixabay](https://pixabay.com) and are free to use under t
 listed in the app (Profile → Image credits) and in
 [`src/content/images/manifest.json`](src/content/images/manifest.json). How they are fetched: [docs/images.md](docs/images.md).
 
+### Fonts
+
+The app is set in [Fredoka](https://github.com/hafontia/Fredoka-One), [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans)
+and [Vazirmatn](https://github.com/rastikerdar/vazirmatn) (Persian), self-hosted through Fontsource. All three are under the
+[SIL Open Font License 1.1](https://openfontlicense.org); the licence texts are in
+[`public/licenses/fonts/`](public/licenses/fonts) and linked from Profile → Image credits.
+A new font needs its licence file and an entry in `src/lib/fonts.ts` (a test enforces this).
+
 ## License
 
 No license has been chosen yet, so all rights are reserved by the author for now. Please open an issue if

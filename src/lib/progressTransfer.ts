@@ -66,13 +66,16 @@ const transferSchema = z.object({
   progress: progressByLanguageSchema,
 });
 
+/** The app language is a per-device choice, so it does not travel with the file. */
+export type TransferSettings = Omit<SettingsData, 'uiLang'>;
+
 export interface TransferFile {
   format: typeof TRANSFER_FORMAT;
   schemaVersion: number;
   appVersion?: string;
   /** ISO timestamp. */
   exportedAt: string;
-  settings: SettingsData;
+  settings: TransferSettings;
   /** Only the languages the file knows about; importing leaves the others alone. */
   progress: ProgressByLanguage;
 }
@@ -85,7 +88,7 @@ export type ImportErrorCode =
 export type ParseResult = { ok: true; file: TransferFile } | { ok: false; error: ImportErrorCode };
 
 export function buildExport(
-  settings: SettingsData,
+  settings: TransferSettings,
   progress: ProgressByLanguage,
   options: { appVersion?: string; now?: Date } = {},
 ): TransferFile {

@@ -14,7 +14,9 @@ interface Props extends Omit<SVGProps<SVGSVGElement>, 'name'> {
 }
 
 /** Line icon from the design system. Decorative unless a `title` is passed. */
-export function Icon({ name, size = 24, filled = false, title, ...rest }: Props) {
+export function Icon({ name, size = 24, filled = false, title, className, ...rest }: Props) {
+  // arrows point along the reading direction, so they mirror in right-to-left languages
+  const flip = /^(chevron|arrow)-(left|right)$/.test(name) ? 'rtl:-scale-x-100' : '';
   return (
     <svg
       viewBox="0 0 24 24"
@@ -28,6 +30,7 @@ export function Icon({ name, size = 24, filled = false, title, ...rest }: Props)
       aria-hidden={title ? undefined : true}
       role={title ? 'img' : undefined}
       focusable="false"
+      className={[className, flip].filter(Boolean).join(' ') || undefined}
       {...rest}
     >
       {title ? <title>{title}</title> : null}

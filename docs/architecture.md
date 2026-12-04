@@ -116,6 +116,23 @@ Full grammar topics live in `src/content/grammar/` (data, zod-validated) and are
 `GrammarLesson` renders the lesson page (`/library/grammar/:topicId`, listed on the Grammar tab of the Library) and the sheet that opens from a wrong-answer
 hint. See `docs/adding-content.md` (Grammar lessons) and `docs/grammar-sources.md`.
 
+## UI languages
+
+The app's own text (menus, buttons, feedback) is separate from the language being learned. `src/i18n/langs.ts` is the
+registry (`UI_LANGS`: label, direction, number/date locale, dictionary); today `en` and `fa` (Persian, right-to-left).
+`t()` reads the current language from the settings store (`uiLang`, first visit follows `navigator.language`), falls
+back to English for a missing string, and the shell remounts when the language changes. `useApplySettings` sets
+`<html lang dir>`. `uiLang` is a per-device choice and is not part of the export file.
+
+To add a language: copy `src/i18n/en.ts` to `<id>.ts` typed `DeepStrings<Strings>` (a missing key is a type error),
+add one line to `UI_LANGS`, and if the script is not Latin add its font (Fontsource) to the stacks in `src/index.css`,
+a licence file in `public/licenses/fonts/` and an entry in `src/lib/fonts.ts`. `src/i18n/index.test.ts` checks every
+dictionary is complete with matching `{placeholders}`.
+
+Write layout with logical Tailwind classes (`ms-`/`me-`/`ps-`/`pe-`/`start-`/`end-`/`text-start`), not `ml-`/`pr-`/
+`left-`/`text-left`, so right-to-left works. Keep physical classes only for safe-area insets. Arrow icons mirror
+themselves (`Icon`). German and French text stays left-to-right (`:lang(de)`/`:lang(fr)` in `index.css`).
+
 ## Tags and filters
 
 `src/content/tags.ts` is the single vocabulary (skill / topic / grammar). Filter facets: level, unit, skill,

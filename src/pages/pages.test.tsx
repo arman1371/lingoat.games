@@ -663,6 +663,18 @@ describe('Settings', () => {
     expect(useSettingsStore.getState().sounds).toBe(false);
   });
 
+  it('switches the app to Persian (right-to-left) and back, leaving the learning language alone', async () => {
+    const { user } = renderApp('/settings');
+    await user.click(await screen.findByLabelText('فارسی'));
+    expect(useSettingsStore.getState().uiLang).toBe('fa');
+    expect(await screen.findByRole('heading', { name: 'تنظیمات' })).toBeInTheDocument();
+    await waitFor(() => expect(document.documentElement).toHaveAttribute('dir', 'rtl'));
+    expect(document.documentElement).toHaveAttribute('lang', 'fa');
+    await user.click(screen.getByLabelText('English'));
+    expect(await screen.findByRole('heading', { name: 'Settings' })).toBeInTheDocument();
+    expect(document.documentElement).toHaveAttribute('dir', 'ltr');
+  });
+
   it('links to the GitHub repo in a new tab without leaking the opener', async () => {
     renderApp('/settings');
     const link = await screen.findByRole('link', { name: /Star Lingoat on GitHub/ });
@@ -716,6 +728,8 @@ describe('Export and import', () => {
     const parsed = parseImport(await blob!.text());
     expect(parsed.ok && parsed.file.progress.de?.xp).toBe(useProgressStore.getState().xp);
     expect(parsed.ok && parsed.file.settings.theme).toBe('dark');
+    // the app language is a per-device choice, so it stays out of the file
+    expect(JSON.parse(await blob!.text()).settings).not.toHaveProperty('uiLang');
     expect(await screen.findByText('Progress file saved.')).toBeInTheDocument();
     click.mockRestore();
   });

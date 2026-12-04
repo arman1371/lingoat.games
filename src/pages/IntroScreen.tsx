@@ -75,13 +75,13 @@ export function IntroScreen({
             </Pill>
             <Pill icon="timer">{t('play.minutes', { n: estMinutes })}</Pill>
             {bestStars && !review ? (
-              <li className="inline-flex min-h-9 items-center gap-2 rounded-full bg-xp-soft pl-3 pr-2 text-sm font-bold text-on-xp-soft">
+              <li className="inline-flex min-h-9 items-center gap-2 rounded-full bg-xp-soft ps-3 pe-2 text-sm font-bold text-on-xp-soft">
                 {t('play.best')}
                 <Stars count={bestStars} size="sm" />
               </li>
             ) : null}
           </ul>
-          <div className="flex items-start gap-3 rounded-2xl border-2 border-line bg-surface-2 p-3 text-left">
+          <div className="flex items-start gap-3 rounded-2xl border-2 border-line bg-surface-2 p-3 text-start">
             <span
               aria-hidden="true"
               className="grid size-10 shrink-0 place-items-center rounded-xl bg-info-soft text-info"

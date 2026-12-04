@@ -8,6 +8,7 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import { StatPill } from '@/components/ui/StatPill';
 import { StatePanel } from '@/components/ui/StatePanel';
 import { t } from '@/i18n';
+import { useSettingsStore } from '@/store/settingsStore';
 import { dayNumber } from '@/lib/srs';
 import { getLanguage, type LanguageId } from '@/content/languages';
 import { levelsOf } from '@/content/levels';
@@ -83,7 +84,7 @@ function MainNav({ mistakeCount }: { mistakeCount: number }) {
               {t(n.label)}
               {n.to === '/review' && mistakeCount > 0 ? (
                 <span
-                  className="absolute right-[calc(50%-1.75rem)] top-1 min-w-5 rounded-full bg-danger px-1.5 text-center text-[11px] leading-5 text-on-primary md:static md:ml-auto"
+                  className="absolute end-[calc(50%-1.75rem)] top-1 min-w-5 rounded-full bg-danger px-1.5 text-center text-[11px] leading-5 text-on-primary md:static md:ms-auto"
                   aria-label={`${mistakeCount} items to review`}
                 >
                   {mistakeCount}
@@ -138,12 +139,12 @@ function Shell() {
     >
       <a
         href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:rounded-xl focus:bg-primary focus:px-4 focus:py-2 focus:text-on-primary"
+        className="sr-only focus:not-sr-only focus:fixed focus:start-2 focus:top-2 focus:z-50 focus:rounded-xl focus:bg-primary focus:px-4 focus:py-2 focus:text-on-primary"
       >
-        Skip to content
+        {t('common.skipToContent')}
       </a>
       {!playing ? (
-        <div className="md:sticky md:top-0 md:flex md:h-dvh md:flex-col md:gap-6 md:border-r-2 md:border-line md:bg-surface md:px-4 md:py-6">
+        <div className="md:sticky md:top-0 md:flex md:h-dvh md:flex-col md:gap-6 md:border-e-2 md:border-line md:bg-surface md:px-4 md:py-6">
           <Link to="/" className="hidden px-2 md:inline-flex">
             <Logo />
           </Link>
@@ -160,7 +161,7 @@ function Shell() {
               <Link to="/" className="inline-flex md:hidden">
                 <Logo />
               </Link>
-              <div className="ml-auto flex items-center gap-2 md:ml-0">
+              <div className="ms-auto flex items-center gap-2 md:ms-0">
                 <StatPill
                   icon="flame"
                   tone="streak"
@@ -200,10 +201,12 @@ function Shell() {
 export function AppLayout({ language }: { language: LanguageId }) {
   // speech is a module-level voice setting, so it must follow the language before any game renders
   setSpeechLanguage(getLanguage(language).bcp47);
+  const uiLang = useSettingsStore((s) => s.uiLang);
   return (
     <LanguageContext.Provider value={language}>
       <ContentProvider levels={levelsOf(language)}>
-        <Shell />
+        {/* t() reads the UI language outside React, so remount the shell to re-render every string */}
+        <Shell key={uiLang} />
       </ContentProvider>
     </LanguageContext.Provider>
   );

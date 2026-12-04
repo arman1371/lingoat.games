@@ -16,7 +16,7 @@ export function GrammarRow({ topicId, title, detail, className = '' }: Props) {
     <Link
       to={grammarUrl(topicId)}
       data-testid={`grammar-${topicId}`}
-      className={`press flex items-center gap-3 rounded-2xl border-2 border-line bg-surface py-2.5 pl-4 pr-3 text-ink shadow-[0_3px_0_var(--border)] ${className}`}
+      className={`press flex items-center gap-3 rounded-2xl border-2 border-line bg-surface py-2.5 ps-4 pe-3 text-ink shadow-[0_3px_0_var(--border)] ${className}`}
     >
       <span className="flex min-w-0 flex-1 flex-col">
         <span className="font-extrabold">{title}</span>

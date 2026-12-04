@@ -51,7 +51,7 @@ export function ResultScreen({
         <p className="text-balance text-muted">{t(`result.tier${outcome.stars}`)}</p>
       </div>
       <Stars count={outcome.stars} size="lg" animate />
-      <ul className="anim-rise w-full divide-y-2 divide-line overflow-hidden rounded-(--radius-lg) border-2 border-line bg-surface text-left shadow-[0_4px_0_var(--edge)]">
+      <ul className="anim-rise w-full divide-y-2 divide-line overflow-hidden rounded-(--radius-lg) border-2 border-line bg-surface text-start shadow-[0_4px_0_var(--edge)]">
         <li className="flex items-center gap-3 p-2">
           <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-xp-soft text-on-xp-soft">
             <Icon name="zap" size={24} />
@@ -87,7 +87,7 @@ export function ResultScreen({
         <Link
           to="/review"
           data-testid="mistakes-note"
-          className="flex w-full items-center gap-3 rounded-2xl bg-warning-soft px-3 py-2 text-left font-medium text-on-warning-soft hover:bg-warning-soft-border"
+          className="flex w-full items-center gap-3 rounded-2xl bg-warning-soft px-3 py-2 text-start font-medium text-on-warning-soft hover:bg-warning-soft-border"
         >
           <span className="flex-1">
             {t(mistakes === 1 ? 'result.mistakesOne' : 'result.mistakesMany', { n: mistakes })}

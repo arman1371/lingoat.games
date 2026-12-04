@@ -184,7 +184,7 @@ function ReportDialog({
               value={type}
               onChange={(e) => setType(e.target.value as ReportType | '')}
               data-testid="report-type"
-              className="min-h-12 w-full appearance-none rounded-xl border-2 border-line-strong bg-surface pr-11 pl-4 text-base text-ink"
+              className="min-h-12 w-full appearance-none rounded-xl border-2 border-line-strong bg-surface pe-11 ps-4 text-base text-ink"
             >
               <option value="">{t('report.typePlaceholder')}</option>
               {REPORT_TYPES.map((id) => (
@@ -196,7 +196,7 @@ function ReportDialog({
             <Icon
               name="chevron-down"
               size={20}
-              className="pointer-events-none absolute top-1/2 right-4 -translate-y-1/2 text-muted"
+              className="pointer-events-none absolute top-1/2 end-4 -translate-y-1/2 text-muted"
             />
           </div>
         </div>

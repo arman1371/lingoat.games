@@ -15,6 +15,7 @@ export const en = {
     check: 'Check',
     continue: 'Continue',
     tryAgain: 'Try again',
+    skipToContent: 'Skip to content',
     skip: 'Skip',
     close: 'Close',
     start: 'Start',
@@ -132,6 +133,10 @@ export const en = {
     opens: '(opens Pixabay in a new tab)',
     more: 'Show more',
     back: 'Back to profile',
+    fontsTitle: 'Fonts',
+    fontsIntro:
+      'The app is set in these open fonts, used under the SIL Open Font License 1.1. Tap a font to read its licence.',
+    fontLicence: '{name}: licence (opens in a new tab)',
   },
   legal: {
     imprint: 'Imprint',
@@ -170,6 +175,7 @@ export const en = {
   },
   settings: {
     title: 'Settings',
+    uiLanguage: 'App language',
     theme: 'Theme',
     motion: 'Animations',
     sounds: 'Sound effects',
@@ -283,3 +289,6 @@ export const en = {
 } as const;
 
 export type Strings = typeof en;
+
+/** Same shape as a dictionary, with plain strings: what every other language must provide. */
+export type DeepStrings<T> = { [K in keyof T]: T[K] extends string ? string : DeepStrings<T[K]> };

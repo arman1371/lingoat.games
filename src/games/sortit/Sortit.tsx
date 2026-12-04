@@ -51,13 +51,13 @@ function BucketTarget({
     >
       {state === 'right' ? (
         <>
-          <Icon name="check-circle" size={24} className="absolute right-2 top-2" />
+          <Icon name="check-circle" size={24} className="absolute end-2 top-2" />
           <span className="sr-only">, correct box</span>
         </>
       ) : null}
       {state === 'wrong' ? (
         <>
-          <Icon name="x-circle" size={24} className="absolute right-2 top-2" />
+          <Icon name="x-circle" size={24} className="absolute end-2 top-2" />
           <span className="sr-only">, your box, incorrect</span>
         </>
       ) : null}
@@ -104,7 +104,7 @@ function DraggableCard({
       >
         {children}
       </div>
-      {aside ? <div className="absolute right-2 top-2 z-20">{aside}</div> : null}
+      {aside ? <div className="absolute end-2 top-2 z-20">{aside}</div> : null}
     </div>
   );
 }

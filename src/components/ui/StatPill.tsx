@@ -30,7 +30,7 @@ export function StatPill({ icon, value, label, tone = 'neutral', ...rest }: Prop
     <span
       role="img"
       aria-label={label}
-      className={`inline-flex h-9 items-center gap-1.5 rounded-full pl-2.5 pr-3.5 font-display text-lg font-extrabold ${TONE[tone]}`}
+      className={`inline-flex h-9 items-center gap-1.5 rounded-full ps-2.5 pe-3.5 font-display text-lg font-extrabold ${TONE[tone]}`}
       {...rest}
     >
       <Icon name={icon} size={20} className={ICON_TONE[tone]} />
