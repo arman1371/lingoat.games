@@ -148,8 +148,7 @@ Grammar lessons and unit notes use the same `translateDeep`, but their packs (`s
 `GRAMMAR_DICTS`) are keyed by `hashText(English)` – a 7-character hash – instead of the English text, because the lesson
 paragraphs are long; the generated files keep the English as a comment above each entry. `src/content/grammar/load.ts`
 builds a translated copy of the lessons for Persian users. The mini lessons shown after a mistake use
-`src/content/fa/lessons.ts` via `useLessons`. Covered so far: A1.1 – B1.2 lessons and all unit notes; B2.1 – C2.2 lessons
-fall back to English until their packs are added (the test only covers levels that have a pack).
+`src/content/fa/lessons.ts` via `useLessons`. Covered: every German level (A1.1 – C2.2), all grammar lessons and unit notes.
 Anything without an entry (levels without a pack, French) falls back to English. `src/content/fa/fa.test.ts` checks that
 every pack covers its level, has no stale entries and keeps the translated level valid.
 

@@ -85,6 +85,20 @@ test.describe('the German course in Persian', () => {
   });
 });
 
+test.describe('the later German levels in Persian', () => {
+  test.use({ locale: 'fa-IR' });
+
+  test('explains a C1.1 unit and a B2.1 grammar lesson in Persian', async ({ page }) => {
+    await page.goto('/levels/c1-1/units/c1-1-zeit');
+    await expect(page.getByText('Time pressure, slowing down')).toHaveCount(0);
+    await expect(page.getByText('فشار زمان', { exact: false }).first()).toBeVisible();
+
+    await page.goto('/library/grammar/konjunktiv-1');
+    await expect(page.getByText('برای نقل گفتهٔ دیگران').first()).toBeVisible();
+    await expect(page.getByText('To report what someone else said')).toHaveCount(0);
+  });
+});
+
 test('every bundled font ships its licence text', async ({ request }) => {
   for (const name of ['fredoka', 'plus-jakarta-sans', 'vazirmatn']) {
     const res = await request.get(`/licenses/fonts/${name}.txt`);
