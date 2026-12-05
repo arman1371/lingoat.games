@@ -18,6 +18,14 @@ const LEVEL_DICTS: Readonly<Record<string, Loader>> = {
   'a1-2': () => import('./a1-2'),
   'a2-1': () => import('./a2-1'),
   'a2-2': () => import('./a2-2'),
+  'b1-1': () => import('./b1-1'),
+  'b1-2': () => import('./b1-2'),
+  'b2-1': () => import('./b2-1'),
+  'b2-2': () => import('./b2-2'),
+  'c1-1': () => import('./c1-1'),
+  'c1-2': () => import('./c1-2'),
+  'c2-1': () => import('./c2-1'),
+  'c2-2': () => import('./c2-2'),
 };
 
 export const PERSIAN_LEVEL_IDS: readonly string[] = Object.keys(LEVEL_DICTS);
@@ -46,6 +54,12 @@ export const GRAMMAR_DICTS: Readonly<Record<string, Loader>> = {
   'a2-2': () => import('./grammar-a2-2'),
   'b1-1': () => import('./grammar-b1-1'),
   'b1-2': () => import('./grammar-b1-2'),
+  'b2-1': () => import('./grammar-b2-1'),
+  'b2-2': () => import('./grammar-b2-2'),
+  'c1-1': () => import('./grammar-c1-1'),
+  'c1-2': () => import('./grammar-c1-2'),
+  'c2-1': () => import('./grammar-c2-1'),
+  'c2-2': () => import('./grammar-c2-2'),
   notes: () => import('./grammar-notes'),
 };
 
