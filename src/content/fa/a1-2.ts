@@ -60,7 +60,7 @@ const a12: Dict = {
   'Say what you like, what fits and what you prefer':
     'گفتن اینکه چه چیزی را دوست دارید، چه چیزی اندازه است و چه چیزی را ترجیح می‌دهید',
   'gefallen, passen, stehen, gehören + dative (Die Jacke gefällt mir)':
-    'gefallen, passen, stehen, gehören + dative (Die Jacke gefällt mir)',
+    'gefallen, passen, stehen, gehören + Dativ (Die Jacke gefällt mir)',
   'Accusative pronouns: mich, dich, ihn, sie, es, uns, euch, sie':
     'ضمیرهای Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie',
   'Comparison: gut – besser – am besten; gern – lieber – am liebsten':
@@ -780,7 +780,7 @@ const a12: Dict = {
   'The flat has a balcony.': 'آپارتمان بالکن دارد.',
   'There is a garden behind the house.': 'پشت خانه یک باغ هست.',
   'es gibt + accusative: der Garten → einen Garten.':
-    'es gibt + accusative: der Garten → einen Garten.',
+    'es gibt + Akkusativ: der Garten ← einen Garten.',
   'The kitchen is next to the living room.': 'آشپزخانه کنار اتاق نشیمن است.',
   'We are looking for a flat with three rooms.': 'ما دنبال یک آپارتمان سه‌اتاقه می‌گردیم.',
   'mit + dative; the plural dative adds -n: Zimmern.':
