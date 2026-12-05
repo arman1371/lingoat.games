@@ -95,6 +95,15 @@ Rules enforced by tests: 10–16 activities per unit, at least 6 game types, fir
 last one titled "… challenge", ids prefixed with the unit id, item ids unique inside an activity.
 Order = guided path order (easy → hard). Aim for vocabulary → listening/spelling → grammar → conversation → challenge.
 
+## Persian explanations
+
+Whenever you add or change an English string of a German level (`en`, `translation`, `hint`, `why`, `explanation`,
+unit text, activity titles/descriptions, custom prompts and options), add or update its entry in `src/content/fa/<level>.ts`.
+`npx vitest run src/content/fa` lists what is missing (`translates every English string of the level`) and what is stale.
+Keep German words and examples in Latin script inside the Persian sentence, keep `**bold**`/`___`/emoji, and give strings
+that must stay different different Persian text (answer options must stay unique). Mini lessons live in
+`src/content/fa/lessons.ts`.
+
 ## Grammar lessons
 
 Every grammar tag has a short mini lesson (`src/content/lessons.ts`, shown after a wrong answer) and may also have a

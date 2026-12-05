@@ -133,6 +133,22 @@ Write layout with logical Tailwind classes (`ms-`/`me-`/`ps-`/`pe-`/`start-`/`en
 `left-`/`text-left`, so right-to-left works. Keep physical classes only for safe-area insets. Arrow icons mirror
 themselves (`Icon`). German and French text stays left-to-right (`:lang(de)`/`:lang(fr)` in `index.css`).
 
+### Persian explanations in the German course
+
+The German level packs are written in English (meanings, hints, explanations, grammar). When the app language is Persian
+the same content is shown in Persian by an overlay, not a second copy: `src/content/fa/<level>.ts` is a dictionary
+English string → Persian string, and `translateDeep` (`src/content/fa/translate.ts`) replaces every string found in it.
+`ContentProvider` applies it when a German level loads and again when the language changes. A level also uses the packs of
+the levels before it (the same English word keeps its meaning) and may override them (`orange` the colour). Entries with
+`{1}`, `{2}` are templates for generated families of strings (`Plural: {1}`, `Type what you hear ({1})`, the shared
+`common.ts`). German text is never translated: id-like fields are skipped and a test fails if an entry would rewrite a
+German word (identical German/English words such as `April` stay as they are).
+
+Grammar lessons and unit notes go through the same dictionaries (`src/content/grammar/load.ts` builds a translated copy of
+the lessons for Persian users); the mini lessons shown after a mistake use `src/content/fa/lessons.ts` via `useLessons`.
+Anything without an entry (levels without a pack, French) falls back to English. `src/content/fa/fa.test.ts` checks that
+every pack covers its level, has no stale entries and keeps the translated level valid.
+
 ## Tags and filters
 
 `src/content/tags.ts` is the single vocabulary (skill / topic / grammar). Filter facets: level, unit, skill,

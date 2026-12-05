@@ -97,7 +97,7 @@ describe('Persian mini lessons', () => {
 
   it('have no stale entries', async () => {
     const { default: dict } = await LESSON_DICT();
-    const present = new Set(german.flatMap(([, l]) => [l.title, l.rule]));
+    const present = new Set<string>(german.flatMap(([, l]) => [l.title, l.rule]));
     expect(Object.keys(dict).filter((k) => !present.has(k))).toEqual([]);
   });
 });
