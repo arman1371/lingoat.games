@@ -44,6 +44,7 @@ export const GRAMMAR_DICTS: Readonly<Record<string, Loader>> = {
   'a1-2': () => import('./grammar-a1-2'),
   'a2-1': () => import('./grammar-a2-1'),
   'a2-2': () => import('./grammar-a2-2'),
+  'b1-1': () => import('./grammar-b1-1'),
   notes: () => import('./grammar-notes'),
 };
 
