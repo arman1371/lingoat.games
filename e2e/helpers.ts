@@ -15,6 +15,7 @@ import c22 from '../src/content/c2-2';
 import fr11 from '../src/content/fr-a1-1';
 import frc21 from '../src/content/fr-c2-1';
 import fr12 from '../src/content/fr-a1-2';
+import en11 from '../src/content/en-a1-1';
 import fr21 from '../src/content/fr-a2-1';
 import fr22 from '../src/content/fr-a2-2';
 import frC12 from '../src/content/fr-c1-2';
@@ -24,7 +25,13 @@ import frB21 from '../src/content/fr-b2-1';
 import frB11 from '../src/content/fr-b1-1';
 import frB12 from '../src/content/fr-b1-2';
 import frc22 from '../src/content/fr-c2-2';
-import { LANGUAGES, pathInLanguage, type LanguageId } from '../src/content/languages';
+import {
+  DEFAULT_LANGUAGE,
+  LANGUAGE_IDS,
+  LANGUAGES,
+  pathInLanguage,
+  type LanguageId,
+} from '../src/content/languages';
 import type { Activity, Vocab } from '../src/content/schema';
 import { parseTime } from '../src/lib/german/time';
 import { priceToWords, timeToWords } from '../src/lib/spoken';
@@ -81,8 +88,11 @@ export const allVocab: Vocab[] = [
   c22,
 ].flatMap((level) => level.vocab);
 
+/** The English course (A1.1 so far). It is only offered with the Persian app, so its specs run in Persian. */
+export const englishActivities: Activity[] = [...en11.activities];
+
 export const activity = (id: string): Activity => {
-  const a = [...allActivities, ...frenchActivities].find((x) => x.id === id);
+  const a = [...allActivities, ...frenchActivities, ...englishActivities].find((x) => x.id === id);
   if (!a) throw new Error(`Unknown activity ${id}`);
   return a;
 };
@@ -359,8 +369,9 @@ const solvers: Record<Activity['gameType'], Solver> = {
 /** Open an activity, press Start, solve it perfectly and wait for the result screen. */
 export async function playPerfectly(page: Page, id: string, extraQuery = '') {
   const a = activity(id);
-  // French activity ids start with the language id and live under /fr
-  const language: LanguageId = id.startsWith('fr-') ? 'fr' : 'de';
+  // activity ids of every language but German start with the language id and live under its prefix
+  const language: LanguageId =
+    LANGUAGE_IDS.find((l) => l !== DEFAULT_LANGUAGE && id.startsWith(`${l}-`)) ?? DEFAULT_LANGUAGE;
   const path = pathInLanguage(language, `/play/${id}`);
   await page.goto(`${path}?seed=${SEED}${extraQuery}`);
   await expect(page.getByRole('heading', { name: a.title, level: 1 })).toBeVisible();

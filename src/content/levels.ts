@@ -133,6 +133,39 @@ const FRENCH_LEVELS: LevelMeta[] = (
   ] satisfies LevelMeta[]
 ).sort((a, b) => FRENCH_ORDER.indexOf(a.id) - FRENCH_ORDER.indexOf(b.id));
 
+/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 and A2 for now. */
+const ENGLISH_LEVELS: LevelMeta[] = [
+  {
+    language: 'en',
+    id: 'en-a1-1',
+    title: 'A1.1',
+    subtitle: 'اولین قدم‌ها: سلام و احوال‌پرسی، معرفی، عدد، خانواده، سرگرمی، غذا، شهر و ساعت',
+    status: 'available',
+    load: () => import('./en-a1-1'),
+  },
+  {
+    language: 'en',
+    id: 'en-a1-2',
+    title: 'A1.2',
+    subtitle: 'زندگی روزمره',
+    status: 'coming-soon',
+  },
+  {
+    language: 'en',
+    id: 'en-a2-1',
+    title: 'A2.1',
+    subtitle: 'گذشته، برنامه‌ها و سفر',
+    status: 'coming-soon',
+  },
+  {
+    language: 'en',
+    id: 'en-a2-2',
+    title: 'A2.2',
+    subtitle: 'کار، سلامت و مقایسه',
+    status: 'coming-soon',
+  },
+];
+
 /**
  * Level catalogue. To add a level: create `src/content/<level-id>/index.ts` that default-exports a
  * `LevelContent`, then flip the entry below to `available` and point `load` at it.
@@ -244,6 +277,7 @@ export const LEVELS: LevelMeta[] = [
     load: () => import('./c2-2'),
   },
   ...FRENCH_LEVELS,
+  ...ENGLISH_LEVELS,
 ];
 
 const levelsByLanguage = new Map<LanguageId, LevelMeta[]>();

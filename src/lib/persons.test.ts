@@ -29,6 +29,26 @@ describe('personsOf', () => {
   });
 });
 
+describe('English persons', () => {
+  const be = {
+    I: 'am',
+    you: 'are',
+    'he/she/it': 'is',
+    we: 'are',
+    'you (pl.)': 'are',
+    they: 'are',
+  };
+
+  it('finds the six English persons, and refuses a table that mixes languages', () => {
+    expect(personsOf(be)).toEqual(['I', 'you', 'he/she/it', 'we', 'you (pl.)', 'they']);
+    expect(personsOf({ ...be, I: undefined, ich: 'bin' })).toBeUndefined();
+  });
+
+  it('never elides a pronoun', () => {
+    expect(personLabel('I', 'am')).toBe('I');
+  });
+});
+
 describe('personLabel', () => {
   it('elides je before a vowel or mute h only', () => {
     expect(personLabel('je', 'ai')).toBe('j’');

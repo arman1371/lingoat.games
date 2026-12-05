@@ -503,6 +503,15 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
     { topic: 'c21-concession', note: 'conceding and rebutting' },
     { topic: 'c21-text-cohesion', note: 'linking and concluding an argument' },
   ],
+  // ---- English A1.1 (for Persian speakers) ----------------------------------------------------
+  'en-a1-1-hello': [{ topic: 'en-be', note: 'I’m fine, thanks.' }, { topic: 'en-questions' }],
+  'en-a1-1-introduce': [{ topic: 'en-pronouns' }, { topic: 'en-articles', note: 'a/an with jobs' }],
+  'en-a1-1-numbers': [{ topic: 'en-plurals' }, { topic: 'en-be', note: 'age: I am twenty' }],
+  'en-a1-1-family': [{ topic: 'en-possessives' }],
+  'en-a1-1-freetime': [{ topic: 'en-present-simple' }, { topic: 'en-can' }],
+  'en-a1-1-food': [{ topic: 'en-would-like' }],
+  'en-a1-1-town': [{ topic: 'en-there-is' }],
+  'en-a1-1-time': [{ topic: 'en-time-prepositions' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

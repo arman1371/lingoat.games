@@ -1,5 +1,6 @@
 import { screen, within } from '@testing-library/react';
 import { useProgressStore } from '@/store/progressStore';
+import { useSettingsStore } from '@/store/settingsStore';
 import { renderApp, resetStores } from '@/test/app';
 import { goToLanguage } from '@/app/language';
 
@@ -61,5 +62,25 @@ describe('LanguageSwitcher', () => {
     const { user } = renderApp('/profile');
     await user.click(await screen.findByTestId('language-row'));
     expect(await screen.findByRole('dialog', { name: 'Learning language' })).toBeInTheDocument();
+  });
+
+  it('does not offer English with the English app: you cannot learn the language you read', async () => {
+    const { sheet } = await openSheet('/');
+    expect(within(sheet).queryByRole('radio', { name: /English/ })).not.toBeInTheDocument();
+    expect(within(sheet).getAllByRole('radio')).toHaveLength(2);
+  });
+
+  it('offers English with the Persian app', async () => {
+    useSettingsStore.setState({ uiLang: 'fa' });
+    const { user } = renderApp('/');
+    await user.click(await screen.findByTestId('language-chip'));
+    const sheet = await screen.findByRole('dialog'); // only the open sheet is exposed
+    await user.click(within(sheet).getByRole('radio', { name: /English/ }));
+    expect(goToLanguage).toHaveBeenCalledWith('en');
+  });
+
+  it('sends a deep link to /en back to German when the app is not Persian', async () => {
+    renderApp('/en');
+    await vi.waitFor(() => expect(goToLanguage).toHaveBeenCalledWith('de'));
   });
 });

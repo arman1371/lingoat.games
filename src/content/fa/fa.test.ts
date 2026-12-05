@@ -88,7 +88,10 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
 });
 
 describe('Persian mini lessons', () => {
-  const german = Object.entries(LESSONS).filter(([id]) => !id.startsWith('fr-'));
+  // French and English mini lessons are not translated: French falls back to English, English is already Persian
+  const german = Object.entries(LESSONS).filter(
+    ([id]) => !id.startsWith('fr-') && !id.startsWith('en-'),
+  );
 
   it('translate every German mini lesson (title and rule)', async () => {
     const { default: dict } = await LESSON_DICT();
