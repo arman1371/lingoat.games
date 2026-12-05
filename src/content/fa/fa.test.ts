@@ -1,0 +1,67 @@
+import { describe, expect, it } from 'vitest';
+import { LEVELS } from '../levels';
+import { label } from '../builders';
+import { LevelContentSchema, type LevelContent } from '../schema';
+import { englishStrings } from './fields';
+import { PERSIAN_LEVEL_IDS, loadPersianLevel } from './index';
+import { translateDeep } from './translate';
+
+const PATTERN_KEY = 'Type what you hear ({})';
+const hasLetters = (s: string) => /[A-Za-z]/.test(s);
+const ARABIC_SCRIPT = /[؀-ۿ]/;
+
+function allStrings(level: LevelContent): Set<string> {
+  const out = new Set<string>();
+  const walk = (v: unknown): void => {
+    if (typeof v === 'string') out.add(v);
+    else if (Array.isArray(v)) v.forEach(walk);
+    else if (v && typeof v === 'object') Object.values(v).forEach(walk);
+  };
+  walk(level);
+  return out;
+}
+
+describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
+  const load = async () => {
+    const [{ default: level }, dict] = await Promise.all([
+      LEVELS.find((l) => l.id === levelId)!.load!(),
+      loadPersianLevel(levelId),
+    ]);
+    return { level, dict: dict! };
+  };
+
+  it('translates every English string of the level', async () => {
+    const { level, dict } = await load();
+    const missing = [...englishStrings(level)].filter(
+      (s) => hasLetters(s) && dict[s] === undefined,
+    );
+    expect(missing).toEqual([]);
+  });
+
+  it('has no stale entries', async () => {
+    const { level, dict } = await load();
+    const present = allStrings(level);
+    const stale = Object.keys(dict).filter((k) => k !== PATTERN_KEY && !present.has(k));
+    expect(stale).toEqual([]);
+  });
+
+  it('never rewrites German text', async () => {
+    const { level, dict } = await load();
+    const german = new Set(level.vocab.flatMap((v) => [v.de, label(v)]));
+    const clashes = Object.keys(dict).filter((k) => german.has(k) && dict[k] !== k);
+    expect(clashes).toEqual([]);
+  });
+
+  it('writes Persian (or keeps the text when it is German or numeric)', async () => {
+    const { dict } = await load();
+    const odd = Object.entries(dict).filter(
+      ([k, v]) => v.trim() === '' || (v !== k && !ARABIC_SCRIPT.test(v)),
+    );
+    expect(odd).toEqual([]);
+  });
+
+  it('keeps the translated level valid', async () => {
+    const { level, dict } = await load();
+    expect(() => LevelContentSchema.parse(translateDeep(level, dict))).not.toThrow();
+  });
+});
