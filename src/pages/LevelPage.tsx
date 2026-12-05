@@ -8,8 +8,11 @@ import { NotFoundPage } from './NotFoundPage';
 
 type NodeState = 'done' | 'current' | 'open';
 
-/** Zigzag offsets (px) that give the unit map its winding path. */
-const OFFSETS = ['translate-x-0', '-translate-x-14', 'translate-x-0', 'translate-x-14'] as const;
+/**
+ * Zigzag offsets (2rem) that give the unit map its winding path. Each node is 4rem narrower than
+ * its column, so the shift stays inside the page on any width, left-to-right and right-to-left.
+ */
+const OFFSETS = ['translate-x-0', '-translate-x-8', 'translate-x-0', 'translate-x-8'] as const;
 
 const NODE: Record<NodeState, string> = {
   done: 'bg-success text-on-primary shadow-[0_5px_0_var(--success-edge)]',
@@ -61,7 +64,10 @@ export function LevelPage() {
           const state: NodeState =
             done >= total ? 'done' : unit.id === currentId ? 'current' : 'open';
           return (
-            <li key={unit.id} className={`w-full max-w-xs ${OFFSETS[i % OFFSETS.length]}`}>
+            <li
+              key={unit.id}
+              className={`w-[calc(100%-4rem)] max-w-xs ${OFFSETS[i % OFFSETS.length]}`}
+            >
               <Link
                 to={`/levels/${levelId}/units/${unit.id}`}
                 data-testid={`unit-${unit.id}`}
