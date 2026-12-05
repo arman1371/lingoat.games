@@ -17,6 +17,7 @@ const LEVEL_DICTS: Readonly<Record<string, Loader>> = {
   'a1-1': () => import('./a1-1'),
   'a1-2': () => import('./a1-2'),
   'a2-1': () => import('./a2-1'),
+  'a2-2': () => import('./a2-2'),
 };
 
 export const PERSIAN_LEVEL_IDS: readonly string[] = Object.keys(LEVEL_DICTS);
