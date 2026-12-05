@@ -3,7 +3,8 @@ import { translateDeep, translateString } from './translate';
 
 const dict = {
   hello: 'سلام',
-  'Type what you hear ({})': 'بنویسید ({})',
+  'Type what you hear ({1})': 'بنویسید ({1})',
+  '{1} = {2}': '{1} = {2}',
   'Because it is wrong': 'چون غلط است',
 };
 

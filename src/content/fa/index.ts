@@ -1,7 +1,9 @@
+import common from './common';
 import type { Dict } from './translate';
 
 export type { Dict } from './translate';
 export { translateDeep } from './translate';
+export { default as COMMON_DICT } from './common';
 
 type Loader = () => Promise<{ default: Dict }>;
 
@@ -13,7 +15,8 @@ const LEVEL_DICTS: Readonly<Record<string, Loader>> = {
 export const PERSIAN_LEVEL_IDS: readonly string[] = Object.keys(LEVEL_DICTS);
 
 export async function loadPersianLevel(levelId: string): Promise<Dict | undefined> {
-  return (await LEVEL_DICTS[levelId]?.())?.default;
+  const level = (await LEVEL_DICTS[levelId]?.())?.default;
+  return level && { ...common, ...level };
 }
 
 /** Full grammar lessons and the unit notes, one pack per grammar file; merged into one dictionary. */

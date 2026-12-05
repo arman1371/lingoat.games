@@ -4,10 +4,9 @@ import { label } from '../builders';
 import { LevelContentSchema, type LevelContent } from '../schema';
 import { englishStrings } from './fields';
 import { LESSONS } from '../lessons';
-import { LESSON_DICT, PERSIAN_LEVEL_IDS, loadPersianLevel } from './index';
-import { translateDeep } from './translate';
+import { COMMON_DICT, LESSON_DICT, PERSIAN_LEVEL_IDS, loadPersianLevel } from './index';
+import { translateDeep, translateString } from './translate';
 
-const PATTERN_KEY = 'Type what you hear ({})';
 const hasLetters = (s: string) => /[A-Za-z]/.test(s);
 const ARABIC_SCRIPT = /[؀-ۿ]/;
 
@@ -34,7 +33,7 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
   it('translates every English string of the level', async () => {
     const { level, dict } = await load();
     const missing = [...englishStrings(level)].filter(
-      (s) => hasLetters(s) && dict[s] === undefined,
+      (s) => hasLetters(s) && dict[s] === undefined && translateString(s, dict) === s,
     );
     expect(missing).toEqual([]);
   });
@@ -42,7 +41,15 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
   it('has no stale entries', async () => {
     const { level, dict } = await load();
     const present = allStrings(level);
-    const stale = Object.keys(dict).filter((k) => k !== PATTERN_KEY && !present.has(k));
+    const stale = Object.keys(dict).filter(
+      (k) =>
+        !(k in COMMON_DICT) &&
+        !present.has(k) &&
+        // a template is in use when it rewrites at least one string
+        !(
+          /\{\d\}/.test(k) && [...present].some((s) => translateString(s, { [k]: dict[k]! }) !== s)
+        ),
+    );
     expect(stale).toEqual([]);
   });
 
