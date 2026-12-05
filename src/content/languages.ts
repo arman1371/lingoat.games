@@ -3,7 +3,7 @@
  * browser APIs here. German is the default and keeps its original URLs, storage keys and level ids;
  * every other language lives under its own route prefix and uses level ids prefixed with its id.
  */
-export const LANGUAGE_IDS = ['de', 'fr'] as const;
+export const LANGUAGE_IDS = ['de', 'fr', 'en'] as const;
 export type LanguageId = (typeof LANGUAGE_IDS)[number];
 
 export const DEFAULT_LANGUAGE: LanguageId = 'de';
@@ -19,6 +19,8 @@ export interface LanguageMeta {
   bcp47: string;
   /** Route prefix: '' for the default language, '/fr' for French. */
   routePrefix: string;
+  /** Only offered when the app (UI) language is one of these; absent = offered with every UI language. */
+  uiLangs?: readonly string[];
   /** A sentence to try the voice with in Profile. */
   sampleSentence: string;
   /** Letters missing from an English keyboard: the keys under text fields. */
@@ -65,10 +67,33 @@ export const LANGUAGES: Record<LanguageId, LanguageMeta> = {
       totalQuestion: 'Ça fait combien en tout ? (en €)',
     },
   },
+  en: {
+    id: 'en',
+    name: 'English',
+    nativeName: 'English',
+    flag: '🇬🇧',
+    bcp47: 'en-GB',
+    routePrefix: '/en',
+    uiLangs: ['fa'],
+    sampleSentence: 'Hello! How are you today?',
+    specialChars: [],
+    gameStrings: {
+      timeQuestion: 'What time is it?',
+      customer: 'Customer',
+      priceLead: 'That’s',
+      totalQuestion: 'How much is it altogether? (in €)',
+    },
+  },
 };
 
 export const isLanguageId = (value: unknown): value is LanguageId =>
   typeof value === 'string' && (LANGUAGE_IDS as readonly string[]).includes(value);
+
+/** The languages a learner may study with this app language: never the app language itself, and only those open to it. */
+export const availableLanguages = (uiLang: string): LanguageId[] =>
+  LANGUAGE_IDS.filter(
+    (id) => id !== uiLang && (!LANGUAGES[id].uiLangs || LANGUAGES[id].uiLangs.includes(uiLang)),
+  );
 
 export const getLanguage = (id: LanguageId): LanguageMeta => LANGUAGES[id];
 

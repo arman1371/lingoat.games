@@ -1,4 +1,5 @@
 import {
+  availableLanguages,
   DEFAULT_LANGUAGE,
   getLanguage,
   isLanguageId,
@@ -52,5 +53,32 @@ describe('languages', () => {
     }
     expect(levelsOf('de')).toHaveLength(12);
     expect(levelsOf()).toBe(levelsOf('de'));
+  });
+});
+
+describe('English (for Persian speakers)', () => {
+  it('lives under /en and has Persian-speaking learners as its audience', () => {
+    expect(getLanguage('en')).toMatchObject({
+      routePrefix: '/en',
+      bcp47: 'en-GB',
+      uiLangs: ['fa'],
+    });
+    expect(languageOfPath('/en/library')).toBe('en');
+    expect(pathInLanguage('en', '/library')).toBe('/en/library');
+    expect(languageOfPath('/english')).toBe('de');
+  });
+
+  it('is offered with the Persian app only, and never in the language of the app itself', () => {
+    expect(availableLanguages('fa')).toEqual(['de', 'fr', 'en']);
+    expect(availableLanguages('en')).toEqual(['de', 'fr']);
+  });
+
+  it('has A1 and A2 in the catalogue, A1.1 playable', () => {
+    expect(levelsOf('en').map((l) => [l.id, l.status])).toEqual([
+      ['en-a1-1', 'available'],
+      ['en-a1-2', 'coming-soon'],
+      ['en-a2-1', 'coming-soon'],
+      ['en-a2-2', 'coming-soon'],
+    ]);
   });
 });

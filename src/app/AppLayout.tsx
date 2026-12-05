@@ -10,11 +10,11 @@ import { StatePanel } from '@/components/ui/StatePanel';
 import { t } from '@/i18n';
 import { useSettingsStore } from '@/store/settingsStore';
 import { dayNumber } from '@/lib/srs';
-import { getLanguage, type LanguageId } from '@/content/languages';
+import { availableLanguages, DEFAULT_LANGUAGE, getLanguage, type LanguageId } from '@/content/languages';
 import { levelsOf } from '@/content/levels';
 import { setSpeechLanguage } from '@/lib/tts';
 import { visibleStreak } from '@/store/progressStore';
-import { LanguageContext, useProgress } from './language';
+import { goToLanguage, LanguageContext, useProgress } from './language';
 import { useApplySettings } from './theme';
 
 function Loading() {
@@ -202,6 +202,12 @@ export function AppLayout({ language }: { language: LanguageId }) {
   // speech is a module-level voice setting, so it must follow the language before any game renders
   setSpeechLanguage(getLanguage(language).bcp47);
   const uiLang = useSettingsStore((s) => s.uiLang);
+  // a deep link to /en with the English app, or switching the app to English while on /en
+  const allowed = availableLanguages(uiLang).includes(language);
+  useEffect(() => {
+    if (!allowed) goToLanguage(DEFAULT_LANGUAGE);
+  }, [allowed]);
+  if (!allowed) return null;
   return (
     <LanguageContext.Provider value={language}>
       <ContentProvider levels={levelsOf(language)}>

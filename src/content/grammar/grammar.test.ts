@@ -27,6 +27,11 @@ const frenchUnits = Object.values(
   import.meta.glob<{ default: LevelContent }>('../fr-*/index.ts', { eager: true }),
 ).flatMap((m) => m.default.units);
 
+/** Every English level pack (`src/content/en-*`), written in Persian for Persian speakers. */
+const englishUnits = Object.values(
+  import.meta.glob<{ default: LevelContent }>('../en-*/index.ts', { eager: true }),
+).flatMap((m) => m.default.units);
+
 const units = [
   ...a11.units,
   ...a12.units,
@@ -41,6 +46,7 @@ const units = [
   ...c21.units,
   ...c22.units,
   ...frenchUnits,
+  ...englishUnits,
 ];
 const unitIds = new Set(units.map((u) => u.id));
 const levelOfUnit = new Map(units.map((u) => [u.id, u.levelId]));
@@ -200,5 +206,33 @@ describe('French grammar topics', () => {
         ['ils/elles', 'vont', 'finissent'],
       ],
     });
+  });
+});
+
+describe('English grammar topics', () => {
+  const english = GRAMMAR_TOPICS.filter((t) => t.id.startsWith('en-'));
+  const englishLevelIds = new Set(englishUnits.map((u) => u.levelId));
+  const persian = /[\u0600-\u06FF]/;
+
+  it('write a full lesson for every English mini lesson', () => {
+    const miniLessons = Object.keys(LESSONS).filter((id) => id.startsWith('en-'));
+    expect(english.map((t) => t.id).sort()).toEqual(miniLessons.sort());
+  });
+
+  it('belong to the English level, link only to English topics and are written in Persian', () => {
+    for (const t of english) {
+      expect(englishLevelIds.has(t.level), `${t.id} → ${t.level}`).toBe(true);
+      expect(t.summary, t.id).toMatch(persian);
+      expect(LESSONS[t.id as keyof typeof LESSONS].rule, t.id).toMatch(persian);
+      for (const r of t.related) expect(r.startsWith('en-'), `${t.id} → ${r}`).toBe(true);
+    }
+  });
+
+  it('give every English unit its topics, none from German or French', () => {
+    for (const u of englishUnits) {
+      expect(topicsOfUnit(u.id).length, u.id).toBeGreaterThan(0);
+      for (const { topic } of topicsOfUnit(u.id))
+        expect(topic.id.startsWith('en-'), u.id).toBe(true);
+    }
   });
 });

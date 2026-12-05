@@ -3,9 +3,10 @@ import { goToLanguage, useLanguage } from '@/app/language';
 import { Button } from '@/components/ui/Button';
 import { ChoiceCards } from '@/components/ui/ChoiceCards';
 import { Icon } from '@/components/ui/Icon';
-import { LANGUAGE_IDS, LANGUAGES, type LanguageId } from '@/content/languages';
+import { availableLanguages, LANGUAGES, type LanguageId } from '@/content/languages';
 import { levelOfActivityId } from '@/content/levels';
 import { t, uiLocale } from '@/i18n';
+import { useSettingsStore } from '@/store/settingsStore';
 import { getProgressStore } from '@/store/progressStore';
 
 /** "A1.2 · 1,240 XP", or "Not started" for a language that has no progress yet. */
@@ -39,6 +40,7 @@ export function LanguageSheet({ open, onClose }: SheetProps) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   const current = useLanguage();
+  const uiLang = useSettingsStore((s) => s.uiLang);
 
   useEffect(() => {
     const dialog = ref.current;
@@ -67,7 +69,7 @@ export function LanguageSheet({ open, onClose }: SheetProps) {
               if (language === current) onClose();
               else goToLanguage(language);
             }}
-            options={LANGUAGE_IDS.map((id) => ({
+            options={availableLanguages(uiLang).map((id) => ({
               value: id,
               title: (
                 <>

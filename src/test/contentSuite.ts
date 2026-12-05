@@ -59,7 +59,8 @@ export function describeLevelContent(name: string, content: LevelContent, levelI
 
       it('starts with an easy activity and ends with a challenge', () => {
         expect(acts[0]!.difficulty).toBe(1);
-        expect(acts.at(-1)!.title.toLowerCase()).toContain('challenge');
+        // the English course (for Persian speakers) writes its titles in Persian: «چالش»
+        expect(acts.at(-1)!.title.toLowerCase()).toMatch(/challenge|چالش/);
       });
 
       it('keeps items distinguishable so the engines (and learners) can tell them apart', () => {

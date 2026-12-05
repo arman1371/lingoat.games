@@ -247,7 +247,7 @@ describe('mergeProgress', () => {
 });
 
 describe('applyImportAll', () => {
-  const local = { de: progress({ xp: 100 }), fr: progress({ xp: 30 }) };
+  const local = { de: progress({ xp: 100 }), fr: progress({ xp: 30 }), en: progress({ xp: 10 }) };
 
   it('replaces only the languages that are in the file', () => {
     expect(applyImportAll(local, { de: progress({ xp: 5 }) }, 'replace')).toEqual({

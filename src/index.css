@@ -273,8 +273,9 @@ body {
   flex-direction: column;
 }
 
-/* German and French stay left-to-right inside a right-to-left app */
+/* German, French and English stay left-to-right inside a right-to-left app */
 :lang(de),
+:lang(en),
 :lang(fr) {
   direction: ltr;
   unicode-bidi: isolate;
