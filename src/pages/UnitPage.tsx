@@ -49,7 +49,7 @@ export function UnitPage() {
         </div>
         <Card>
           <h2 className="font-extrabold text-ink">{t('unit.goals')}</h2>
-          <ul className="mt-1 list-disc pl-5 text-ink">
+          <ul className="mt-1 list-disc ps-5 text-ink">
             {unit.goals.map((g) => (
               <li key={g}>{g}</li>
             ))}

@@ -9,7 +9,9 @@ content packs). Read `docs/architecture.md` and `docs/adding-content.md` before 
   component test, playability solver, e2e entry.
 - Content is data validated by zod (`src/content/schema.ts`); only tags from `src/content/tags.ts`.
 - Randomness only through `src/lib/rng.ts` (seeded) – never `Math.random()` inside a game.
-- UI strings go through `t()` (`src/i18n`); German learning content stays in `src/content`.
+- UI strings go through `t()` (`src/i18n`, one dictionary per UI language, see `docs/architecture.md` → UI languages); German learning
+  content stays in `src/content`. Use logical Tailwind classes (`ms-`/`pe-`/`start-`/`text-start`) so right-to-left works.
+- Every bundled font needs its licence file in `public/licenses/fonts/` and an entry in `src/lib/fonts.ts` (OFL: keep the notice).
 - Accessibility is a hard requirement: axe must stay green (`e2e/a11y.spec.ts`), no nested interactive
   elements, no `autoFocus`, keyboard path for every game.
 - `src/content/**` must not import React or browser APIs (e2e imports it in Node).

@@ -88,7 +88,7 @@ export function Conjugation({ config, seed, onFinish }: GameProps<'conjugation'>
               key={p}
               className="grid grid-cols-[7rem_1fr] items-center gap-3 rounded-2xl border-2 border-line bg-surface p-2"
             >
-              <label htmlFor={`cell-${p}`} className="pl-2 text-lg font-extrabold text-muted">
+              <label htmlFor={`cell-${p}`} className="ps-2 text-lg font-extrabold text-muted">
                 {personLabel(p, table.forms[p] ?? '')}
               </label>
               {isBlank ? (

@@ -11,7 +11,13 @@ import {
   TRANSFER_FORMAT,
   TRANSFER_MAX_BYTES,
   TRANSFER_VERSION,
+  type TransferSettings,
 } from './progressTransfer';
+
+// the app language is per device, so it is not part of a transfer file
+const SETTINGS = Object.fromEntries(
+  Object.entries(DEFAULT_SETTINGS).filter(([k]) => k !== 'uiLang'),
+) as TransferSettings;
 
 const progress = (over: Partial<ProgressData> = {}): ProgressData => ({
   ...initialProgress(),
@@ -30,7 +36,7 @@ const mistake = (activityId: string, itemId: string, over = {}) => ({
 
 const exported = (over: Partial<ProgressData> = {}) =>
   buildExport(
-    DEFAULT_SETTINGS,
+    SETTINGS,
     { de: progress(over) },
     {
       appVersion: '1.2.3',
@@ -90,7 +96,7 @@ describe('buildExport / parseImport', () => {
     ],
     [
       'an unknown theme',
-      JSON.stringify({ ...exported(), settings: { ...DEFAULT_SETTINGS, theme: 'neon' } }),
+      JSON.stringify({ ...exported(), settings: { ...SETTINGS, theme: 'neon' } }),
       'invalid',
     ],
   ])('rejects %s with a specific error', (_, text, error) => {
@@ -117,7 +123,7 @@ describe('buildExport / parseImport', () => {
   });
 
   it('keeps one progress block per language and totals them in the summary', () => {
-    const file = buildExport(DEFAULT_SETTINGS, {
+    const file = buildExport(SETTINGS, {
       de: progress({ xp: 40 }),
       fr: progress({ xp: 10, mistakes: { 'fr-a::x': mistake('fr-a', 'x') } }),
     });
@@ -288,7 +294,7 @@ describe('weak scores in transfer', () => {
       progress({ weak: { a: 3, c: 2 } }),
     );
     expect(merged.weak).toEqual({ a: 3, b: 4, c: 2 });
-    const file = buildExport(DEFAULT_SETTINGS, { de: progress({ weak: { a: 2 } }) });
+    const file = buildExport(SETTINGS, { de: progress({ weak: { a: 2 } }) });
     const raw = JSON.parse(JSON.stringify(file));
     const ok = parseImport(JSON.stringify(raw));
     expect(ok.ok && ok.file.progress.de?.weak).toEqual({ a: 2 });

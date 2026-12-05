@@ -39,7 +39,7 @@ export function SentenceNouns({ text }: { text: string }) {
         {nouns.map((n) => (
           <li
             key={n.noun}
-            className="flex items-center gap-2 rounded-full border-2 border-line bg-surface py-[3px] pl-[3px] pr-3.5 text-base font-bold text-ink"
+            className="flex items-center gap-2 rounded-full border-2 border-line bg-surface py-[3px] ps-[3px] pe-3.5 text-base font-bold text-ink"
             data-testid="sentence-noun"
           >
             <span className="rounded-full bg-primary-soft px-2.5 py-[5px] text-sm font-extrabold leading-4 text-on-primary-soft">

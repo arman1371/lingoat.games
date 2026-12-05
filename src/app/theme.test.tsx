@@ -28,7 +28,7 @@ function mockMatchMedia(matches: Record<string, boolean>) {
 }
 
 describe('useApplySettings', () => {
-  beforeEach(() => useSettingsStore.setState({ ...DEFAULT_SETTINGS }));
+  beforeEach(() => useSettingsStore.setState({ ...DEFAULT_SETTINGS, uiLang: 'en' }));
 
   it('follows the OS theme and reduced-motion preference while on "system"', () => {
     const media = mockMatchMedia({ '(prefers-color-scheme: dark)': true });
@@ -47,5 +47,17 @@ describe('useApplySettings', () => {
     render(<Probe />);
     expect(document.documentElement.dataset.theme).toBe('light');
     expect(document.documentElement.dataset.reducedMotion).toBe('true');
+  });
+
+  it('sets the page language and direction from the UI language', () => {
+    mockMatchMedia({});
+    render(<Probe />);
+    expect(document.documentElement).toHaveAttribute('lang', 'en');
+    expect(document.documentElement).toHaveAttribute('dir', 'ltr');
+    act(() => useSettingsStore.setState({ uiLang: 'fa' }));
+    expect(document.documentElement).toHaveAttribute('lang', 'fa');
+    expect(document.documentElement).toHaveAttribute('dir', 'rtl');
+    act(() => useSettingsStore.setState({ uiLang: 'en' }));
+    expect(document.documentElement).toHaveAttribute('dir', 'ltr');
   });
 });

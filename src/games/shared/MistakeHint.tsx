@@ -78,7 +78,7 @@ export function MistakeHint({ why, lesson }: Props) {
                   {t('hint.lesson')}: {l.title}
                 </p>
                 <p className="mt-1">{l.rule}</p>
-                <ul className="mt-1 list-disc pl-5 font-bold">
+                <ul className="mt-1 list-disc ps-5 font-bold">
                   {l.examples.map((ex) => (
                     <li key={ex} lang={language}>
                       {ex}

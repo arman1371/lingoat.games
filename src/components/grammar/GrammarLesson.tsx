@@ -20,8 +20,8 @@ function LessonTable({ block }: { block: Extract<Block, { type: 'table' }> }) {
       tabIndex={0}
       className="overflow-x-auto rounded-2xl border-2 border-line bg-surface"
     >
-      <table className="w-full border-collapse text-left text-sm">
-        <caption id={captionId} className="caption-bottom px-3 py-2 text-left text-xs text-muted">
+      <table className="w-full border-collapse text-start text-sm">
+        <caption id={captionId} className="caption-bottom px-3 py-2 text-start text-xs text-muted">
           {block.caption}
         </caption>
         <thead className="bg-surface-2">
@@ -44,7 +44,7 @@ function LessonTable({ block }: { block: Extract<Block, { type: 'table' }> }) {
               >
                 {row.map((cell, c) =>
                   c === 0 ? (
-                    <th key={c} scope="row" className="px-3 py-2 text-left font-extrabold">
+                    <th key={c} scope="row" className="px-3 py-2 text-start font-extrabold">
                       <Rich text={cell} />
                     </th>
                   ) : (
@@ -73,7 +73,7 @@ function BlockView({ block, sub: Sub }: { block: Block; sub: ElementType }) {
       );
     case 'list':
       return (
-        <ul className="list-disc space-y-1 pl-5 text-ink">
+        <ul className="list-disc space-y-1 ps-5 text-ink">
           {block.items.map((item) => (
             <li key={item}>
               <Rich text={item} />

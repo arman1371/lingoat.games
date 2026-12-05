@@ -1,0 +1,79 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, test, type Page } from '@playwright/test';
+
+async function expectNoViolations(page: Page, label: string) {
+  await page.evaluate(async () => {
+    const frame = () => new Promise<void>((done) => requestAnimationFrame(() => done()));
+    for (let i = 0; i < 3; i++) {
+      await frame();
+      await Promise.allSettled(document.getAnimations().map((a) => a.finished));
+    }
+  });
+  const results = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+    .analyze();
+  const summary = results.violations.map((v) => `${v.id}: ${v.nodes[0]?.target.join(' ')}`);
+  expect(summary, `${label}: accessibility violations`).toEqual([]);
+}
+
+test('English is the default and switching to Persian flips the app to RTL', async ({ page }) => {
+  await page.goto('/settings');
+  const html = page.locator('html');
+  await expect(html).toHaveAttribute('lang', 'en');
+  await expect(html).toHaveAttribute('dir', 'ltr');
+
+  await page.getByText('فارسی', { exact: true }).click();
+  await expect(html).toHaveAttribute('lang', 'fa');
+  await expect(html).toHaveAttribute('dir', 'rtl');
+  await expect(page.getByRole('heading', { name: 'تنظیمات' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'پروفایل' }).first()).toBeVisible();
+
+  // the choice survives a reload, and the German content keeps its own direction
+  await page.reload();
+  await expect(html).toHaveAttribute('dir', 'rtl');
+  await page.goto('/');
+  await expect(html).toHaveAttribute('dir', 'rtl');
+
+  await page.goto('/settings');
+  await page.getByText('English', { exact: true }).click();
+  await expect(html).toHaveAttribute('dir', 'ltr');
+  await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible();
+});
+
+test('a Persian browser starts in Persian', async ({ browser }) => {
+  const context = await browser.newContext({ locale: 'fa-IR' });
+  const page = await context.newPage();
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'fa');
+  await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+  await context.close();
+});
+
+test.describe('in Persian', () => {
+  test.use({ locale: 'fa-IR' });
+
+  for (const [label, path] of [
+    ['home', '/'],
+    ['settings', '/settings'],
+    ['library', '/library'],
+    ['credits', '/credits'],
+  ] as const) {
+    test(`${label} has no accessibility violations and fits the screen`, async ({ page }) => {
+      await page.goto(path);
+      await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+      await expectNoViolations(page, `${label} (fa)`);
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+      );
+      expect(overflow, 'no horizontal scroll').toBeLessThanOrEqual(0);
+    });
+  }
+});
+
+test('every bundled font ships its licence text', async ({ request }) => {
+  for (const name of ['fredoka', 'plus-jakarta-sans', 'vazirmatn']) {
+    const res = await request.get(`/licenses/fonts/${name}.txt`);
+    expect(res.ok(), name).toBe(true);
+    expect(await res.text()).toContain('SIL OPEN FONT LICENSE Version 1.1');
+  }
+});

@@ -10,7 +10,7 @@ import { Segment } from '@/components/ui/Segment';
 import { SpeakButton } from '@/components/ui/SpeakButton';
 import { Toast } from '@/components/ui/Toast';
 import { Toggle } from '@/components/ui/Toggle';
-import { t } from '@/i18n';
+import { t, uiLocale, UI_LANGS, UI_LANG_IDS, type UiLang } from '@/i18n';
 import {
   applyImportAll,
   buildExport,
@@ -21,6 +21,7 @@ import {
   type ImportErrorCode,
   type ImportMode,
   type TransferFile,
+  type TransferSettings,
 } from '@/lib/progressTransfer';
 import { useLanguage, useProgress } from '@/app/language';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
@@ -38,10 +39,12 @@ const GITHUB_REPO_URL = 'https://github.com/arman1371/lingoat.games';
 
 type DailyGoalOption = '20' | '50' | '100';
 
-const pickSettings = (s: SettingsData): SettingsData =>
+const pickSettings = (s: SettingsData): TransferSettings =>
   Object.fromEntries(
-    Object.keys(DEFAULT_SETTINGS).map((key) => [key, s[key as keyof SettingsData]]),
-  ) as unknown as SettingsData;
+    Object.keys(DEFAULT_SETTINGS)
+      .filter((key) => key !== 'uiLang')
+      .map((key) => [key, s[key as keyof SettingsData]]),
+  ) as unknown as TransferSettings;
 
 const pickProgress = (p: ProgressData): ProgressData => ({
   xp: p.xp,
@@ -126,6 +129,12 @@ export function SettingsPage() {
       <Card className="flex flex-col gap-5">
         <h2 className="text-xl font-semibold text-ink">{t('settings.title')}</h2>
         <LanguageSwitcher variant="row" />
+        <Segment<UiLang>
+          label={t('settings.uiLanguage')}
+          value={s.uiLang}
+          onChange={(uiLang) => s.set({ uiLang })}
+          options={UI_LANG_IDS.map((id) => ({ value: id, label: UI_LANGS[id].label }))}
+        />
         <Segment<DailyGoalOption>
           label={t('dailyGoal.setting')}
           value={String(s.dailyGoal) as DailyGoalOption}
@@ -286,7 +295,7 @@ export function SettingsPage() {
           <div className="flex flex-col gap-4">
             <p>
               {t('data.confirmBody', {
-                date: new Date(pending.exportedAt).toLocaleDateString('en-GB', {
+                date: new Date(pending.exportedAt).toLocaleDateString(uiLocale(), {
                   day: 'numeric',
                   month: 'short',
                   year: 'numeric',
@@ -298,7 +307,7 @@ export function SettingsPage() {
                 <li key={l.language}>
                   {t('data.languageLine', {
                     language: LANGUAGES[l.language].name,
-                    xp: l.xp.toLocaleString('en-US'),
+                    xp: l.xp.toLocaleString(uiLocale()),
                     games: l.games,
                   })}
                 </li>

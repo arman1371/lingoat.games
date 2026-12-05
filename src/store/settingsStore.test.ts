@@ -46,6 +46,26 @@ describe('settingsStore', () => {
     }
   });
 
+  it('persists the UI language and fills it in for saves made before it existed', async () => {
+    useSettingsStore.getState().set({ uiLang: 'fa' });
+    expect(JSON.parse(localStorage.getItem('lingoat.settings')!).state.uiLang).toBe('fa');
+
+    localStorage.setItem(
+      'lingoat.settings',
+      JSON.stringify({ state: { theme: 'dark' }, version: 2 }),
+    );
+    await useSettingsStore.persist.rehydrate();
+    expect(useSettingsStore.getState().uiLang).toBe(DEFAULT_SETTINGS.uiLang);
+    expect(useSettingsStore.getState().theme).toBe('dark');
+
+    localStorage.setItem(
+      'lingoat.settings',
+      JSON.stringify({ state: { uiLang: 'fa' }, version: 3 }),
+    );
+    await useSettingsStore.persist.rehydrate();
+    expect(useSettingsStore.getState().uiLang).toBe('fa');
+  });
+
   it('resolves theme and motion', () => {
     expect(resolveTheme('system', true)).toBe('dark');
     expect(resolveTheme('system', false)).toBe('light');

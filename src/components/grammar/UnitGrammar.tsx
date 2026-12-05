@@ -33,7 +33,7 @@ export function UnitGrammar({ unit }: { unit: Unit }) {
         <h2 id="unit-grammar-title" className="font-display text-lg font-semibold">
           {t('unit.grammar')}
         </h2>
-        <span className="ml-auto text-sm font-bold">
+        <span className="ms-auto text-sm font-bold">
           {topics.length === 1 ? t('grammar.topicsOne') : t('grammar.topics', { n: topics.length })}
         </span>
       </div>

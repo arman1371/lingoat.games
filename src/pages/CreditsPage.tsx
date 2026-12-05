@@ -7,6 +7,7 @@ import { label } from '@/content/builders';
 import { useContent } from '@/content/ContentProvider';
 import { imageUrl, photoPageUrl } from '@/content/images';
 import { t } from '@/i18n';
+import { FONT_CREDITS } from '@/lib/fonts';
 import { useImageManifest } from '@/lib/useImageManifest';
 
 const PAGE_SIZE = 50;
@@ -89,6 +90,27 @@ export function CreditsPage() {
           {t('credits.more')}
         </Button>
       ) : null}
+      <section aria-labelledby="font-credits" className="mt-4 flex flex-col gap-2">
+        <h2 id="font-credits" className="text-xl font-semibold text-ink">
+          {t('credits.fontsTitle')}
+        </h2>
+        <p className="text-muted">{t('credits.fontsIntro')}</p>
+        <ul className="flex flex-col gap-2">
+          {FONT_CREDITS.map((f) => (
+            <li key={f.pkg}>
+              <a href={f.licenseUrl} target="_blank" rel="noopener noreferrer" className="block">
+                <Card interactive className="flex flex-col p-3" lang="en" dir="ltr">
+                  <span className="font-bold text-ink">{f.name}</span>
+                  <span className="text-sm text-muted">
+                    {f.copyright} · SIL Open Font License 1.1
+                    <span className="sr-only"> {t('credits.opens')}</span>
+                  </span>
+                </Card>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
     </div>
   );
 }

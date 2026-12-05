@@ -1,10 +1,17 @@
 import { useEffect } from 'react';
+import { UI_LANGS } from '@/i18n/langs';
 import { resolveReducedMotion, resolveTheme, useSettingsStore } from '@/store/settingsStore';
 
 /** Applies theme + reduced-motion settings to <html>, following OS changes while on "system". */
 export function useApplySettings() {
   const theme = useSettingsStore((s) => s.theme);
   const motion = useSettingsStore((s) => s.motion);
+  const uiLang = useSettingsStore((s) => s.uiLang);
+
+  useEffect(() => {
+    document.documentElement.lang = uiLang;
+    document.documentElement.dir = UI_LANGS[uiLang].dir;
+  }, [uiLang]);
 
   useEffect(() => {
     const dark = window.matchMedia('(prefers-color-scheme: dark)');

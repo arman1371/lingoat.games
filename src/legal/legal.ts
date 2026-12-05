@@ -36,6 +36,10 @@ const impressumDe = (o: Operator) =>
       'Bildnachweise',
       'Die Wortfotos stammen von Pixabay und stehen unter der Pixabay-Inhaltslizenz. Die Urheber der einzelnen Fotos sind auf der Seite „Image credits“ genannt.',
     ],
+    [
+      'Schriftarten',
+      'Die App verwendet die Schriften Fredoka, Plus Jakarta Sans und Vazirmatn unter der SIL Open Font License 1.1. Urheberrechtsvermerke und Lizenztexte stehen auf der Seite „Image credits“.',
+    ],
   ]);
 
 const impressumEn = (o: Operator) =>
@@ -46,6 +50,10 @@ const impressumEn = (o: Operator) =>
     [
       'Image credits',
       'The word photos come from Pixabay and are used under the Pixabay Content License. The authors of the individual photos are named on the “Image credits” page.',
+    ],
+    [
+      'Fonts',
+      'The app uses the fonts Fredoka, Plus Jakarta Sans and Vazirmatn under the SIL Open Font License 1.1. Copyright notices and licence texts are on the “Image credits” page.',
     ],
   ]);
 

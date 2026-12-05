@@ -22,7 +22,7 @@ export function FullLessonLink({ lesson, intro = false }: { lesson: LessonId; in
           type="button"
           onClick={() => setOpen(true)}
           data-testid="full-lesson"
-          className="press flex min-h-16 w-full items-center gap-3 rounded-2xl border-2 border-primary-soft-line bg-surface p-3 pr-3.5 text-left shadow-[var(--shadow-1)] hover:bg-primary-soft"
+          className="press flex min-h-16 w-full items-center gap-3 rounded-2xl border-2 border-primary-soft-line bg-surface p-3 pe-3.5 text-start shadow-[var(--shadow-1)] hover:bg-primary-soft"
         >
           <span
             aria-hidden="true"
