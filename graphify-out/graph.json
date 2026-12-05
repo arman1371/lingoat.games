@@ -6642,7 +6642,7 @@
       "file_type": "code",
       "norm_label": "levelpage()",
       "source_file": "src/pages/LevelPage.tsx",
-      "source_location": "L20"
+      "source_location": "L23"
     },
     {
       "id": "src_pages_librarypage_gamelibrary",
@@ -25940,7 +25940,7 @@
       "file_type": "code",
       "norm_label": "node",
       "source_file": "src/pages/LevelPage.tsx",
-      "source_location": "L14"
+      "source_location": "L17"
     },
     {
       "id": "src_pages_levelpage_offsets",
@@ -25951,7 +25951,7 @@
       "file_type": "code",
       "norm_label": "offsets",
       "source_file": "src/pages/LevelPage.tsx",
-      "source_location": "L12"
+      "source_location": "L15"
     },
     {
       "id": "src_pages_librarypage",
@@ -221760,7 +221760,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/pages/LevelPage.tsx",
-      "source_location": "L12",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -221771,7 +221771,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/pages/LevelPage.tsx",
-      "source_location": "L14",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -221782,7 +221782,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/pages/LevelPage.tsx",
-      "source_location": "L20",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -225489,7 +225489,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "e2e/ui-language.spec.ts",
-      "source_location": "L64",
+      "source_location": "L66",
       "weight": 1.0
     },
     {
@@ -225501,7 +225501,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "e2e/ui-language.spec.ts",
-      "source_location": "L68",
+      "source_location": "L70",
       "weight": 1.0
     },
     {
@@ -227654,5 +227654,5 @@
       "source_file": "docs/adding-content.md"
     }
   ],
-  "built_at_commit": "615b642b3b11b8f342824192ab61925802926c6a"
+  "built_at_commit": "7ea94ce8b7b3ac68a998332740da75c937aab935"
 }

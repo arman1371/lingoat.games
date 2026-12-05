@@ -1,7 +1,7 @@
 # Graph Report - lingoat.games  (2026-12-05)
 
 ## Corpus Check
-- 849 files · ~1,360,174 words
+- 849 files · ~1,360,206 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 12 file(s) not represented in the graph (top: (none) 5, .css 2, .example 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `615b642b`
+- Built from commit: `7ea94ce8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1064,7 +1064,7 @@ Nodes (4): env(), limit(), Call, goodBody
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `react` connect `react` to `Gapfill.test.tsx`, `AppLayout.tsx`, `grammar/grammar.test.tsx`, `package.json`, `ActivityCard.tsx`, `ref_i18n`, `Clock.tsx`, `Icon.tsx`, `FeedbackBanner.tsx`, `Word photos`, `Toast.tsx`, `Tabs.tsx`, `controls.test.tsx`, `PlayPage.tsx`, `Button.tsx`, `@testing-library/react`, `ui.test.tsx`, `router.tsx`, `ReportButton.tsx`, `WordImage.tsx`, `content/schema.ts`?**
-  _High betweenness centrality (0.049) - this node is a cross-community bridge._
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
 - **Why does `UnitContent` connect `UnitContent` to `gap`, `activity`, `meta`, `sent`, `u1-registres.ts`, `kit.ts`, `b2-1/index.ts`, `tf`, `c1-2/index.ts`, `u4-zahlen.ts`, `fr-a1-2/helpers.ts`, `fr-a1-1/index.ts`, `vocabList`, `a1-1/index.ts`, `u3-nombres.ts`, `fr-c1-2/helpers.ts`, `u1-voyage.ts`, `u4-logement.ts`, `u11-sport.ts`, `fr-c1-1/helpers.ts`, `u7-tag.ts`, `builders.ts`, `u10-cause.ts`, `b1-1/helpers.ts`, `u2-fetes.ts`, `u3-sante.ts`, `u5-sentiments.ts`, `content/schema.ts`, `u3-logement.ts`, `u12-culture.ts`, `b2-2/index.ts`, `u8-temps.ts`, `fr-b1-1/index.ts`, `fr-b1-2/u7-ville.ts`, `fr-a1-1/u7-ville.ts`, `u6-travail.ts`, `u6-convaincre.ts`, `fr-b1-2/helpers.ts`, `say`, `u8-rapporter.ts`, `u9-etudes.ts`, `u6-subjonctif.ts`, `byDe`, `u8-cause.ts`, `u2-presenter.ts`, `fr-b1-2/index.ts`, `u3-recit.ts`, `b1-2/index.ts`, `u2-paysages.ts`, `a2-2/index.ts`, `u4-doute.ts`, `u6-table.ts`, `u5-planete.ts`, `fr-b2-1/helpers.ts`, `u8-etudes.ts`, `fr-a1-2/u5-sante.ts`, `u5-portrait.ts`, `u6-migrations.ts`, `u12-ville.ts`, `u1-identite.ts`, `b1-1/index.ts`, `u2-parcours.ts`, `u7-demarches.ts`, `u11-logement.ts`, `u10-cites.ts`, `u6-futur.ts`, `u3-souvenirs.ts`, `u2-humour.ts`, `u4-cause.ts`, `u5-concession.ts`, `u7-relief.ts`, `u8-institutions.ts`, `u9-debat.ts`, `u4-famille.ts`, `u7-cuisine.ts`, `u3-hypotheses.ts`, `u2-medias.ts`, `u1-parcours.ts`, `u1-journee.ts`, `u9-recit.ts`?**
   _High betweenness centrality (0.046) - this node is a cross-community bridge._
 - **Why does `vitest` connect `vitest` to `grammar/index.ts`, `lib.ts`, `translate.ts`, `package.json`, `fa.test.ts`, `worker/report.test.ts`, `guard.ts`, `worker/index.ts`, `upload.ts`?**
