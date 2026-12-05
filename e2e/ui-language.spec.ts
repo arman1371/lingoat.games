@@ -70,6 +70,21 @@ test.describe('in Persian', () => {
   }
 });
 
+test.describe('the German course in Persian', () => {
+  test.use({ locale: 'fa-IR' });
+
+  test('explains the units in Persian and switches back to English', async ({ page }) => {
+    await page.goto('/levels/a1-1/units/a1-1-hallo');
+    await expect(page.getByText('سلام و خداحافظی کردن').first()).toBeVisible();
+    await expect(page.getByText('Greet people and say goodbye')).toHaveCount(0);
+
+    await page.goto('/settings');
+    await page.getByText('English', { exact: true }).click();
+    await page.goto('/levels/a1-1/units/a1-1-hallo');
+    await expect(page.getByText('Greet people and say goodbye').first()).toBeVisible();
+  });
+});
+
 test('every bundled font ships its licence text', async ({ request }) => {
   for (const name of ['fredoka', 'plus-jakarta-sans', 'vazirmatn']) {
     const res = await request.get(`/licenses/fonts/${name}.txt`);

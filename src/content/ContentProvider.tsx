@@ -2,6 +2,16 @@ import { createContext, useContext, useEffect, useState, type ReactNode } from '
 import { buildIndex, type ContentIndex } from './index';
 import { LEVELS } from './levels';
 import type { LevelContent, LevelMeta } from './schema';
+import { loadPersianLevel, translateDeep } from './fa';
+import { useSettingsStore } from '@/store/settingsStore';
+
+/** The German course explains in Persian when the app language is Persian (packs that exist; the rest stays English). */
+async function loadLevel(level: LevelMeta, uiLang: string): Promise<LevelContent> {
+  const { default: content } = await level.load!();
+  if (uiLang !== 'fa' || level.language !== 'de') return content;
+  const dict = await loadPersianLevel(level.id);
+  return dict ? translateDeep(content, dict) : content;
+}
 
 type State =
   | { status: 'loading' }
@@ -18,6 +28,7 @@ interface Props {
 }
 
 export function ContentProvider({ children, content, levels = LEVELS }: Props) {
+  const uiLang = useSettingsStore((s) => s.uiLang);
   const [state, setState] = useState<State>(() =>
     content ? { status: 'ready', index: buildIndex(content) } : { status: 'loading' },
   );
@@ -25,10 +36,11 @@ export function ContentProvider({ children, content, levels = LEVELS }: Props) {
   useEffect(() => {
     if (content) return;
     let cancelled = false;
-    Promise.all(levels.filter((l) => l.status === 'available' && l.load).map((l) => l.load!()))
-      .then((mods) => {
-        if (!cancelled)
-          setState({ status: 'ready', index: buildIndex(mods.map((m) => m.default)) });
+    Promise.all(
+      levels.filter((l) => l.status === 'available' && l.load).map((l) => loadLevel(l, uiLang)),
+    )
+      .then((loaded) => {
+        if (!cancelled) setState({ status: 'ready', index: buildIndex(loaded) });
       })
       .catch((e: unknown) => {
         if (!cancelled)
@@ -40,7 +52,7 @@ export function ContentProvider({ children, content, levels = LEVELS }: Props) {
     return () => {
       cancelled = true;
     };
-  }, [content, levels]);
+  }, [content, levels, uiLang]);
 
   return <ContentContext.Provider value={state}>{children}</ContentContext.Provider>;
 }
