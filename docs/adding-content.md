@@ -102,7 +102,10 @@ unit text, activity titles/descriptions, custom prompts and options), add or upd
 `npx vitest run src/content/fa` lists what is missing (`translates every English string of the level`) and what is stale.
 Keep German words and examples in Latin script inside the Persian sentence, keep `**bold**`/`___`/emoji, and give strings
 that must stay different different Persian text (answer options must stay unique). Mini lessons live in
-`src/content/fa/lessons.ts`.
+`src/content/fa/lessons.ts`. Grammar lessons (`src/content/fa/grammar-<level>.ts`) are keyed by `hashText(English)`: list the
+English sentences of a level's topics with their hashes (walk `GRAMMAR_TOPICS` like `grammarStrings` in `fa.test.ts`), write
+the Persian, and add the pack to `GRAMMAR_DICTS`. Section headings such as `nachdem` that are only German terms may stay
+untranslated.
 
 ## Grammar lessons
 

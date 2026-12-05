@@ -144,8 +144,12 @@ the levels before it (the same English word keeps its meaning) and may override 
 `common.ts`). German text is never translated: id-like fields are skipped and a test fails if an entry would rewrite a
 German word (identical German/English words such as `April` stay as they are).
 
-Grammar lessons and unit notes go through the same dictionaries (`src/content/grammar/load.ts` builds a translated copy of
-the lessons for Persian users); the mini lessons shown after a mistake use `src/content/fa/lessons.ts` via `useLessons`.
+Grammar lessons and unit notes use the same `translateDeep`, but their packs (`src/content/fa/grammar-<level>.ts`, listed in
+`GRAMMAR_DICTS`) are keyed by `hashText(English)` – a 7-character hash – instead of the English text, because the lesson
+paragraphs are long; the generated files keep the English as a comment above each entry. `src/content/grammar/load.ts`
+builds a translated copy of the lessons for Persian users. The mini lessons shown after a mistake use
+`src/content/fa/lessons.ts` via `useLessons`. Covered so far: A1.1 – B1.2 lessons and all unit notes; B2.1 – C2.2 lessons
+fall back to English until their packs are added (the test only covers levels that have a pack).
 Anything without an entry (levels without a pack, French) falls back to English. `src/content/fa/fa.test.ts` checks that
 every pack covers its level, has no stale entries and keeps the translated level valid.
 
