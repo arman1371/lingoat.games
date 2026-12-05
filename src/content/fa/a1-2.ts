@@ -60,7 +60,7 @@ const a12: Dict = {
   'Say what you like, what fits and what you prefer':
     'گفتن اینکه چه چیزی را دوست دارید، چه چیزی اندازه است و چه چیزی را ترجیح می‌دهید',
   'gefallen, passen, stehen, gehören + dative (Die Jacke gefällt mir)':
-    'gefallen, passen, stehen, gehören + Dativ (Die Jacke gefällt mir)',
+    'gefallen, passen, stehen, gehören + dative (Die Jacke gefällt mir)',
   'Accusative pronouns: mich, dich, ihn, sie, es, uns, euch, sie':
     'ضمیرهای Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie',
   'Comparison: gut – besser – am besten; gern – lieber – am liebsten':
@@ -338,7 +338,7 @@ const a12: Dict = {
   grey: 'خاکستری',
   pink: 'صورتی',
   purple: 'بنفش',
-  orange: 'نارنجی',
+  orange: 'orange',
   'department store': 'فروشگاه بزرگ',
   department: 'بخش',
   checkout: 'صندوق',
@@ -375,7 +375,7 @@ const a12: Dict = {
   'It is sunny.': 'هوا آفتابی است.',
   'It is windy.': 'هوا بادی است.',
   'It is cloudy.': 'هوا ابری است.',
-  warm: 'گرم',
+  warm: 'warm',
   hot: 'داغ',
   cool: 'خنک',
   'What is the weather like?': 'هوا چطور است؟',
@@ -406,14 +406,14 @@ const a12: Dict = {
   January: 'ژانویه',
   February: 'فوریه',
   March: 'مارس',
-  April: 'آوریل',
+  April: 'April',
   May: 'مه',
   June: 'ژوئن',
   July: 'ژوئیه',
-  August: 'اوت',
-  September: 'سپتامبر',
+  August: 'August',
+  September: 'September',
   October: 'اکتبر',
-  November: 'نوامبر',
+  November: 'November',
   December: 'دسامبر',
   birthday: 'تولد',
   wedding: 'عروسی',
@@ -533,7 +533,7 @@ const a12: Dict = {
   'hard-working': 'سخت‌کوش',
   lazy: 'تنبل',
   slim: 'لاغر',
-  blond: 'بلوند',
+  blond: 'blond',
   beard: 'ریش',
   hair: 'مو',
   'long hair': 'موی بلند',
@@ -780,7 +780,7 @@ const a12: Dict = {
   'The flat has a balcony.': 'آپارتمان بالکن دارد.',
   'There is a garden behind the house.': 'پشت خانه یک باغ هست.',
   'es gibt + accusative: der Garten → einen Garten.':
-    'es gibt + Akkusativ: der Garten ← einen Garten.',
+    'es gibt + accusative: der Garten → einen Garten.',
   'The kitchen is next to the living room.': 'آشپزخانه کنار اتاق نشیمن است.',
   'We are looking for a flat with three rooms.': 'ما دنبال یک آپارتمان سه‌اتاقه می‌گردیم.',
   'mit + dative; the plural dative adds -n: Zimmern.':
@@ -897,10 +897,10 @@ const a12: Dict = {
   'war or hatte?': 'war یا hatte؟',
   'The simple past of sein and haben.': 'گذشتهٔ ساده sein و haben.',
   'Yesterday I was ill.': 'دیروز من بیمار بودم.',
-  'sein → war (ich / er / sie / es).': 'sein ← war (ich / er / sie / es).',
+  'sein → war (ich / er / sie / es).': 'sein → war (ich / er / sie / es).',
   'Last year we were in Vienna.': 'سال گذشته ما در وین بودیم.',
   'He had no time.': 'او وقت نداشت.',
-  'haben → hatte (ich / er / sie / es).': 'haben ← hatte (ich / er / sie / es).',
+  'haben → hatte (ich / er / sie / es).': 'haben → hatte (ich / er / sie / es).',
   'You were not in the office yesterday.': 'شما دیروز در دفتر نبودید.',
   'Two years ago I had a job in Hamburg.': 'دو سال پیش در هامبورگ شغلی داشتم.',
   'You were very tired yesterday.': 'تو دیروز خیلی خسته بودی.',
@@ -980,7 +980,7 @@ const a12: Dict = {
   'In the past: Ich war …': 'در گذشته: Ich war …',
   'hatte + noun (Zeit)': 'hatte + اسم (Zeit)',
   'seit = for; vor = ago': 'seit = به‌مدت؛ vor = پیش',
-  'arbeiten → haben': 'arbeiten ← haben',
+  'arbeiten → haben': 'arbeiten → haben',
   'fahren (movement) → sein': 'fahren (حرکت) ← sein',
   'Jobs, job ads, war/hatte and Perfekt in one final round.':
     'شغل‌ها، آگهی‌های استخدام، war/hatte و Perfekt در یک دور پایانی.',
@@ -1123,7 +1123,7 @@ const a12: Dict = {
   'After a modal verb the infinitive goes to the end: bleiben.':
     'بعد از فعل وجهی مصدر به انتها می‌رود: bleiben.',
   'Sie-imperative: Trinken Sie …': 'امر Sie: Trinken Sie …',
-  'nehmen: Nimm! (e → i)': 'nehmen: Nimm! (e ← i)',
+  'nehmen: Nimm! (e → i)': 'nehmen: Nimm! (e → i)',
   'helfen takes the dative: mir.': 'helfen Dativ می‌گیرد: mir.',
   'Body, dative pronouns, modal verbs and imperative in one final round.':
     'بدن، ضمیرهای Dativ، فعل‌های وجهی و امر در یک دور پایانی.',
@@ -1198,7 +1198,7 @@ const a12: Dict = {
   'Can I try on the shoes?': 'می‌توانم کفش‌ها را پرو کنم؟',
   'It suits you very well.': 'خیلی به تو می‌آید.',
   'I will take it. (the coat)': 'آن را می‌خرم. (پالتو)',
-  'der Mantel → ihn.': 'der Mantel ← ihn.',
+  'der Mantel → ihn.': 'der Mantel → ihn.',
   'The shirt is cheaper than the jacket.': 'پیراهن از ژاکت ارزان‌تر است.',
   'I like red best.': 'قرمز را از همه بیشتر دوست دارم.',
   'The children’s department is on the second floor.': 'بخش بچگانه در طبقهٔ دوم است.',
@@ -1230,7 +1230,7 @@ const a12: Dict = {
   'Here is a blue jacket. Would you like to try it on?': 'این یک ژاکت آبی است. می‌خواهید پرو کنید؟',
   'How do you like the jacket?': 'ژاکت را چطور می‌پسندید؟',
   'gefallen takes the dative: mir.': 'gefallen Dativ می‌گیرد: mir.',
-  'die Jacke → sie.': 'die Jacke ← sie.',
+  'die Jacke → sie.': 'die Jacke → sie.',
   'Size S will surely fit you better.': 'سایز S حتماً بهتر اندازهٔ شما است.',
   'nehmen takes the accusative: sie.': 'nehmen حالت مفعولی می‌گیرد: sie.',
   'Asking a friend': 'پرسیدن از یک دوست',
@@ -1376,11 +1376,11 @@ const a12: Dict = {
   'The Perfekt needs the participle gemacht.': 'Perfekt اسم مفعول gemacht را لازم دارد.',
   'Holiday blitz': 'مسابقهٔ سریع تعطیلات',
   'Perfekt, war/hatte and denn – true or false?': 'Perfekt, war/hatte و denn – درست یا نادرست؟',
-  'buchen → haben': 'buchen ← haben',
+  'buchen → haben': 'buchen → haben',
   'denn does not change the word order: es regnet.':
     'denn ترتیب واژه‌ها را تغییر نمی‌دهد: es regnet.',
   'war + adjective': 'war + صفت',
-  'gehen → ist gegangen': 'gehen ← ist gegangen',
+  'gehen → ist gegangen': 'gehen → ist gegangen',
   'Weather, holidays, Perfekt and conjunctions in one final round.':
     'هوا، تعطیلات، Perfekt و حرف‌های ربط در یک دور پایانی.',
   'fahren to a place is a movement, so the Perfekt uses sein: wir sind gefahren.':
@@ -1496,7 +1496,7 @@ const a12: Dict = {
   'After der in the nominative: erste.': 'بعد از der در حالت فاعلی: erste.',
   'schenken + dative: dir.': 'schenken + Dativ: dir.',
   'gratulieren + dative: ihm.': 'gratulieren + Dativ: ihm.',
-  'die Party → zu meiner Party.': 'die Party ← zu meiner Party.',
+  'die Party → zu meiner Party.': 'die Party → zu meiner Party.',
   'Months, dates, dative and invitations in one final round.':
     'ماه‌ها، تاریخ‌ها، Dativ و دعوت‌ها در یک دور پایانی.',
 
@@ -1532,7 +1532,7 @@ const a12: Dict = {
   'Ich hätte gern … = I would like …': 'Ich hätte gern … = من … می‌خواهم',
   'Could I make a quick call?': 'می‌توانم یک تماس کوتاه بگیرم؟',
   'Could you pass me the salt, please?': 'لطفاً نمک را به من می‌دهید؟',
-  'du → könntest.': 'du ← könntest.',
+  'du → könntest.': 'du → könntest.',
   'We would like to come earlier.': 'ما دوست داریم زودتر بیاییم.',
   'würde, könnte, hätte, möchte': 'würde, könnte, hätte, möchte',
   'The polite verb forms.': 'شکل‌های مؤدبانهٔ فعل.',
@@ -1593,7 +1593,7 @@ const a12: Dict = {
   'Days of the week: am Mittwoch.': 'روزهای هفته: am Mittwoch.',
   'Yes, Wednesday at half past ten works. What is your name and phone number?':
     'بله، چهارشنبه ساعت ده‌ونیم خوب است. اسم و شمارهٔ تلفن شما چیست؟',
-  'die Nummer → meine Nummer.': 'die Nummer ← meine Nummer.',
+  'die Nummer → meine Nummer.': 'die Nummer → meine Nummer.',
   'Possessive article: mein Name.': 'صفت ملکی: mein Name.',
   'Good, see you on Wednesday!': 'خوب، چهارشنبه می‌بینمتان!',
   'This is a goodbye, not a greeting.': 'این خداحافظی است، نه سلام.',
@@ -1622,7 +1622,7 @@ const a12: Dict = {
     'شکل‌های مؤدبانه، صفت‌های ملکی و ترتیب واژه‌ها – درست یا نادرست؟',
   'Polite wish: würde.': 'خواستهٔ مؤدبانه: würde.',
   'After a modal verb: infinitive helfen.': 'بعد از فعل وجهی: مصدر helfen.',
-  'Frau → geehrte.': 'Frau ← geehrte.',
+  'Frau → geehrte.': 'Frau → geehrte.',
   'anrufen is separable.': 'anrufen جداشدنی است.',
   'Days: am Montag.': 'روزها: am Montag.',
   'Accusative masculine: meinen Brief.': 'مفعولی مذکر: meinen Brief.',
@@ -1729,7 +1729,7 @@ const a12: Dict = {
     'فعل وجهی در جایگاه دوم و مصدر در انتهاست.',
   'der Wohnsitz is masculine: meinen (accusative).': 'der Wohnsitz مذکر است: meinen (مفعولی).',
   'Do you have your ID with you?': 'کارت شناساییتان همراهتان است؟',
-  'der Reisepass → mein Reisepass.': 'der Reisepass ← mein Reisepass.',
+  'der Reisepass → mein Reisepass.': 'der Reisepass → mein Reisepass.',
   'Possessive article: mein.': 'صفت ملکی: mein.',
   'Please fill in this form and sign here.': 'لطفاً این فرم را پر کنید و اینجا را امضا کنید.',
   'Wer asks about people; ask for a meaning with was.':
@@ -1743,9 +1743,9 @@ const a12: Dict = {
   'Customer service, hello. What can I do for you?':
     'خدمات مشتریان، بفرمایید. چه کمکی از من برمی‌آید؟',
   'ankommen (movement) uses sein.': 'ankommen (حرکت) از sein استفاده می‌کند.',
-  'das Paket → mein Paket.': 'das Paket ← mein Paket.',
+  'das Paket → mein Paket.': 'das Paket → mein Paket.',
   'I am sorry. Do you have your order number?': 'متأسفم. شمارهٔ سفارش‌تان را دارید؟',
-  'die Bestellnummer → sie.': 'die Bestellnummer ← sie.',
+  'die Bestellnummer → sie.': 'die Bestellnummer → sie.',
   'suchen takes the accusative: sie.': 'suchen حالت مفعولی می‌گیرد: sie.',
   'We will send you the parcel again. Is that all right?':
     'بسته را دوباره برایتان می‌فرستیم. مشکلی ندارد؟',
@@ -1757,12 +1757,12 @@ const a12: Dict = {
   'umtauschen is separable: ich tausche … um.': 'umtauschen جداشدنی است: ich tausche … um.',
   'Es ist kaputt (sein + adjective).': 'Es ist kaputt (sein + صفت).',
   'Do you have the receipt?': 'رسید را دارید؟',
-  'die Quittung → sie.': 'die Quittung ← sie.',
+  'die Quittung → sie.': 'die Quittung → sie.',
   'After “ist” use the nominative: sie.': 'بعد از «ist» حالت فاعلی به کار می‌رود: sie.',
   'Office blitz': 'مسابقهٔ سریع اداره',
   'Pronouns, possessives and word order – true or false?':
     'ضمیرها، صفت‌های ملکی و ترتیب واژه‌ها – درست یا نادرست؟',
-  'die Rechnung → sie.': 'die Rechnung ← sie.',
+  'die Rechnung → sie.': 'die Rechnung → sie.',
   'ausfüllen is separable.': 'ausfüllen جداشدنی است.',
   'Accusative masculine: Ihren Ausweis.': 'مفعولی مذکر: Ihren Ausweis.',
   'Forms, service, pronouns and possessives in one final round.':
@@ -1886,7 +1886,7 @@ const a12: Dict = {
   'Plural without an article: kurze Haare.': 'جمع بدون حرف تعریف: kurze Haare.',
   'ist + adjective, hat + noun.': 'ist + صفت، hat + اسم.',
   'Is he wearing glasses?': 'عینک دارد؟',
-  'die Brille → eine Brille.': 'die Brille ← eine Brille.',
+  'die Brille → eine Brille.': 'die Brille → eine Brille.',
   'sein + adjective: Er ist sehr nett.': 'sein + صفت: Er ist sehr nett.',
   'A neighbour knocks': 'همسایه در می‌زند',
   'It is half past ten in the evening and your music is loud.':
@@ -1898,7 +1898,7 @@ const a12: Dict = {
   'Thanks. And please remember the rubbish: you must not put it in front of the door.':
     'ممنون. و لطفاً زباله را یادتان باشد: نباید جلوی در بگذارید.',
   'When you put something somewhere, ask Wohin?': 'وقتی چیزی را جایی می‌گذارید، بپرسید Wohin؟',
-  'der Müll → ihn.': 'der Müll ← ihn.',
+  'der Müll → ihn.': 'der Müll → ihn.',
   'Into the bin in the courtyard.': 'در سطل حیاط.',
   'für takes the accusative: den Tipp.': 'für حالت مفعولی می‌گیرد: den Tipp.',
   'Plans and dreams': 'برنامه‌ها و رؤیاها',

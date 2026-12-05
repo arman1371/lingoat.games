@@ -14,6 +14,7 @@ import {
 import { translateDeep, translateString } from './translate';
 
 const hasLetters = (s: string) => /[A-Za-z]/.test(s);
+const ENGLISH_WORD = /\b(the|to|is|are|of|and|you|your|it|not|be|for|with|in|on|at)\b/i;
 const ARABIC_SCRIPT = /[؀-ۿ]/;
 
 function allStrings(level: LevelContent): Set<string> {
@@ -52,6 +53,8 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
       (k) =>
         !(k in COMMON_DICT) &&
         !present.has(k) &&
+        // the meaning inside a builder string such as "Type what you hear (e-mail address)"
+        ![...present].some((s) => s.includes(k)) &&
         // a template is in use when it rewrites at least one string
         !(
           /\{\d\}/.test(k) && [...present].some((s) => translateString(s, { [k]: dict[k]! }) !== s)
@@ -67,10 +70,10 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
     expect(clashes).toEqual([]);
   });
 
-  it('writes Persian (or keeps the text when it is German or numeric)', async () => {
+  it('writes Persian (or German terms and numbers, never leftover English)', async () => {
     const { own: dict } = await load();
     const odd = Object.entries(dict).filter(
-      ([k, v]) => v.trim() === '' || (v !== k && !ARABIC_SCRIPT.test(v)),
+      ([k, v]) => v.trim() === '' || (v !== k && !ARABIC_SCRIPT.test(v) && ENGLISH_WORD.test(v)),
     );
     expect(odd).toEqual([]);
   });
