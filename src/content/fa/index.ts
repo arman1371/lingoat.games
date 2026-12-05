@@ -7,16 +7,30 @@ export { default as COMMON_DICT } from './common';
 
 type Loader = () => Promise<{ default: Dict }>;
 
-/** Persian packs by level id; levels without one stay English. Each is its own chunk, loaded only for Persian users. */
+/**
+ * Persian packs, in teaching order. A level also uses the packs of the levels before it (the same
+ * English word keeps its Persian meaning) and may override them where the word means something else
+ * (orange the colour, not the fruit). Levels without a pack stay English. Each pack is its own chunk,
+ * loaded only for Persian users.
+ */
 const LEVEL_DICTS: Readonly<Record<string, Loader>> = {
   'a1-1': () => import('./a1-1'),
+  'a1-2': () => import('./a1-2'),
 };
 
 export const PERSIAN_LEVEL_IDS: readonly string[] = Object.keys(LEVEL_DICTS);
 
+/** The entries a level's own pack defines. */
+export async function loadOwnPersianLevel(levelId: string): Promise<Dict | undefined> {
+  return (await LEVEL_DICTS[levelId]?.())?.default;
+}
+
+/** Everything the level's English text is translated with: shared patterns, earlier levels, then its own pack. */
 export async function loadPersianLevel(levelId: string): Promise<Dict | undefined> {
-  const level = (await LEVEL_DICTS[levelId]?.())?.default;
-  return level && { ...common, ...level };
+  const upTo = PERSIAN_LEVEL_IDS.indexOf(levelId);
+  if (upTo < 0) return undefined;
+  const packs = await Promise.all(PERSIAN_LEVEL_IDS.slice(0, upTo + 1).map(loadOwnPersianLevel));
+  return Object.assign({}, common, ...packs);
 }
 
 /** Full grammar lessons and the unit notes, one pack per grammar file; merged into one dictionary. */

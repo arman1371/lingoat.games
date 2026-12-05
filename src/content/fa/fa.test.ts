@@ -4,7 +4,13 @@ import { label } from '../builders';
 import { LevelContentSchema, type LevelContent } from '../schema';
 import { englishStrings } from './fields';
 import { LESSONS } from '../lessons';
-import { COMMON_DICT, LESSON_DICT, PERSIAN_LEVEL_IDS, loadPersianLevel } from './index';
+import {
+  COMMON_DICT,
+  LESSON_DICT,
+  PERSIAN_LEVEL_IDS,
+  loadOwnPersianLevel,
+  loadPersianLevel,
+} from './index';
 import { translateDeep, translateString } from './translate';
 
 const hasLetters = (s: string) => /[A-Za-z]/.test(s);
@@ -23,11 +29,12 @@ function allStrings(level: LevelContent): Set<string> {
 
 describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
   const load = async () => {
-    const [{ default: level }, dict] = await Promise.all([
+    const [{ default: level }, dict, own] = await Promise.all([
       LEVELS.find((l) => l.id === levelId)!.load!(),
       loadPersianLevel(levelId),
+      loadOwnPersianLevel(levelId),
     ]);
-    return { level, dict: dict! };
+    return { level, dict: dict!, own: own! };
   };
 
   it('translates every English string of the level', async () => {
@@ -39,7 +46,7 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
   });
 
   it('has no stale entries', async () => {
-    const { level, dict } = await load();
+    const { level, own: dict } = await load();
     const present = allStrings(level);
     const stale = Object.keys(dict).filter(
       (k) =>
@@ -54,14 +61,14 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
   });
 
   it('never rewrites German text', async () => {
-    const { level, dict } = await load();
+    const { level, own: dict } = await load();
     const german = new Set(level.vocab.flatMap((v) => [v.de, label(v)]));
     const clashes = Object.keys(dict).filter((k) => german.has(k) && dict[k] !== k);
     expect(clashes).toEqual([]);
   });
 
   it('writes Persian (or keeps the text when it is German or numeric)', async () => {
-    const { dict } = await load();
+    const { own: dict } = await load();
     const odd = Object.entries(dict).filter(
       ([k, v]) => v.trim() === '' || (v !== k && !ARABIC_SCRIPT.test(v)),
     );
