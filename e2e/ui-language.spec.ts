@@ -57,9 +57,11 @@ test.describe('in Persian', () => {
     ['settings', '/settings'],
     ['library', '/library'],
     ['credits', '/credits'],
+    ['level', '/levels/a1-2'],
   ] as const) {
     test(`${label} has no accessibility violations and fits the screen`, async ({ page }) => {
       await page.goto(path);
+      await page.getByRole('heading', { level: 1 }).waitFor();
       await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
       await expectNoViolations(page, `${label} (fa)`);
       const overflow = await page.evaluate(
