@@ -11,6 +11,7 @@ import {
   LESSON_DICT,
   PERSIAN_LEVEL_IDS,
   loadOwnPersianLevel,
+  loadPersianGrammar,
   loadPersianLevel,
 } from './index';
 import { hashText, translateDeep, translateString } from './translate';
@@ -160,7 +161,7 @@ describe('Persian grammar lessons', () => {
 
   describe.each(Object.keys(GRAMMAR_DICTS))('pack %s', (level) => {
     it('translates every English sentence of its lessons', async () => {
-      const dict = await load(level);
+      const dict = await loadPersianGrammar();
       const missing = [...grammarStrings(topicsOf(level)).prose].filter(
         (s) => /[A-Za-z]/.test(s) && dict[hashText(s)] === undefined && !/[äöüß]/.test(s),
       );
@@ -170,7 +171,7 @@ describe('Persian grammar lessons', () => {
     it('has no stale entries', async () => {
       const dict = await load(level);
       const used = new Set(
-        [...grammarStrings(topicsOf(level)).all, ...grammarStrings(UNIT_TOPICS).all].map(hashText),
+        [...grammarStrings(GRAMMAR_TOPICS).all, ...grammarStrings(UNIT_TOPICS).all].map(hashText),
       );
       expect(Object.keys(dict).filter((k) => !used.has(k))).toEqual([]);
     });

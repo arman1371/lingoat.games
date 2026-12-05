@@ -41,6 +41,7 @@ export async function loadPersianLevel(levelId: string): Promise<Dict | undefine
  */
 export const GRAMMAR_DICTS: Readonly<Record<string, Loader>> = {
   'a1-1': () => import('./grammar-a1-1'),
+  'a1-2': () => import('./grammar-a1-2'),
 };
 
 /** Mini lessons shown after a wrong answer. */
