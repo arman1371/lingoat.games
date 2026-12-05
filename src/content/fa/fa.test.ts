@@ -3,7 +3,8 @@ import { LEVELS } from '../levels';
 import { label } from '../builders';
 import { LevelContentSchema, type LevelContent } from '../schema';
 import { englishStrings } from './fields';
-import { PERSIAN_LEVEL_IDS, loadPersianLevel } from './index';
+import { LESSONS } from '../lessons';
+import { LESSON_DICT, PERSIAN_LEVEL_IDS, loadPersianLevel } from './index';
 import { translateDeep } from './translate';
 
 const PATTERN_KEY = 'Type what you hear ({})';
@@ -63,5 +64,23 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
   it('keeps the translated level valid', async () => {
     const { level, dict } = await load();
     expect(() => LevelContentSchema.parse(translateDeep(level, dict))).not.toThrow();
+  });
+});
+
+describe('Persian mini lessons', () => {
+  const german = Object.entries(LESSONS).filter(([id]) => !id.startsWith('fr-'));
+
+  it('translate every German mini lesson (title and rule)', async () => {
+    const { default: dict } = await LESSON_DICT();
+    const missing = german
+      .flatMap(([, l]) => [l.title, l.rule])
+      .filter((s) => dict[s] === undefined);
+    expect(missing).toEqual([]);
+  });
+
+  it('have no stale entries', async () => {
+    const { default: dict } = await LESSON_DICT();
+    const present = new Set(german.flatMap(([, l]) => [l.title, l.rule]));
+    expect(Object.keys(dict).filter((k) => !present.has(k))).toEqual([]);
   });
 });

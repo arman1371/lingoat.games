@@ -66,24 +66,33 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   ...FRC22_TOPICS,
 ];
 
-export const GRAMMAR_TOPIC_BY_ID: ReadonlyMap<string, GrammarTopic> = new Map(
-  GRAMMAR_TOPICS.map((t) => [t.id, t]),
+/** Lookup helpers over a set of topics; the Persian overlay builds a second set from translated copies. */
+export function createGrammar(
+  topics: readonly GrammarTopic[],
+  unitTopics: Record<string, UnitTopicRef[]>,
+) {
+  const byId: ReadonlyMap<string, GrammarTopic> = new Map(topics.map((t) => [t.id, t]));
+  return {
+    GRAMMAR_TOPICS: topics,
+    UNIT_TOPICS: unitTopics,
+    GRAMMAR_TOPIC_BY_ID: byId,
+    grammarTopic: (id: string | undefined): GrammarTopic | undefined =>
+      id ? byId.get(id) : undefined,
+    /** The topics a unit teaches, with the unit's note; topics that are not written yet are left out. */
+    topicsOfUnit: (unitId: string): { topic: GrammarTopic; note?: string }[] =>
+      (unitTopics[unitId] ?? []).flatMap((ref: UnitTopicRef) => {
+        const topic = byId.get(ref.topic);
+        return topic ? [{ topic, note: ref.note }] : [];
+      }),
+    /** Units that link to a topic, in unit-id order of the mapping. */
+    unitsOfTopic: (id: string): string[] =>
+      Object.entries(unitTopics)
+        .filter(([, refs]) => refs.some((r) => r.topic === id))
+        .map(([unitId]) => unitId),
+  };
+}
+
+export const { GRAMMAR_TOPIC_BY_ID, grammarTopic, topicsOfUnit, unitsOfTopic } = createGrammar(
+  GRAMMAR_TOPICS,
+  UNIT_TOPICS,
 );
-
-export const grammarTopic = (id: string | undefined): GrammarTopic | undefined =>
-  id ? GRAMMAR_TOPIC_BY_ID.get(id) : undefined;
-
-/** The topics a unit teaches, with the unit's note; topics that are not written yet are left out. */
-export function topicsOfUnit(unitId: string): { topic: GrammarTopic; note?: string }[] {
-  return (UNIT_TOPICS[unitId] ?? []).flatMap((ref: UnitTopicRef) => {
-    const topic = GRAMMAR_TOPIC_BY_ID.get(ref.topic);
-    return topic ? [{ topic, note: ref.note }] : [];
-  });
-}
-
-/** Units that link to a topic, in unit-id order of the mapping. */
-export function unitsOfTopic(id: string): string[] {
-  return Object.entries(UNIT_TOPICS)
-    .filter(([, refs]) => refs.some((r) => r.topic === id))
-    .map(([unitId]) => unitId);
-}

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '@/app/language';
-import { LESSONS, type LessonId } from '@/content/lessons';
+import type { LessonId } from '@/content/lessons';
+import { useLessons } from '@/components/grammar/useLessons';
 import { FullLessonLink } from '@/components/grammar/FullLessonLink';
 import { Button } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
@@ -24,7 +25,8 @@ export function MistakeHint({ why, lesson }: Props) {
   const language = useLanguage();
   const fallback = useActivityLesson();
   const id = lesson ?? fallback;
-  const l = id ? LESSONS[id] : undefined;
+  const lessonOf = useLessons();
+  const l = id ? lessonOf(id) : undefined;
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDialogElement>(null);
 

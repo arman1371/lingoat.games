@@ -11,13 +11,14 @@ import { Segment } from '@/components/ui/Segment';
 import { StatePanel } from '@/components/ui/StatePanel';
 import { useContent } from '@/content/ContentProvider';
 import { grammarTopic } from '@/content/grammar';
-import { LESSONS } from '@/content/lessons';
+import { useLessons } from '@/components/grammar/useLessons';
 import { buildNotebook, weakSpotKeys } from '@/lib/notebook';
 import { t } from '@/i18n';
 
 type View = 'words' | 'grammar';
 
 export function NotebookPage() {
+  const lessonOf = useLessons();
   const content = useContent();
   const navigate = useNavigate();
   const weak = useProgress((s) => s.weak);
@@ -91,7 +92,7 @@ export function NotebookPage() {
                     interactive={!!grammarTopic(g.lesson)}
                     className="flex min-h-11 items-center justify-between gap-3"
                   >
-                    <span className="font-extrabold text-ink">{LESSONS[g.lesson].title}</span>
+                    <span className="font-extrabold text-ink">{lessonOf(g.lesson).title}</span>
                     <Tag tone="error">×{g.score}</Tag>
                   </Card>
                 );

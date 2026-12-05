@@ -46,6 +46,13 @@ const SKIP_KEYS = new Set([
   'plural',
   'de',
   'verb',
+  // grammar lessons
+  'type',
+  'level',
+  'related',
+  'sources',
+  'example',
+  'highlightRow',
 ]);
 
 /** Copy of `value` with every string found in `dict` replaced (object keys are never touched). */
