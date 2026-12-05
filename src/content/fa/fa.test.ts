@@ -4,14 +4,16 @@ import { label } from '../builders';
 import { LevelContentSchema, type LevelContent } from '../schema';
 import { englishStrings } from './fields';
 import { LESSONS } from '../lessons';
+import { GRAMMAR_TOPICS, UNIT_TOPICS } from '../grammar';
 import {
   COMMON_DICT,
+  GRAMMAR_DICTS,
   LESSON_DICT,
   PERSIAN_LEVEL_IDS,
   loadOwnPersianLevel,
   loadPersianLevel,
 } from './index';
-import { translateDeep, translateString } from './translate';
+import { hashText, translateDeep, translateString } from './translate';
 
 const hasLetters = (s: string) => /[A-Za-z]/.test(s);
 const ENGLISH_WORD = /\b(the|to|is|are|of|and|you|your|it|not|be|for|with|in|on|at)\b/i;
@@ -99,5 +101,83 @@ describe('Persian mini lessons', () => {
     const { default: dict } = await LESSON_DICT();
     const present = new Set<string>(german.flatMap(([, l]) => [l.title, l.rule]));
     expect(Object.keys(dict).filter((k) => !present.has(k))).toEqual([]);
+  });
+});
+
+/** Keys whose strings are always English prose in the grammar topics (cells and list items are mixed with German). */
+const GRAMMAR_ENGLISH_KEYS = new Set([
+  'title',
+  'tagline',
+  'summary',
+  'heading',
+  'text',
+  'caption',
+  'en',
+  'question',
+]);
+const SKIPPED = new Set([
+  'id',
+  'type',
+  'level',
+  'related',
+  'sources',
+  'example',
+  'highlightRow',
+  'de',
+  'kind',
+]);
+
+function grammarStrings(
+  value: unknown,
+  key = '',
+  out = { all: new Set<string>(), prose: new Set<string>() },
+) {
+  if (typeof value === 'string') {
+    out.all.add(value);
+    if (GRAMMAR_ENGLISH_KEYS.has(key)) out.prose.add(value);
+  } else if (Array.isArray(value)) value.forEach((v) => grammarStrings(v, key, out));
+  else if (value && typeof value === 'object')
+    for (const [k, v] of Object.entries(value)) if (!SKIPPED.has(k)) grammarStrings(v, k, out);
+  return out;
+}
+
+describe('Persian grammar lessons', () => {
+  const load = async (level: string) => (await GRAMMAR_DICTS[level]!()).default;
+  const topicsOf = (level: string) => GRAMMAR_TOPICS.filter((t) => t.level === level);
+
+  it('never gives two English strings the same key', () => {
+    const seen = new Map<string, string>();
+    const clashes: string[] = [];
+    for (const t of GRAMMAR_TOPICS) {
+      for (const s of grammarStrings(t).all) {
+        const h = hashText(s);
+        if (seen.has(h) && seen.get(h) !== s) clashes.push(s);
+        seen.set(h, s);
+      }
+    }
+    expect(clashes).toEqual([]);
+  });
+
+  describe.each(Object.keys(GRAMMAR_DICTS))('pack %s', (level) => {
+    it('translates every English sentence of its lessons', async () => {
+      const dict = await load(level);
+      const missing = [...grammarStrings(topicsOf(level)).prose].filter(
+        (s) => /[A-Za-z]/.test(s) && dict[hashText(s)] === undefined && !/[äöüß]/.test(s),
+      );
+      expect(missing).toEqual([]);
+    });
+
+    it('has no stale entries', async () => {
+      const dict = await load(level);
+      const used = new Set(
+        [...grammarStrings(topicsOf(level)).all, ...grammarStrings(UNIT_TOPICS).all].map(hashText),
+      );
+      expect(Object.keys(dict).filter((k) => !used.has(k))).toEqual([]);
+    });
+
+    it('writes Persian', async () => {
+      const dict = await load(level);
+      expect(Object.values(dict).filter((v) => v.trim() === '')).toEqual([]);
+    });
   });
 });

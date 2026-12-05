@@ -29,9 +29,30 @@ function templatesOf(dict: Dict): Template[] {
   return list;
 }
 
-export function translateString(s: string, dict: Dict): string {
-  const hit = dict[s];
+/**
+ * Short stable key of an English string (53-bit hash, 7 base-36 characters). The grammar packs are keyed by it
+ * instead of the English text, which would double their size; the generated files keep the English as a comment.
+ */
+export function hashText(s: string): string {
+  let h1 = 0xdeadbeef;
+  let h2 = 0x41c6ce57;
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 2654435761);
+    h2 = Math.imul(h2 ^ c, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36).padStart(11, '0').slice(-7);
+}
+
+export type KeyOf = (s: string) => string;
+const plainKey: KeyOf = (s) => s;
+
+export function translateString(s: string, dict: Dict, keyOf: KeyOf = plainKey): string {
+  const hit = dict[keyOf(s)];
   if (hit !== undefined) return hit;
+  if (keyOf !== plainKey) return s;
   for (const { re, out } of templatesOf(dict)) {
     const m = re.exec(s);
     if (m)
@@ -75,12 +96,15 @@ const SKIP_KEYS = new Set([
 ]);
 
 /** Copy of `value` with every string found in `dict` replaced (object keys are never touched). */
-export function translateDeep<T>(value: T, dict: Dict): T {
-  if (typeof value === 'string') return translateString(value, dict) as T;
-  if (Array.isArray(value)) return value.map((v) => translateDeep(v, dict)) as T;
+export function translateDeep<T>(value: T, dict: Dict, keyOf: KeyOf = plainKey): T {
+  if (typeof value === 'string') return translateString(value, dict, keyOf) as T;
+  if (Array.isArray(value)) return value.map((v) => translateDeep(v, dict, keyOf)) as T;
   if (value && typeof value === 'object') {
     return Object.fromEntries(
-      Object.entries(value).map(([k, v]) => [k, SKIP_KEYS.has(k) ? v : translateDeep(v, dict)]),
+      Object.entries(value).map(([k, v]) => [
+        k,
+        SKIP_KEYS.has(k) ? v : translateDeep(v, dict, keyOf),
+      ]),
     ) as T;
   }
   return value;

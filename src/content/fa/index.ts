@@ -2,7 +2,7 @@ import common from './common';
 import type { Dict } from './translate';
 
 export type { Dict } from './translate';
-export { translateDeep } from './translate';
+export { translateDeep, hashText } from './translate';
 export { default as COMMON_DICT } from './common';
 
 type Loader = () => Promise<{ default: Dict }>;
@@ -35,13 +35,18 @@ export async function loadPersianLevel(levelId: string): Promise<Dict | undefine
   return Object.assign({}, common, ...packs);
 }
 
-/** Full grammar lessons and the unit notes, one pack per grammar file; merged into one dictionary. */
-export const GRAMMAR_DICTS: readonly Loader[] = [];
+/**
+ * Full grammar lessons, one pack per grammar file (by level). Unlike the level packs these are keyed by
+ * `hashText(English)` – see translate.ts – and also carry the unit notes.
+ */
+export const GRAMMAR_DICTS: Readonly<Record<string, Loader>> = {
+  'a1-1': () => import('./grammar-a1-1'),
+};
 
 /** Mini lessons shown after a wrong answer. */
 export const LESSON_DICT: Loader = () => import('./lessons');
 
 export async function loadPersianGrammar(): Promise<Dict> {
-  const packs = await Promise.all(GRAMMAR_DICTS.map((load) => load()));
+  const packs = await Promise.all(Object.values(GRAMMAR_DICTS).map((load) => load()));
   return Object.assign({}, ...packs.map((m) => m.default));
 }

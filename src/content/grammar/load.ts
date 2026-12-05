@@ -26,8 +26,8 @@ async function loadPersian(): Promise<GrammarModule> {
   return {
     ...base,
     ...createGrammar(
-      fa.translateDeep(base.GRAMMAR_TOPICS, dict),
-      fa.translateDeep(base.UNIT_TOPICS, dict),
+      fa.translateDeep(base.GRAMMAR_TOPICS, dict, fa.hashText),
+      fa.translateDeep(base.UNIT_TOPICS, dict, fa.hashText),
     ),
   };
 }
