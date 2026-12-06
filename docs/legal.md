@@ -20,8 +20,8 @@ Not legal advice: a careful baseline. German text is binding, English is a court
   respects that. Have a lawyer review it before relying on it.
 - Links: footer on every screen except `/play` (`LegalFooter` in `src/app/AppLayout.tsx`), three rows on the profile,
   and a link in the "Report a problem" dialog. The game screen stays free of legal links.
-- Search engines: only the two legal pages are `noindex` (a `<meta name="robots">` rendered by the page, plus
-  `X-Robots-Tag` in `public/_headers`). Never add them to `robots.txt`: a blocked crawler cannot see the noindex.
+- Search engines: only the legal pages are `noindex` (a `<meta name="robots">` rendered by the page, plus
+  `X-Robots-Tag` in `public/_headers`, which lists every language prefix: add a block there for each new one). Never add them to `robots.txt`: a blocked crawler cannot see the noindex.
 - No cookie banner: only strictly necessary localStorage, no analytics, no external fonts (self-hosted).
 
 Update the texts **before** adding any of: analytics or error tracking, ads, donations or payments, accounts or
