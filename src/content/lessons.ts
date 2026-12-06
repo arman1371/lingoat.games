@@ -1761,6 +1761,61 @@ export const LESSONS = {
       'The room is big enough.',
     ],
   },
+  // English A2.2 – written in Persian for Persian speakers
+  'en-must-have-to': {
+    title: 'must / have to',
+    rule: 'برای «باید»: must یا have to. don’t have to یعنی «لازم نیست» و mustn’t یعنی «ممنوع است». بعد از must، to نمی‌آید. با he/she: has to.',
+    examples: ['I have to work.', 'She has to wear a uniform.', 'You mustn’t park here.'],
+  },
+  'en-could-requests': {
+    title: 'Could you …? / Can I …?',
+    rule: 'برای درخواست مؤدبانه: Could you …؟ برای اجازه: Can I …؟ / Could I …؟ بعد از آن‌ها فعل ساده می‌آید. Would you mind + فعل-ing.',
+    examples: ['Could you help me, please?', 'Can I sit here?', 'Would you mind waiting?'],
+  },
+  'en-should': {
+    title: 'should / shouldn’t',
+    rule: 'برای نصیحت: should + فعل ساده (بدون s و بدون to). منفی: shouldn’t. سؤال: Should I …؟',
+    examples: ['You should rest.', 'He shouldn’t smoke.', 'Should I go?'],
+  },
+  'en-too-enough': {
+    title: 'too / enough',
+    rule: 'too یعنی بیش از حد و پیش از صفت می‌آید. enough یعنی کافی و بعد از صفت می‌آید. too much با نشمردنی و too many با شمردنی جمع.',
+    examples: ['too hot', 'tall enough', 'too many cars'],
+  },
+  'en-comparatives': {
+    title: 'مقایسه: -er / more … than',
+    rule: 'صفت کوتاه + er (cheaper)، صفت بلند با more (more expensive). بعدش than. «مثل هم»: as … as. good → better، bad → worse.',
+    examples: ['cheaper than', 'more comfortable than', 'as big as'],
+  },
+  'en-superlatives': {
+    title: 'صفت عالی: the -est / the most',
+    rule: 'صفت کوتاه: the + -est (the tallest). صفت بلند: the most (the most famous). good → the best، bad → the worst.',
+    examples: ['the highest mountain', 'the most beautiful city', 'the best day'],
+  },
+  'en-relative-clauses': {
+    title: 'who / which / that',
+    rule: 'who برای آدم، which برای چیز و that برای هر دو. a man who works، a phone which is cheap.',
+    examples: ['a teacher who helps', 'a bag which is heavy', 'the book that I read'],
+  },
+  'en-adverbs-manner': {
+    title: 'قید حالت: quickly, well',
+    rule: 'قید حالت = صفت + ly (slowly، carefully). good → well. fast و hard تغییر نمی‌کنند.',
+    examples: ['She speaks slowly.', 'He plays well.', 'They work hard.'],
+  },
+  'en-first-conditional': {
+    title: 'if + حال ساده، will',
+    rule: 'if + حال ساده، will + فعل ساده. بعد از if هرگز will نمی‌آید. If it rains, I will stay home.',
+    examples: [
+      'If you study, you will pass.',
+      'If it rains, we will stay.',
+      'I won’t go if I am tired.',
+    ],
+  },
+  'en-verb-ing': {
+    title: 'like / enjoy + -ing',
+    rule: 'بعد از enjoy، like، love، hate و mind فعل با -ing می‌آید. بعد از enjoy و mind، to نمی‌آید. hope و want با to می‌آیند.',
+    examples: ['I enjoy cooking.', 'She likes swimming.', 'I hope to go.'],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

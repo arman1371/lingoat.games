@@ -504,6 +504,17 @@ export const TAGS = {
   'en-a21-could': { label: 'Could I / Could you …?', group: 'grammar', emoji: '🛎️' },
   'en-a21-will-if': { label: 'will and if (predictions)', group: 'grammar', emoji: '🔮' },
   'en-a21-adverbs': { label: 'Adverbs of manner, too, enough', group: 'grammar', emoji: '🐢' },
+  // grammar points – English A2.2 (a course for Persian speakers)
+  'en-must-have-to': { label: 'must / have to', group: 'grammar', emoji: '🚧' },
+  'en-could-requests': { label: 'Could you …? / Can I …?', group: 'grammar', emoji: '🙏' },
+  'en-should': { label: 'should / shouldn’t', group: 'grammar', emoji: '💡' },
+  'en-too-enough': { label: 'too / enough', group: 'grammar', emoji: '⚖️' },
+  'en-comparatives': { label: 'Comparatives (-er, more … than)', group: 'grammar', emoji: '↔️' },
+  'en-superlatives': { label: 'Superlatives (the -est, the most)', group: 'grammar', emoji: '🏆' },
+  'en-relative-clauses': { label: 'who / which / that', group: 'grammar', emoji: '🔗' },
+  'en-adverbs-manner': { label: 'Adverbs of manner (-ly, well)', group: 'grammar', emoji: '🐢' },
+  'en-first-conditional': { label: 'If + present, will', group: 'grammar', emoji: '🔀' },
+  'en-verb-ing': { label: 'like / enjoy + -ing', group: 'grammar', emoji: '😍' },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },
