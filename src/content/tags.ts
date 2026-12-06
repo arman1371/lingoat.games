@@ -470,6 +470,23 @@ export const TAGS = {
   'en-would-like': { label: 'I’d like …', group: 'grammar', emoji: '🙏' },
   'en-there-is': { label: 'there is / there are', group: 'grammar', emoji: '📍' },
   'en-time-prepositions': { label: 'at, on, in (time)', group: 'grammar', emoji: '🕒' },
+  // grammar points – English A1.2 (a course for Persian speakers)
+  'en-do-does': { label: 'do / does (questions, negatives)', group: 'grammar', emoji: '🙅' },
+  'en-frequency-adverbs': { label: 'always, often, never', group: 'grammar', emoji: '📊' },
+  'en-place-prepositions': { label: 'in, on, under, next to', group: 'grammar', emoji: '📦' },
+  'en-demonstratives': { label: 'this, that, these, those', group: 'grammar', emoji: '👆' },
+  'en-how-much-many': { label: 'How much / How many', group: 'grammar', emoji: '💰' },
+  'en-present-continuous': {
+    label: 'Present continuous (I am working)',
+    group: 'grammar',
+    emoji: '⏳',
+  },
+  'en-have-got': { label: 'have got / has got', group: 'grammar', emoji: '🤲' },
+  'en-object-pronouns': { label: 'me, you, him, her …', group: 'grammar', emoji: '🫵' },
+  'en-imperatives': { label: 'Imperatives (Turn left!)', group: 'grammar', emoji: '➡️' },
+  'en-was-were': { label: 'was / were', group: 'grammar', emoji: '⏮️' },
+  'en-past-simple': { label: 'Past simple (I played, I went)', group: 'grammar', emoji: '📜' },
+  'en-going-to': { label: 'going to (plans)', group: 'grammar', emoji: '🗺️' },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },

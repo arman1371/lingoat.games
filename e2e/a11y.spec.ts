@@ -303,9 +303,12 @@ for (const scheme of ['light', 'dark'] as const) {
     for (const [name, url, heading] of PAGES) {
       test(`${name} has no WCAG A/AA violations`, async ({ page }) => {
         // The library renders every game card; axe needs longer as the catalogue grows.
-        if (url.startsWith('/library?view=games')) test.slow();
+        const library = url.startsWith('/library?view=games');
+        if (library) test.slow();
         await page.goto(url);
-        await expect(page.getByRole('heading', { name: heading }).first()).toBeVisible();
+        await expect(page.getByRole('heading', { name: heading }).first()).toBeVisible({
+          timeout: library ? 30_000 : 5_000,
+        });
         await expectNoViolations(page, name);
       });
     }

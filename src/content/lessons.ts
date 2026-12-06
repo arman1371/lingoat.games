@@ -1623,6 +1623,71 @@ export const LESSONS = {
     rule: 'at برای ساعت (at 8:00)، on برای روز و تاریخ (on Monday)، in برای ماه، فصل و سال (in July، in 2025) و بخش‌های روز (in the morning). استثنا: at night، at the weekend.',
     examples: ['at 7:30', 'on Friday', 'in the evening'],
   },
+  // English A1.2 – written in Persian for Persian speakers; the examples are English
+  'en-do-does': {
+    title: 'do / does',
+    rule: 'در حال ساده برای منفی و سؤال do / does می‌گذاریم و فعل اصلی ساده می‌ماند: I don’t work. Does she work؟ با he/she/it از does و doesn’t استفاده کن. پاسخ کوتاه: Yes, she does. / No, she doesn’t.',
+    examples: ['I don’t like tea.', 'Does he live here?', 'Yes, he does. / No, he doesn’t.'],
+  },
+  'en-frequency-adverbs': {
+    title: 'always, often, never',
+    rule: 'قیدهای تکرار (always, usually, often, sometimes, never) پیش از فعل اصلی می‌آیند، ولی بعد از be: I often walk. She is never late. «Sometimes» و «every day» می‌توانند اول یا آخر جمله هم بیایند.',
+    examples: ['I always drink tea.', 'He is never late.', 'Sometimes I walk to work.'],
+  },
+  'en-place-prepositions': {
+    title: 'in, on, under, next to',
+    rule: 'in یعنی «داخل»، on «روی (با تماس)»، under «زیر»، next to «کنار»، between «بین» (دو چیز) و behind «پشت». The cat is on the sofa. The keys are in the bag.',
+    examples: [
+      'The book is on the table.',
+      'The cat is under the chair.',
+      'The lamp is next to the bed.',
+    ],
+  },
+  'en-demonstratives': {
+    title: 'this, that, these, those',
+    rule: 'this / these برای چیز نزدیک است و that / those برای چیز دور. this و that مفردند، these و those جمع. This is a shirt. Those are shoes.',
+    examples: ['This is my bag.', 'That is your coat.', 'These shoes are nice.'],
+  },
+  'en-how-much-many': {
+    title: 'How much / How many',
+    rule: 'How much برای قیمت و چیزهای نشمردنی است: How much is it؟ How much milk؟ How many برای چیزهای شمردنی جمع: How many apples؟ پاسخ قیمت: It’s ten euros. / They’re twenty euros.',
+    examples: ['How much is this shirt?', 'How many bags do you want?', 'It’s fifteen euros.'],
+  },
+  'en-present-continuous': {
+    title: 'am / is / are + -ing',
+    rule: 'برای کاری که همین الان انجام می‌شود: be + فعل-ing. I am reading. She is cooking. They are playing. منفی: I’m not working. سؤال: Are you working؟ ing بعد از e حذف می‌شود: make → making.',
+    examples: ['I am reading a book.', 'It is raining.', 'Are they playing football?'],
+  },
+  'en-have-got': {
+    title: 'have got / has got',
+    rule: 'برای «دارم»: I have got، she has got. شکل کوتاه: I’ve got، she’s got. منفی: haven’t got / hasn’t got. سؤال: Have you got a brother؟ برای دردها: I’ve got a headache.',
+    examples: ['I’ve got a sister.', 'She hasn’t got a car.', 'Have you got a pen?'],
+  },
+  'en-object-pronouns': {
+    title: 'me, you, him, her …',
+    rule: 'بعد از فعل و حرف اضافه ضمیر مفعولی می‌آید: me, you, him, her, it, us, them. Call me. I like her. Give it to them. فاعلی (I) و مفعولی (me) را قاطی نکن.',
+    examples: ['Please help me.', 'I know him.', 'She loves them.'],
+  },
+  'en-imperatives': {
+    title: 'امر: Turn left!',
+    rule: 'امر همان فعل ساده است و فاعل ندارد: Go straight on. Turn left. منفی با Don’t: Don’t turn right. با please مؤدبانه‌تر می‌شود: Please sit down.',
+    examples: ['Turn right at the bank.', 'Don’t run!', 'Please come in.'],
+  },
+  'en-was-were': {
+    title: 'was / were',
+    rule: 'گذشته‌ی be: was با I/he/she/it و were با you/we/they. منفی: wasn’t / weren’t. سؤال: Was he at home؟ Were you tired؟ yesterday، last week و ago نشانه‌ی گذشته‌اند.',
+    examples: ['I was at home yesterday.', 'They were happy.', 'Were you tired?'],
+  },
+  'en-past-simple': {
+    title: 'گذشته‌ی ساده',
+    rule: 'فعل‌های باقاعده -ed می‌گیرند: play → played. بی‌قاعده‌ها را باید حفظ کرد: go → went، see → saw، eat → ate. منفی و سؤال با did و فعل ساده: I didn’t go. Did you go؟',
+    examples: ['I played football.', 'She went to Paris.', 'Did you see him?'],
+  },
+  'en-going-to': {
+    title: 'going to',
+    rule: 'برای برنامه و قصد آینده: be + going to + فعل ساده. I’m going to visit Sara. We’re going to eat out. منفی: I’m not going to … سؤال: Are you going to …؟ نشانه‌ها: tomorrow, next week, tonight.',
+    examples: ['I’m going to cook dinner.', 'She is going to travel.', 'Are you going to come?'],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',
