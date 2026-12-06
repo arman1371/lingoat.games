@@ -72,7 +72,12 @@ const where = vocabList(U, 'Where exactly?', [
 
 const vocab = [...rooms, ...furniture, ...repairs, ...rules, ...where];
 
-const pictureQuiz = byDe(vocab, 'le lit', 'la douche', 'le plombier');
+const pictureQuiz = byDe(
+  vocab,
+  'le lit',
+  'la douche',
+  'le plombier',
+);
 
 const heard = byDe(
   vocab,

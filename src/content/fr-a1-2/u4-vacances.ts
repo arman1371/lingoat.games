@@ -80,7 +80,12 @@ const pictureQuiz = byDe(
   'la crème solaire',
 );
 
-const heard = byDe(vocab, 'la visite guidée', 'complet, complète', 'la carte postale');
+const heard = byDe(
+  vocab,
+  'la visite guidée',
+  'complet, complète',
+  'la carte postale',
+);
 
 export const vacances: UnitContent = {
   unit: unitFr({
