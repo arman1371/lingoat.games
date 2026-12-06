@@ -147,8 +147,9 @@ const ENGLISH_LEVELS: LevelMeta[] = [
     language: 'en',
     id: 'en-a1-2',
     title: 'A1.2',
-    subtitle: 'زندگی روزمره',
-    status: 'coming-soon',
+    subtitle: 'زندگی روزمره: برنامه‌ی روز، خانه، خرید، هوا، سلامت، شهر، گذشته و برنامه‌ها',
+    status: 'available',
+    load: () => import('./en-a1-2'),
   },
   {
     language: 'en',

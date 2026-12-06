@@ -512,6 +512,15 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-a1-1-food': [{ topic: 'en-would-like' }],
   'en-a1-1-town': [{ topic: 'en-there-is' }],
   'en-a1-1-time': [{ topic: 'en-time-prepositions' }],
+  // ---- English A1.2 (for Persian speakers) ----------------------------------------------------
+  'en-a1-2-routine': [{ topic: 'en-do-does' }, { topic: 'en-frequency-adverbs' }],
+  'en-a1-2-home': [{ topic: 'en-place-prepositions' }, { topic: 'en-there-is' }],
+  'en-a1-2-clothes': [{ topic: 'en-demonstratives' }, { topic: 'en-how-much-many' }],
+  'en-a1-2-weather': [{ topic: 'en-present-continuous' }],
+  'en-a1-2-health': [{ topic: 'en-have-got' }, { topic: 'en-object-pronouns' }],
+  'en-a1-2-city': [{ topic: 'en-imperatives' }],
+  'en-a1-2-weekend': [{ topic: 'en-was-were' }, { topic: 'en-past-simple' }],
+  'en-a1-2-plans': [{ topic: 'en-going-to' }, { topic: 'en-would-like' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

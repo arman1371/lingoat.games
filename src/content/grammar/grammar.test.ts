@@ -27,7 +27,7 @@ const frenchUnits = Object.values(
   import.meta.glob<{ default: LevelContent }>('../fr-*/index.ts', { eager: true }),
 ).flatMap((m) => m.default.units);
 
-/** Every English level pack (`src/content/en-*`), written in Persian for Persian speakers. */
+/** Every English level pack (`src/content/en-*`: A1.1, A1.2 …), written in Persian for Persian speakers. */
 const englishUnits = Object.values(
   import.meta.glob<{ default: LevelContent }>('../en-*/index.ts', { eager: true }),
 ).flatMap((m) => m.default.units);

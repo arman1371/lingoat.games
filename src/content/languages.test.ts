@@ -73,10 +73,10 @@ describe('English (for Persian speakers)', () => {
     expect(availableLanguages('en')).toEqual(['de', 'fr']);
   });
 
-  it('has A1 and A2 in the catalogue, A1.1 playable', () => {
+  it('has A1 and A2 in the catalogue, A1.1 and A1.2 playable', () => {
     expect(levelsOf('en').map((l) => [l.id, l.status])).toEqual([
       ['en-a1-1', 'available'],
-      ['en-a1-2', 'coming-soon'],
+      ['en-a1-2', 'available'],
       ['en-a2-1', 'coming-soon'],
       ['en-a2-2', 'coming-soon'],
     ]);

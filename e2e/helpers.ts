@@ -16,6 +16,7 @@ import fr11 from '../src/content/fr-a1-1';
 import frc21 from '../src/content/fr-c2-1';
 import fr12 from '../src/content/fr-a1-2';
 import en11 from '../src/content/en-a1-1';
+import en12 from '../src/content/en-a1-2';
 import fr21 from '../src/content/fr-a2-1';
 import fr22 from '../src/content/fr-a2-2';
 import frC12 from '../src/content/fr-c1-2';
@@ -88,8 +89,8 @@ export const allVocab: Vocab[] = [
   c22,
 ].flatMap((level) => level.vocab);
 
-/** The English course (A1.1 so far). It is only offered with the Persian app, so its specs run in Persian. */
-export const englishActivities: Activity[] = [...en11.activities];
+/** The English course (A1.1 and A1.2 so far). It is only offered with the Persian app, so its specs run in Persian. */
+export const englishActivities: Activity[] = [...en11.activities, ...en12.activities];
 
 export const activity = (id: string): Activity => {
   const a = [...allActivities, ...frenchActivities, ...englishActivities].find((x) => x.id === id);
