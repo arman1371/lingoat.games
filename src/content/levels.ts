@@ -163,8 +163,9 @@ const ENGLISH_LEVELS: LevelMeta[] = [
     language: 'en',
     id: 'en-a2-2',
     title: 'A2.2',
-    subtitle: 'کار، سلامت و مقایسه',
-    status: 'coming-soon',
+    subtitle: 'کار، تلفن، سلامت، مقایسه، شخصیت و برنامه‌ی آینده',
+    status: 'available',
+    load: () => import('./en-a2-2'),
   },
 ];
 

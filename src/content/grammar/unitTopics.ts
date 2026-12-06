@@ -530,6 +530,15 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-a2-1-hotel': [{ topic: 'en-a21-could' }],
   'en-a2-1-weather': [{ topic: 'en-a21-will-if' }],
   'en-a2-1-manner': [{ topic: 'en-a21-adverbs' }],
+  // ---- English A2.2 (for Persian speakers) ----------------------------------------------------
+  'en-a2-2-jobs': [{ topic: 'en-must-have-to' }],
+  'en-a2-2-office': [{ topic: 'en-could-requests' }],
+  'en-a2-2-doctor': [{ topic: 'en-should' }],
+  'en-a2-2-lifestyle': [{ topic: 'en-too-enough' }],
+  'en-a2-2-compare': [{ topic: 'en-comparatives' }],
+  'en-a2-2-best': [{ topic: 'en-superlatives' }],
+  'en-a2-2-people': [{ topic: 'en-relative-clauses' }, { topic: 'en-adverbs-manner' }],
+  'en-a2-2-future': [{ topic: 'en-first-conditional' }, { topic: 'en-verb-ing' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [
