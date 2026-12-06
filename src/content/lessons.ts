@@ -1555,6 +1555,74 @@ export const LESSONS = {
       'Si seulement il avait écouté !',
     ],
   },
+  // English A1.1 – written in Persian for Persian speakers; the examples are English
+  'en-be': {
+    title: 'am, is, are',
+    rule: 'فعل be هم «بودن» است و هم جای «هستم / هستی / است» می‌نشیند: I am، you are، he/she/it is، we are، they are. شکل کوتاه: I’m، you’re، he’s. جمله‌ی انگلیسی همیشه فعل دارد: She is a teacher.',
+    examples: [
+      'I’m Sara. → من سارا هستم.',
+      'He is from Iran. → او ایرانی است.',
+      'We are students. → ما دانشجو هستیم.',
+    ],
+  },
+  'en-pronouns': {
+    title: 'ضمیرهای فاعلی',
+    rule: 'در انگلیسی ضمیر فاعل را نمی‌توان انداخت: «دانشجو هستم» می‌شود I am a student. he برای مرد، she برای زن، it برای چیز و حیوان و they برای چند نفر یا چند چیز است. you هم «تو» است هم «شما».',
+    examples: [
+      'I live in Tehran. → من در تهران زندگی می‌کنم.',
+      'She is my sister. → او (زن)',
+      'It is a book. → آن (چیز)',
+    ],
+  },
+  'en-questions': {
+    title: 'سؤال کردن',
+    rule: 'در سؤال بله/نه جای فعل و فاعل عوض می‌شود: You are Sara. → Are you Sara? پرسش‌واژه اول جمله می‌آید: What’s your name؟ Where are you from؟ How old are you؟ Who is he؟ سؤال‌ها با «؟» تمام می‌شوند.',
+    examples: ['Are you a student?', 'Where are you from?', 'What’s your name?'],
+  },
+  'en-articles': {
+    title: 'a, an, the',
+    rule: 'a / an یعنی «یک» و فقط پیش از اسم مفرد می‌آید: قبل از صدای صامت a (a book)، قبل از صدای مصوت an (an apple). the برای چیز مشخص است. اسم جمع a ندارد: books، نه a books.',
+    examples: [
+      'a teacher, an engineer',
+      'I have a car. The car is red.',
+      'an hour (h خوانده نمی‌شود)',
+    ],
+  },
+  'en-plurals': {
+    title: 'جمع بستن',
+    rule: 'معمولاً -s اضافه می‌شود: book → books. بعد از s, x, ch, sh حرف es می‌آید: bus → buses. y بعد از صامت به ies تبدیل می‌شود: city → cities. بی‌قاعده: man → men، child → children، person → people.',
+    examples: ['one book → two books', 'a bus → three buses', 'a child → four children'],
+  },
+  'en-possessives': {
+    title: 'my, your, Sara’s',
+    rule: 'صفت ملکی پیش از اسم می‌آید: my, your, his, her, its, our, their. his مال مرد و her مال زن است، حتی اگر اسم بعدی چیز دیگری باشد. برای نام‌ها ’s می‌گذاریم: Sara’s brother.',
+    examples: ['This is my sister.', 'Ali’s father is a doctor.', 'his book · her book'],
+  },
+  'en-present-simple': {
+    title: 'زمان حال ساده',
+    rule: 'برای عادت و واقعیت. با I/you/we/they فعل ساده است: I work. با he/she/it یک -s می‌گیرد: she works (go → goes). سؤال و منفی با do / does می‌آید و فعل بدون s می‌ماند: Does she work? She doesn’t work.',
+    examples: ['I play football.', 'He plays tennis.', 'Does she play? – No, she doesn’t.'],
+  },
+  'en-can': {
+    title: 'can / can’t',
+    rule: 'can یعنی «می‌توانم / بلدم». بعد از آن فعل ساده می‌آید و s سوم‌شخص ندارد: She can swim. منفی can’t است. سؤال با جابه‌جایی ساخته می‌شود و do نمی‌خواهد: Can you swim?',
+    examples: ['I can cook.', 'He can’t drive.', 'Can you help me?'],
+  },
+  'en-would-like': {
+    title: 'I’d like …',
+    rule: 'برای درخواست مؤدبانه I’d like (= I would like) را به کار ببر: I’d like a coffee, please. I want تند و بی‌ادبانه به گوش می‌رسد. پیشنهاد: Would you like some tea؟ پاسخ: Yes, please. / No, thanks.',
+    examples: ['I’d like a coffee, please.', 'Would you like some tea?', 'No, thanks.'],
+  },
+  'en-there-is': {
+    title: 'there is / there are',
+    rule: 'برای «وجود دارد»: there is با مفرد، there are با جمع. There is a park. There are two banks. سؤال: Is there a …؟ Are there any …؟ منفی: There isn’t a … / There aren’t any ….',
+    examples: ['There is a bank near here.', 'There are two cafés.', 'Is there a bus stop?'],
+  },
+  'en-time-prepositions': {
+    title: 'at, on, in',
+    rule: 'at برای ساعت (at 8:00)، on برای روز و تاریخ (on Monday)، in برای ماه، فصل و سال (in July، in 2025) و بخش‌های روز (in the morning). استثنا: at night، at the weekend.',
+    examples: ['at 7:30', 'on Friday', 'in the evening'],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

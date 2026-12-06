@@ -78,6 +78,24 @@ two shared test harnesses (`content.test.ts`, `playability.test.tsx`), plus Fren
 - e2e: add the pack to `frenchActivities` in `e2e/helpers.ts` (kept apart from `allActivities`, which counts German library
   games) and follow `e2e/fr-a1-1.spec.ts`.
 
+## A new language level (English, for Persian speakers)
+
+`src/content/en-a1-1/` is the worked example (A1.1; A1.2, A2.1 and A2.2 are listed as coming soon in `levels.ts`). It follows
+the French layout (`index.ts`, `helpers.ts`, one file per unit, the two shared test harnesses) with these differences:
+
+- The course is for Persian speakers, so **everything the learner reads is Persian**: vocabulary meanings (the `en` field),
+  titles, descriptions, hints (`why`), explanations, unit goals, grammar lessons and Sort it translations. Only the English
+  being taught (the `de` field, sentences, options) stays English. `content.test.ts` checks every meaning contains Persian.
+- Ids are ascii and start with `en-` (`en-a1-1-hello`). English grammar tags, mini lessons (`lessons.ts`) and full lessons
+  (`src/content/grammar/en-a1-1.ts`) start with `en-` and are written in Persian; link units in `grammar/unitTopics.ts`.
+- `helpers.ts` has its own `vocabGames` (Persian titles) and `enForms` (conjugation tables with the six English persons
+  `I, you, he/she/it, we, you (pl.), they`, written by hand). `src/lib/english` provides `numberToEnglish`, `priceToEnglish`
+  and `timeToEnglish` for the Clock master and Market stand.
+- The last activity of a unit is the challenge quiz; its title starts with «چالش» (the shared content test accepts it).
+- English is only offered with the Persian app (see `docs/architecture.md`), so e2e specs for it run with
+  `test.use({ locale: 'fa-IR' })` and cannot use `playPerfectly` (its solvers read English UI strings); the playability
+  test (`describePlayability(content, 'en')`) solves every activity instead.
+
 ## A new unit
 
 A unit file exports `{ unit, vocab, activities }` (`UnitContent`). Use the helpers in

@@ -7,6 +7,7 @@ interface Props {
 /** The letters an English keyboard lacks in the language being studied (ä ö ü ß, é è ç …). */
 export function UmlautKeyboard({ onInsert }: Props) {
   const { specialChars } = useLanguageMeta();
+  if (specialChars.length === 0) return null; // English needs no extra keys
   return (
     <div role="group" aria-label="Special characters" className="flex flex-wrap gap-2">
       {specialChars.map((k) => (

@@ -16,7 +16,7 @@
    XP, stars, accuracy and plays never go down; the default) or Replace (exact copy of the file).
    Settings always come from the file. Bump
    `TRANSFER_VERSION` when the file shape changes.
-5. **One language per page.** `src/content/languages.ts` lists the languages (`de`, `fr`). German is the default and
+5. **One language per page.** `src/content/languages.ts` lists the languages (`de`, `fr`, `en`). German is the default and
    keeps its URLs, level ids and storage key; every other language lives under a route prefix (`/fr/...`) with level ids
    prefixed by its id (`fr-a1-1`). The prefix is the router's `basename` (`createAppRouter`), so links and routes are
    identical in every language and switching language is a normal page navigation. `AppLayout` receives the language,
@@ -26,6 +26,13 @@
    box never mix. Theme, sound, speech and the daily-goal target are shared settings. Export files (`schemaVersion` 2)
    carry one progress block per language; version 1 files import as German, and importing never touches a language
    that is not in the file.
+
+   English (`en`, under `/en`) is a course **for Persian speakers only**: `LANGUAGES.en.uiLangs = ['fa']`, and
+   `availableLanguages(uiLang)` (the one place that decides) hides a language that equals the app language or is not open to
+   it. The language sheet lists `availableLanguages(uiLang)`, and `AppLayout` sends a page whose language is not available
+   (a deep link to `/en`, or switching the app to English while on `/en`) back to German. The English packs are written
+   directly in Persian (meanings, titles, hints, grammar), so there is no English→Persian overlay; example sentences stay
+   English (`lang="en"`, left-to-right inside the right-to-left app).
 
    Content in another language follows the same contracts as German, with a few conventions: the vocabulary field that holds
    the learned word is still called `de`; French nouns carry their article inside the word ("le pain"), so `article` stays

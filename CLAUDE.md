@@ -65,6 +65,7 @@ shadows and motion, and `DESIGN/components.html` shows the reference components.
 `npm run check` = lint + typecheck + unit tests + build + e2e. In the sandbox set
 `PW_CHROMIUM_PATH=/opt/pw-browsers/chromium-1194/chrome-linux/chrome` for Playwright.
 Never run `pkill -f "vite preview"` from a shell whose command line contains that text.
+Don't run the e2e suite locally: GitHub Actions runs it on every PR. Locally run lint, typecheck, unit tests and build; use `npx playwright test <spec>` only when the user asks for one spec.
 
 ## graphify
 

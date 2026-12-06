@@ -454,6 +454,22 @@ export const TAGS = {
   'fr-adjectives': { label: 'Adjectives (grand, grande)', group: 'grammar', emoji: '📏' },
   'fr-cest-il-est': { label: 'C’est or il est?', group: 'grammar', emoji: '👉' },
   'fr-plurals': { label: 'Plurals (les, des, -s)', group: 'grammar', emoji: '👥' },
+  // grammar points – English A1.1 (a course for Persian speakers)
+  'en-be': { label: 'am, is, are', group: 'grammar', emoji: '🔑' },
+  'en-pronouns': { label: 'Subject pronouns (I, you, he …)', group: 'grammar', emoji: '🙋' },
+  'en-questions': { label: 'Questions (What, Where, Who …)', group: 'grammar', emoji: '❓' },
+  'en-articles': { label: 'a, an, the', group: 'grammar', emoji: '🏷️' },
+  'en-plurals': { label: 'Plurals (-s, -es)', group: 'grammar', emoji: '👥' },
+  'en-possessives': { label: 'my, your, Sara’s', group: 'grammar', emoji: '🫴' },
+  'en-present-simple': {
+    label: 'Present simple (I like, she likes)',
+    group: 'grammar',
+    emoji: '🔁',
+  },
+  'en-can': { label: 'can / can’t', group: 'grammar', emoji: '💪' },
+  'en-would-like': { label: 'I’d like …', group: 'grammar', emoji: '🙏' },
+  'en-there-is': { label: 'there is / there are', group: 'grammar', emoji: '📍' },
+  'en-time-prepositions': { label: 'at, on, in (time)', group: 'grammar', emoji: '🕒' },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },
