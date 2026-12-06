@@ -34,7 +34,7 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
       setStep('pay');
     } else {
       setMistake(true);
-      setHint('That is not what the customer asked for. Read the order again!');
+      setHint(t('game.market.badBasket'));
     }
   };
   const checkPay = () => {
@@ -59,7 +59,7 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Market stand"
+      title={t('gameTypes.market')}
       footer={
         done ? (
           <FeedbackFooter
@@ -90,7 +90,7 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
               disabled={Object.keys(basket).length === 0}
               onClick={checkBasket}
             >
-              Check basket
+              {t('game.market.checkBasket')}
             </Button>
           </div>
         ) : null
@@ -112,7 +112,10 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
       </div>
 
       {step === 'basket' && !done ? (
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3" aria-label="Products">
+        <ul
+          className="grid grid-cols-2 gap-3 sm:grid-cols-3"
+          aria-label={t('game.market.products')}
+        >
           {config.products.map((p) => {
             const qty = basket[p.id] ?? 0;
             return (
@@ -127,7 +130,7 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
                   <Button
                     variant="secondary"
                     size="sm"
-                    aria-label={`Remove ${p.name}`}
+                    aria-label={t('game.remove', { word: p.name })}
                     disabled={qty === 0}
                     onClick={() => setBasket((b) => adjust(b, p.id, -1))}
                   >
@@ -135,14 +138,14 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
                   </Button>
                   <span
                     className="min-w-6 text-center text-lg font-extrabold text-ink"
-                    aria-label={`${p.name} quantity`}
+                    aria-label={t('game.market.quantity', { name: p.name })}
                   >
                     {qty}
                   </span>
                   <Button
                     variant="secondary"
                     size="sm"
-                    aria-label={`Add ${p.name}`}
+                    aria-label={t('game.market.add', { name: p.name })}
                     onClick={() => setBasket((b) => adjust(b, p.id, 1))}
                   >
                     +
@@ -163,7 +166,7 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
           }}
         >
           <p className="text-lg font-bold text-ink">
-            Basket:{' '}
+            {t('game.market.basket')}{' '}
             {order.items
               .map((i) => `${i.qty}× ${config.products.find((p) => p.id === i.product)!.name}`)
               .join(', ')}

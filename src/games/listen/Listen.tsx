@@ -34,7 +34,7 @@ export function Listen({ config, seed, onFinish }: GameProps<'listen'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Listen and pick"
+      title={t('gameTypes.listen')}
       footer={
         seq.phase === 'feedback' ? (
           <FeedbackFooter
@@ -63,8 +63,8 @@ export function Listen({ config, seed, onFinish }: GameProps<'listen'>) {
       }
     >
       <div className="flex flex-col items-center gap-3 text-center">
-        <h2 className="text-2xl font-extrabold text-ink">What do you hear?</h2>
-        <SpeakButton text={q.speak} size="lg" label="Play the audio again" />
+        <h2 className="text-2xl font-extrabold text-ink">{t('game.listen.prompt')}</h2>
+        <SpeakButton text={q.speak} size="lg" label={t('game.playAgain')} />
         {!canSpeak ? (
           <p className="rounded-xl bg-warning-soft p-3 text-ink" data-testid="tts-fallback">
             {t('common.audioUnavailable')} <strong>{q.speak}</strong>

@@ -1,3 +1,4 @@
+import { t } from '@/i18n';
 import { GAME_TYPES, type GameType } from '@/content/gameTypes';
 import type { Activity, Unit } from '@/content/schema';
 import { TAGS, isTagId, tagsInGroup, type TagId } from '@/content/tags';
@@ -28,27 +29,20 @@ export const EMPTY_FILTERS: FilterState = {
   duration: [],
 };
 
-export const GAME_TYPE_LABELS: Record<GameType, { label: string; emoji: string }> = {
-  flashcards: { label: 'Flashcards', emoji: '🃏' },
-  quiz: { label: 'Quiz', emoji: '🎯' },
-  memory: { label: 'Memory', emoji: '🧠' },
-  listen: { label: 'Listen & pick', emoji: '🎧' },
-  spell: { label: 'Spell it', emoji: '🔤' },
-  sentence: { label: 'Sentence builder', emoji: '🧱' },
-  gapfill: { label: 'Gap fill', emoji: '✏️' },
-  sortit: { label: 'Sort it', emoji: '🗂️' },
-  conjugation: { label: 'Conjugation grid', emoji: '🧮' },
-  blitz: { label: 'Blitz', emoji: '⚡' },
-  dialogue: { label: 'Dialogue', emoji: '💬' },
-  clock: { label: 'Clock master', emoji: '🕒' },
-  market: { label: 'Market stand', emoji: '🛒' },
-};
-
-export const DIFFICULTY_LABELS = { 1: 'Easy', 2: 'Medium', 3: 'Hard' } as const;
-export const DURATION_LABELS: Record<DurationBucket, string> = {
-  quick: '≤ 3 min',
-  medium: '4–6 min',
-  long: '7+ min',
+export const GAME_TYPE_EMOJI: Record<GameType, string> = {
+  flashcards: '🃏',
+  quiz: '🎯',
+  memory: '🧠',
+  listen: '🎧',
+  spell: '🔤',
+  sentence: '🧱',
+  gapfill: '✏️',
+  sortit: '🗂️',
+  conjugation: '🧮',
+  blitz: '⚡',
+  dialogue: '💬',
+  clock: '🕒',
+  market: '🛒',
 };
 
 export function durationBucket(minutes: number): DurationBucket {
@@ -73,7 +67,7 @@ export function matchesFilters(
       activity.description,
       unitTitle ?? '',
       ...activity.tags.map((t) => TAGS[t].label),
-      GAME_TYPE_LABELS[activity.gameType].label,
+      t(`gameTypes.${activity.gameType}`),
     ]
       .join(' ')
       .toLowerCase();

@@ -13,7 +13,6 @@ import { ProgressBar } from '@/components/ui/ProgressBar';
 import { useContent } from '@/content/ContentProvider';
 import { levelsOf } from '@/content/levels';
 import { nextActivity, playUrl, queueAfter } from '@/app/path';
-import { GAME_TYPE_LABELS } from '@/lib/filters';
 import { dayNumber } from '@/lib/srs';
 import { t } from '@/i18n';
 import { dailyXp, visibleStreak } from '@/store/progressStore';
@@ -73,9 +72,7 @@ export function HomePage() {
           <div className="mt-4 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <p className="text-lg">
               <strong>{next.title}</strong>
-              <span className="block text-sm opacity-90">
-                {GAME_TYPE_LABELS[next.gameType].label}
-              </span>
+              <span className="block text-sm opacity-90">{t(`gameTypes.${next.gameType}`)}</span>
               <span className="block opacity-90">
                 {unit.emoji} {unit.title}
               </span>
@@ -130,7 +127,7 @@ export function HomePage() {
                 className="press flex flex-col items-center gap-2 rounded-(--radius-md) border-2 border-line bg-surface p-3 text-center font-bold text-ink shadow-[0_4px_0_var(--edge)] hover:bg-surface-2"
               >
                 <GameTile type={type} size="md" />
-                {GAME_TYPE_LABELS[type].label}
+                {t(`gameTypes.${type}`)}
               </Link>
             </li>
           ))}

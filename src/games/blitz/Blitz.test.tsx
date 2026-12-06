@@ -1,4 +1,6 @@
 import { act, screen } from '@testing-library/react';
+import { fa } from '@/i18n/fa';
+import { DEFAULT_SETTINGS, useSettingsStore } from '@/store/settingsStore';
 import { buildNounIndex } from '@/lib/german/nouns';
 import { renderGame } from '@/test/render';
 import { NounIndexContext } from '../shared/NounArticle';
@@ -21,7 +23,19 @@ const answerWrong = async (user: ReturnType<typeof renderGame>['user']) =>
 
 describe('Blitz', () => {
   beforeEach(() => vi.useFakeTimers({ shouldAdvanceTime: true }));
-  afterEach(() => vi.useRealTimers());
+  afterEach(() => {
+    vi.useRealTimers();
+    useSettingsStore.setState({ ...DEFAULT_SETTINGS, uiLang: 'en' });
+  });
+
+  it('shows its labels in the UI language', async () => {
+    useSettingsStore.setState({ uiLang: 'fa' });
+    const { user } = renderGame(Blitz, config, 1, { advanceTimers: vi.advanceTimersByTime });
+    expect(screen.getByRole('heading', { name: fa.game.blitz.ready })).toBeInTheDocument();
+    await user.click(screen.getByTestId('blitz-start'));
+    expect(screen.getByRole('button', { name: fa.game.blitz.wrong })).toBeInTheDocument();
+    expect(screen.getByTestId('combo')).toHaveTextContent(fa.game.blitz.combo.replace('{n}', '0'));
+  });
 
   it('starts with an intro and runs a countdown', async () => {
     const { user } = renderGame(Blitz, config, 1, { advanceTimers: vi.advanceTimersByTime });

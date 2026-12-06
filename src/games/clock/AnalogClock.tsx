@@ -1,4 +1,5 @@
 import { clockAngles, formatDigital, type Clock } from '@/lib/german/time';
+import { t } from '@/i18n';
 
 export function AnalogClock({ time, label }: { time: Clock; label?: string }) {
   const { hourAngle, minuteAngle } = clockAngles(time);
@@ -7,7 +8,7 @@ export function AnalogClock({ time, label }: { time: Clock; label?: string }) {
       <svg
         viewBox="0 0 200 200"
         role="img"
-        aria-label={label ?? `Clock showing ${formatDigital(time)}`}
+        aria-label={label ?? t('game.clock.showing', { time: formatDigital(time) })}
         className="h-56 w-56"
         data-testid="analog-clock"
       >

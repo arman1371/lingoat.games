@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/Button';
 import { Icon } from '@/components/ui/Icon';
 import { SpeakButton } from '@/components/ui/SpeakButton';
+import { t } from '@/i18n';
 import { WordImage } from '@/components/WordImage';
 import { useAutoSpeak } from '../shared/useAutoSpeak';
 import { useSequence } from '../shared/useSequence';
@@ -20,7 +21,7 @@ export function Flashcards({ config, seed, onFinish }: GameProps<'flashcards'>) 
   };
 
   return (
-    <GameFrame index={seq.index} total={seq.total} title="Flashcards">
+    <GameFrame index={seq.index} total={seq.total} title={t('flashcards.title')}>
       <button
         type="button"
         onClick={() => setFlipped((f) => !f)}
@@ -34,12 +35,10 @@ export function Flashcards({ config, seed, onFinish }: GameProps<'flashcards'>) 
           {flipped ? card.back : card.front}
         </span>
         {flipped && card.note ? <span className="text-base text-muted">{card.note}</span> : null}
-        {!flipped ? <span className="text-sm font-bold text-muted">Tap to flip</span> : null}
-        <span className="sr-only">
-          {flipped
-            ? ' (card back, press to flip to the front)'
-            : ' (card front, press to flip to the answer)'}
-        </span>
+        {!flipped ? (
+          <span className="text-sm font-bold text-muted">{t('flashcards.tapToFlip')}</span>
+        ) : null}
+        <span className="sr-only">{t(flipped ? 'flashcards.back' : 'flashcards.front')}</span>
       </button>
 
       <div className="flex items-center justify-center gap-3">
@@ -54,7 +53,7 @@ export function Flashcards({ config, seed, onFinish }: GameProps<'flashcards'>) 
             icon={<Icon name="refresh" size={18} />}
             onClick={() => rate(false)}
           >
-            Again
+            {t('flashcards.again')}
           </Button>
           <Button
             variant="success"
@@ -62,7 +61,7 @@ export function Flashcards({ config, seed, onFinish }: GameProps<'flashcards'>) 
             icon={<Icon name="check" size={18} />}
             onClick={() => rate(true)}
           >
-            Got it
+            {t('flashcards.gotIt')}
           </Button>
         </div>
       ) : null}

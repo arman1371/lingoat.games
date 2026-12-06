@@ -1,5 +1,6 @@
 import { Icon } from '@/components/ui/Icon';
 import { useNumberKeys } from './useNumberKeys';
+import { t } from '@/i18n';
 
 interface Props {
   options: readonly string[];
@@ -29,7 +30,7 @@ export function ChoiceList({
   useNumberKeys(options.length, !locked, (i) => onSelect(options[i] as string));
 
   return (
-    <div role="group" aria-label="Answers" className={`grid gap-3 ${grid}`}>
+    <div role="group" aria-label={t('game.answers')} className={`grid gap-3 ${grid}`}>
       {options.map((option, i) => {
         const isAnswer = locked && option === answer;
         const isWrongPick = locked && option === picked && option !== answer;

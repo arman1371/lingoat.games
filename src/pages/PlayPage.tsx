@@ -9,7 +9,7 @@ import { useFocusOnMount } from '@/games/shared/useFocusOnMount';
 import { useContent } from '@/content/ContentProvider';
 import { getItems, withItems } from '@/content/items';
 import type { Activity } from '@/content/schema';
-import { GAME_HELP, gameComponents } from '@/games/registry';
+import { gameComponents } from '@/games/registry';
 import { ActivityLessonContext } from '@/games/shared/hints';
 import { NounIndexContext } from '@/games/shared/NounArticle';
 import { CaseDrillContext } from '@/games/shared/SentenceNouns';
@@ -169,7 +169,7 @@ function PlayView({ activityId }: { activityId: string }) {
           gameType={activity.gameType}
           title={activity.title}
           description={activity.description}
-          help={GAME_HELP[activity.gameType]}
+          help={t(`play.help.${activity.gameType}`)}
           items={getItems(activity).length}
           estMinutes={activity.estMinutes}
           review={review}

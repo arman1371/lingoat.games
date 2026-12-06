@@ -41,7 +41,7 @@ function AnswerTile({
       {...listeners}
       type="button"
       disabled={disabled}
-      aria-label={`Remove ${text}`}
+      aria-label={t('game.remove', { word: text })}
       onClick={onRemove}
       style={{ transform: CSS.Transform.toString(transform), transition, touchAction: 'none' }}
       className={`press min-h-12 rounded-xl px-4 text-lg font-bold border-2 border-line bg-surface text-ink shadow-[0_4px_0_var(--edge)] ${
@@ -86,7 +86,7 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Sentence builder"
+      title={t('gameTypes.sentence')}
       footer={
         verdict ? (
           <FeedbackFooter
@@ -112,7 +112,9 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
       }
     >
       <div className="text-center">
-        <p className="text-sm font-bold uppercase tracking-wide text-muted">Build this sentence</p>
+        <p className="text-sm font-bold uppercase tracking-wide text-muted">
+          {t('game.sentence.build')}
+        </p>
         <h2 className="mt-1 text-2xl font-extrabold text-ink" data-testid="prompt">
           {item.translation}
         </h2>
@@ -122,10 +124,12 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
         <SortableContext items={placed} strategy={horizontalListSortingStrategy}>
           <div
             data-testid="answer-line"
-            aria-label="Your sentence"
+            aria-label={t('game.sentence.yours')}
             className="flex min-h-20 flex-wrap items-center gap-2 rounded-2xl bg-sunken p-3"
           >
-            {placed.length === 0 ? <span className="text-muted">Tap the words below…</span> : null}
+            {placed.length === 0 ? (
+              <span className="text-muted">{t('game.sentence.tapBelow')}</span>
+            ) : null}
             {placed.map((id) => (
               <AnswerTile
                 key={id}
@@ -139,7 +143,11 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
         </SortableContext>
       </DndContext>
 
-      <div role="group" aria-label="Word bank" className="flex flex-wrap justify-center gap-2">
+      <div
+        role="group"
+        aria-label={t('game.sentence.wordBank')}
+        className="flex flex-wrap justify-center gap-2"
+      >
         {bank.map((tile) => (
           <button
             key={tile.id}
@@ -157,7 +165,7 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
       </div>
       {locked ? (
         <div className="flex justify-center">
-          <SpeakButton text={correctSentence} label="Hear the sentence" />
+          <SpeakButton text={correctSentence} label={t('game.sentence.hear')} />
         </div>
       ) : null}
     </GameFrame>

@@ -10,6 +10,7 @@ import { SentenceNouns } from '../shared/SentenceNouns';
 import { mistakeWhy } from '../shared/hints';
 import { useSequence } from '../shared/useSequence';
 import type { GameProps } from '../types';
+import { t } from '@/i18n';
 
 export function Quiz({ config, seed, onFinish }: GameProps<'quiz'>) {
   const seq = useSequence(config.questions, seed, onFinish);
@@ -32,7 +33,7 @@ export function Quiz({ config, seed, onFinish }: GameProps<'quiz'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Quiz"
+      title={t('gameTypes.quiz')}
       footer={
         seq.phase === 'feedback' ? (
           <FeedbackFooter

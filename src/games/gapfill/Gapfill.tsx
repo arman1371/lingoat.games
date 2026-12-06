@@ -48,7 +48,7 @@ export function Gapfill({ config, seed, onFinish }: GameProps<'gapfill'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Gap fill"
+      title={t('gameTypes.gapfill')}
       footer={
         verdict ? (
           <FeedbackFooter
@@ -79,7 +79,9 @@ export function Gapfill({ config, seed, onFinish }: GameProps<'gapfill'>) {
       }
     >
       <div className="text-center">
-        <p className="text-sm font-bold uppercase tracking-wide text-muted">Fill in the gap</p>
+        <p className="text-sm font-bold uppercase tracking-wide text-muted">
+          {t('game.gapfill.fill')}
+        </p>
         <p
           className="mt-2 font-display text-2xl font-bold leading-relaxed text-ink"
           data-testid="sentence"
@@ -95,7 +97,7 @@ export function Gapfill({ config, seed, onFinish }: GameProps<'gapfill'>) {
               value={typed}
               onChange={(e) => setTyped(e.target.value)}
               disabled={verdict !== null}
-              aria-label="Missing word"
+              aria-label={t('game.gapfill.missing')}
               autoComplete="off"
               autoCapitalize="off"
               autoCorrect="off"

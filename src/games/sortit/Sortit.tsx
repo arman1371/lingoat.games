@@ -15,6 +15,7 @@ import { useNumberKeys } from '../shared/useNumberKeys';
 import { FeedbackFooter, GameFrame, verdictTitle } from '../shared/GameFrame';
 import { useSequence } from '../shared/useSequence';
 import type { GameProps } from '../types';
+import { t } from '@/i18n';
 
 type Bucket = GameProps<'sortit'>['config']['buckets'][number];
 
@@ -136,7 +137,7 @@ export function Sortit({ config, seed, onFinish }: GameProps<'sortit'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Sort it"
+      title={t('gameTypes.sortit')}
       footer={
         locked ? (
           <FeedbackFooter
@@ -164,7 +165,7 @@ export function Sortit({ config, seed, onFinish }: GameProps<'sortit'>) {
       }
     >
       <p className="text-center font-bold text-muted">
-        {config.instruction ?? 'Drag the card into the right box, or tap a box.'}
+        {config.instruction ?? t('game.sortit.instruction')}
       </p>
       <DndContext sensors={sensors} onDragEnd={onDragEnd}>
         <DraggableCard
