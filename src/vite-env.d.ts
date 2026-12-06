@@ -8,6 +8,8 @@ interface ImportMetaEnv {
   readonly VITE_OPERATOR_STREET?: string;
   readonly VITE_OPERATOR_CITY?: string;
   readonly VITE_OPERATOR_EMAIL?: string;
+  /** Optional https link to a contact form, shown in the Impressum as the second contact channel. */
+  readonly VITE_OPERATOR_CONTACT_URL?: string;
 }
 
 /** Package version plus the short commit hash when the build knows it (vite.config.ts). */

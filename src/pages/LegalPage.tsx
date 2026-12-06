@@ -3,6 +3,24 @@ import { Card } from '@/components/ui/Card';
 import { t } from '@/i18n';
 import { getLegal, type LegalDoc, type LegalId } from '@/legal/legal';
 
+/** Legal paragraphs are plain text; https links in them (e.g. the contact form) become real links. */
+function Text({ text }: Readonly<{ text: string }>) {
+  return text.split(/(https:\/\/\S+)/).map((part, i) =>
+    i % 2 ? (
+      <a
+        key={part}
+        href={part}
+        rel="noopener noreferrer"
+        className="font-bold text-primary underline"
+      >
+        {part}
+      </a>
+    ) : (
+      part
+    ),
+  );
+}
+
 function Doc({ doc, lang, level }: Readonly<{ doc: LegalDoc; lang: 'de' | 'en'; level: 1 | 2 }>) {
   const H = level === 1 ? 'h1' : 'h2';
   const S = level === 1 ? 'h2' : 'h3';
@@ -14,7 +32,7 @@ function Doc({ doc, lang, level }: Readonly<{ doc: LegalDoc; lang: 'de' | 'en'; 
           <S className="font-extrabold text-ink">{heading}</S>
           {paragraphs.map((p) => (
             <p key={p} className="whitespace-pre-line text-sm text-ink">
-              {p}
+              <Text text={p} />
             </p>
           ))}
         </Card>
