@@ -521,6 +521,15 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-a1-2-city': [{ topic: 'en-imperatives' }],
   'en-a1-2-weekend': [{ topic: 'en-was-were' }, { topic: 'en-past-simple' }],
   'en-a1-2-plans': [{ topic: 'en-going-to' }, { topic: 'en-would-like' }],
+  // ---- English A2.1 (for Persian speakers) ----------------------------------------------------
+  'en-a2-1-trips': [{ topic: 'en-a21-past-continuous' }],
+  'en-a2-1-compare': [{ topic: 'en-a21-comparatives' }],
+  'en-a2-1-experience': [{ topic: 'en-a21-present-perfect' }],
+  'en-a2-1-rules': [{ topic: 'en-a21-should-must' }],
+  'en-a2-1-quantity': [{ topic: 'en-a21-quantifiers' }],
+  'en-a2-1-hotel': [{ topic: 'en-a21-could' }],
+  'en-a2-1-weather': [{ topic: 'en-a21-will-if' }],
+  'en-a2-1-manner': [{ topic: 'en-a21-adverbs' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

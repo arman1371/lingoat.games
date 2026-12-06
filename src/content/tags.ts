@@ -487,6 +487,23 @@ export const TAGS = {
   'en-was-were': { label: 'was / were', group: 'grammar', emoji: '⏮️' },
   'en-past-simple': { label: 'Past simple (I played, I went)', group: 'grammar', emoji: '📜' },
   'en-going-to': { label: 'going to (plans)', group: 'grammar', emoji: '🗺️' },
+  // grammar points – English A2.1 (a course for Persian speakers)
+  'en-a21-past-continuous': {
+    label: 'Past continuous (I was doing)',
+    group: 'grammar',
+    emoji: '🎞️',
+  },
+  'en-a21-comparatives': { label: 'Comparatives and superlatives', group: 'grammar', emoji: '⚖️' },
+  'en-a21-present-perfect': {
+    label: 'Present perfect (have you ever …?)',
+    group: 'grammar',
+    emoji: '🧳',
+  },
+  'en-a21-should-must': { label: 'should, must, have to', group: 'grammar', emoji: '🚦' },
+  'en-a21-quantifiers': { label: 'some, any, much, many, a lot of', group: 'grammar', emoji: '🥣' },
+  'en-a21-could': { label: 'Could I / Could you …?', group: 'grammar', emoji: '🛎️' },
+  'en-a21-will-if': { label: 'will and if (predictions)', group: 'grammar', emoji: '🔮' },
+  'en-a21-adverbs': { label: 'Adverbs of manner, too, enough', group: 'grammar', emoji: '🐢' },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },

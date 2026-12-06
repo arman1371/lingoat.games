@@ -155,8 +155,9 @@ const ENGLISH_LEVELS: LevelMeta[] = [
     language: 'en',
     id: 'en-a2-1',
     title: 'A2.1',
-    subtitle: 'گذشته، برنامه‌ها و سفر',
-    status: 'coming-soon',
+    subtitle: 'سفر، مقایسه، تجربه‌ها، توصیه‌ها و پیش‌بینی',
+    status: 'available',
+    load: () => import('./en-a2-1'),
   },
   {
     language: 'en',
