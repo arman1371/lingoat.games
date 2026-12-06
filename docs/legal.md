@@ -3,11 +3,16 @@
 Not legal advice: a careful baseline. German text is binding, English is a courtesy translation.
 
 - **Operator details are build variables, never source**: `VITE_OPERATOR_NAME`, `VITE_OPERATOR_STREET`,
-  `VITE_OPERATOR_CITY`, `VITE_OPERATOR_EMAIL` (see `.env.example`). The real ones live in the Cloudflare project
+  `VITE_OPERATOR_CITY`, `VITE_OPERATOR_EMAIL` (see `.env.example`), plus the optional `VITE_OPERATOR_CONTACT_URL`. The real ones live in the Cloudflare project
   (Settings, Build, Variables). Without them the legal pages show a "not configured" notice, so a clone never
   shows anyone else's name or address. Tests and CI use a fake operator (`vite.config.ts`, `playwright.config.ts`,
   `ci.yml`). Never commit real details. **A fork must set its own and review the texts for its own setup** (hosting,
   report flow, any tracking it adds); the texts describe the original deployment on Cloudflare.
+- **Second contact channel (§ 5 DDG)**: the Impressum needs a way to reach the operator quickly and directly; an email
+  address alone may not be enough. `VITE_OPERATOR_CONTACT_URL` (https only, anything else is ignored) adds a
+  "Kontaktformular" link to the Impressum and a paragraph to the privacy policy (§ 7) naming the third party that runs
+  the form (Online-Impressum / Clear-Media in the original deployment; a fork with another provider must reword it).
+  It is optional and not needed for the pages to count as configured.
 - Texts: `src/legal/legal.ts`. Pages: `src/pages/LegalPage.tsx` at `/impressum`, `/datenschutz` and `/haftungsausschluss` (also under `/fr`).
 - `/haftungsausschluss` is the AI-content disclaimer and liability limit. It names no operator, so it shows even when the
   operator variables are missing. The footer shows a one-line AI warning that links to it. German law does not allow

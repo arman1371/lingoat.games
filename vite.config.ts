@@ -101,6 +101,7 @@ export default defineConfig({
       VITE_OPERATOR_STREET: 'Musterstr. 1',
       VITE_OPERATOR_CITY: '12345 Musterstadt',
       VITE_OPERATOR_EMAIL: 'legal@example.test',
+      VITE_OPERATOR_CONTACT_URL: 'https://contact.example.test/erika/',
     },
     coverage: {
       provider: 'v8',

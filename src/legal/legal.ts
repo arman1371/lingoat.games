@@ -23,14 +23,28 @@ export function operator() {
   const street = e.VITE_OPERATOR_STREET?.trim() ?? '';
   const city = e.VITE_OPERATOR_CITY?.trim() ?? '';
   const email = e.VITE_OPERATOR_EMAIL?.trim() ?? '';
-  return { name, street, city, email, configured: Boolean(name && street && city && email) };
+  // optional second contact channel next to the email (§ 5 DDG); only https links, so a typo can never become a javascript: URL
+  const contact = e.VITE_OPERATOR_CONTACT_URL?.trim() ?? '';
+  const contactUrl = /^https:\/\/\S+$/.test(contact) ? contact : '';
+  return {
+    name,
+    street,
+    city,
+    email,
+    contactUrl,
+    configured: Boolean(name && street && city && email),
+  };
 }
 type Operator = ReturnType<typeof operator>;
+
+/** Extra Impressum line for the contact form, empty when none is configured. */
+const contactForm = (o: Operator, label: string) =>
+  o.contactUrl ? `\n${label}: ${o.contactUrl}` : '';
 
 const impressumDe = (o: Operator) =>
   doc('Impressum', [
     ['Angaben gemäß § 5 DDG', `${o.name}\n${o.street}\n${o.city}\nDeutschland`],
-    ['Kontakt', `E-Mail: ${o.email}`],
+    ['Kontakt', `E-Mail: ${o.email}${contactForm(o, 'Kontaktformular')}`],
     ['Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV', `${o.name}, ${o.street}, ${o.city}`],
     [
       'Bildnachweise',
@@ -45,7 +59,7 @@ const impressumDe = (o: Operator) =>
 const impressumEn = (o: Operator) =>
   doc('Legal notice (Impressum)', [
     ['Information according to § 5 DDG', `${o.name}\n${o.street}\n${o.city}\nGermany`],
-    ['Contact', `Email: ${o.email}`],
+    ['Contact', `Email: ${o.email}${contactForm(o, 'Contact form')}`],
     ['Responsible for the content according to § 18 (2) MStV', `${o.name}, ${o.street}, ${o.city}`],
     [
       'Image credits',
@@ -89,6 +103,11 @@ const datenschutzDe = (o: Operator) =>
     [
       '7. Externe Links',
       'Links zu Pixabay und GitHub öffnen Seiten Dritter. Sobald Sie diese aufrufen, gilt deren Datenschutzerklärung.',
+      ...(o.contactUrl
+        ? [
+            'Das im Impressum verlinkte Kontaktformular betreibt Online-Impressum (Clear-Media, Europaring 90, 53757 Sankt Augustin), der Dienst, der unsere Impressumsadresse bereitstellt. Wenn Sie es nutzen, verarbeitet der Anbieter Ihren Namen, Ihre E-Mail-Adresse und Ihre Nachricht und stellt sie uns zu; dafür gilt seine Datenschutzerklärung. Die Nutzung ist freiwillig, Sie können uns auch per E-Mail schreiben. Wir verarbeiten Ihre Nachricht nur, um sie zu beantworten (Art. 6 Abs. 1 lit. f DSGVO), und löschen sie, wenn die Anfrage erledigt ist und keine Aufbewahrungspflichten entgegenstehen.',
+          ]
+        : []),
     ],
     [
       '8. Ihre Rechte',
@@ -131,6 +150,11 @@ const datenschutzEn = (o: Operator) =>
     [
       '7. External links',
       'Links to Pixabay and GitHub open third-party sites. Their privacy policies apply once you visit them.',
+      ...(o.contactUrl
+        ? [
+            'The contact form linked in the legal notice is run by Online-Impressum (Clear-Media, Europaring 90, 53757 Sankt Augustin), the service that provides our legal-notice address. If you use it, the provider processes your name, email address and message and passes them on to us; its privacy policy applies. Using it is voluntary; you can also email us. We process your message only to answer it (Art. 6 (1) (f) GDPR) and delete it once the request is dealt with, unless a retention duty applies.',
+          ]
+        : []),
     ],
     [
       '8. Your rights',
