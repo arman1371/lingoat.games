@@ -8,6 +8,7 @@ import { useAnswerSound } from '../shared/useAnswerSound';
 import { useSpeakSentence } from '../shared/useSentenceSpeech';
 import { useSequence } from '../shared/useSequence';
 import type { GameProps } from '../types';
+import { t } from '@/i18n';
 
 type Scene = GameProps<'dialogue'>['config']['scenes'][number];
 
@@ -62,7 +63,7 @@ function SceneView({
     playAnswerSound(option.correct);
     if (!option.correct) {
       setWrongPicks((w) => [...w, text]);
-      setHint(option.feedback ?? 'Not the best reply here – try another one.');
+      setHint(option.feedback ?? t('game.dialogue.badReply'));
       return;
     }
     setHint(null);
@@ -83,10 +84,8 @@ function SceneView({
         done && seq.phase === 'feedback' ? (
           <FeedbackFooter
             kind={sceneCorrect ? 'correct' : 'almost'}
-            title={sceneCorrect ? 'Perfect conversation!' : 'Conversation finished'}
-            detail={
-              sceneCorrect ? null : <p>You needed a few tries – practise this scene again later.</p>
-            }
+            title={t(sceneCorrect ? 'game.dialogue.perfect' : 'game.dialogue.finished')}
+            detail={sceneCorrect ? null : <p>{t('game.dialogue.retryLater')}</p>}
             isLast={seq.isLast}
             onNext={seq.advance}
           />
@@ -101,7 +100,7 @@ function SceneView({
         {scene.setting ? <p className="text-muted">{scene.setting}</p> : null}
       </div>
 
-      <ol aria-label="Conversation" className="flex flex-col gap-3">
+      <ol aria-label={t('game.dialogue.conversation')} className="flex flex-col gap-3">
         {lines.map((line, i) => (
           <li
             key={i}
@@ -128,7 +127,7 @@ function SceneView({
 
       {youTurn ? (
         <div className="flex flex-col gap-3">
-          <p className="font-bold text-muted">Choose your reply</p>
+          <p className="font-bold text-muted">{t('game.dialogue.chooseReply')}</p>
           <ChoiceList options={options.filter((o) => !wrongPicks.includes(o))} onSelect={pick} />
           {hint ? (
             <p

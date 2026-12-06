@@ -1,7 +1,6 @@
 import { Link } from 'react-router';
 import type { Activity } from '@/content/schema';
 import { TAGS } from '@/content/tags';
-import { DIFFICULTY_LABELS, GAME_TYPE_LABELS } from '@/lib/filters';
 import { t } from '@/i18n';
 import { GameTile } from './ui/GameTile';
 import { Stars } from './ui/Stars';
@@ -16,7 +15,6 @@ interface Props {
 }
 
 export function ActivityCard({ activity, to, stars, unitTitle, badge }: Props) {
-  const type = GAME_TYPE_LABELS[activity.gameType];
   return (
     <Link
       to={to}
@@ -34,7 +32,7 @@ export function ActivityCard({ activity, to, stars, unitTitle, badge }: Props) {
       <h3 className="text-lg font-bold leading-tight text-ink">{activity.title}</h3>
       <p className="text-sm text-muted">{activity.description}</p>
       <div className="mt-auto flex flex-wrap items-center gap-1.5 pt-1">
-        <Tag tone="neutral">{type.label}</Tag>
+        <Tag tone="neutral">{t(`gameTypes.${activity.gameType}`)}</Tag>
         <Tag
           tone={
             activity.difficulty === 1
@@ -44,7 +42,7 @@ export function ActivityCard({ activity, to, stars, unitTitle, badge }: Props) {
                 : 'primary'
           }
         >
-          {DIFFICULTY_LABELS[activity.difficulty]}
+          {t(`difficulty.d${activity.difficulty}`)}
         </Tag>
         <Tag>{t('common.minutes', { n: activity.estMinutes })}</Tag>
         {activity.tags.slice(0, 2).map((tag) => (

@@ -26,14 +26,17 @@ export function GameFrame({ index, total, title, children, footer }: FrameProps)
   const slot = useContext(ProgressSlotContext);
   const bar = (
     <>
-      <ProgressBar value={index / total} label="Progress" />
+      <ProgressBar value={index / total} label={t('game.progress')} />
       <span className="sr-only" data-testid="counter">
         {Math.min(index + 1, total)} / {total}
       </span>
     </>
   );
   return (
-    <section className="mx-auto flex w-full max-w-2xl flex-1 flex-col" aria-label={title ?? 'Game'}>
+    <section
+      className="mx-auto flex w-full max-w-2xl flex-1 flex-col"
+      aria-label={title ?? t('game.fallbackTitle')}
+    >
       {slot ? createPortal(bar, slot) : <div className="pb-2">{bar}</div>}
       <div className="flex flex-1 flex-col gap-4 pb-4 pt-2">{children}</div>
       {/* a feedback panel in here pulls this padding back so its tint reaches the screen edges */}

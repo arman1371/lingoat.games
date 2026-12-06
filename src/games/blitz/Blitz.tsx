@@ -5,6 +5,7 @@ import { createRng, shuffle } from '@/lib/rng';
 import { SentenceNouns } from '../shared/SentenceNouns';
 import { useAnswerSound } from '../shared/useAnswerSound';
 import type { GameProps } from '../types';
+import { t } from '@/i18n';
 
 export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
   const order = useMemo(
@@ -51,15 +52,14 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
     return (
       <section
         className="mx-auto flex max-w-md flex-col items-center gap-5 text-center"
-        aria-label="Blitz"
+        aria-label={t('gameTypes.blitz')}
       >
         <span aria-hidden="true" className="text-6xl">
           ⚡
         </span>
-        <h2 className="text-3xl font-extrabold text-ink">Ready for a speed round?</h2>
+        <h2 className="text-3xl font-extrabold text-ink">{t('game.blitz.ready')}</h2>
         <p className="text-muted">
-          Is the {language.name} sentence correct? Answer as many as you can in {config.seconds}{' '}
-          seconds. Keep a combo going for bonus XP!
+          {t('game.blitz.intro', { language: language.name, n: config.seconds })}
         </p>
         <label className="flex min-h-11 items-center gap-3 font-bold text-ink">
           <input
@@ -68,10 +68,10 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
             onChange={(e) => setRelaxed(e.target.checked)}
             className="h-5 w-5"
           />
-          Relaxed mode (no timer)
+          {t('game.blitz.relaxed')}
         </label>
         <Button size="lg" onClick={() => setStarted(true)} data-testid="blitz-start">
-          Start
+          {t('common.start')}
         </Button>
       </section>
     );
@@ -90,19 +90,22 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
       ok,
       text: ok
         ? 'Richtig!'
-        : `${statement.isTrue ? 'It was correct' : 'It was wrong'}${statement.explanation ? ` – ${statement.explanation}` : ''}`,
+        : `${t(statement.isTrue ? 'game.blitz.wasCorrect' : 'game.blitz.wasWrong')}${statement.explanation ? ` – ${statement.explanation}` : ''}`,
     });
     if (index + 1 >= order.length) finish();
     else setIndex(index + 1);
   };
 
   return (
-    <section className="mx-auto flex w-full max-w-2xl flex-col gap-5" aria-label="Blitz">
+    <section
+      className="mx-auto flex w-full max-w-2xl flex-col gap-5"
+      aria-label={t('gameTypes.blitz')}
+    >
       <div className="flex items-center justify-between font-extrabold text-ink">
         <span data-testid="timer" aria-live="off">
           {relaxed ? '∞' : `⏱ ${secondsLeft}s`}
         </span>
-        <span data-testid="combo">🔥 Combo {combo}</span>
+        <span data-testid="combo">🔥 {t('game.blitz.combo', { n: combo })}</span>
         <span data-testid="counter">
           {index + 1} / {order.length}
         </span>
@@ -115,10 +118,10 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
       </div>
       <div className="grid grid-cols-2 gap-3">
         <Button variant="danger" size="lg" icon="✗" onClick={() => answer(false)}>
-          Wrong
+          {t('game.blitz.wrong')}
         </Button>
         <Button variant="success" size="lg" icon="✓" onClick={() => answer(true)}>
-          Correct
+          {t('game.blitz.correct')}
         </Button>
       </div>
       <p

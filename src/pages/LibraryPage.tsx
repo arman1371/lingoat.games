@@ -15,14 +15,11 @@ import { LEVELS } from '@/content/levels';
 import { GROUP_LABELS, TAGS, tagsInGroup, type TagId } from '@/content/tags';
 import { playUrl } from '@/app/path';
 import {
-  DIFFICULTY_LABELS,
-  DURATION_LABELS,
-  GAME_TYPE_LABELS,
+  GAME_TYPE_EMOJI,
   activeFilterCount,
   filterActivities,
   filtersFromParams,
   filtersToParams,
-  type DurationBucket,
   type FilterState,
 } from '@/lib/filters';
 import { t } from '@/i18n';
@@ -129,7 +126,7 @@ function GameLibrary() {
             )}
             <fieldset className="flex flex-col gap-2">
               <legend className="mb-1 font-display text-sm font-extrabold uppercase tracking-[0.06em] text-muted">
-                Unit
+                {t('library.unit')}
               </legend>
               <div className="flex flex-wrap gap-2">
                 {visibleUnits.map((u) => (
@@ -148,7 +145,7 @@ function GameLibrary() {
             {tagFacet('grammar', 'grammar')}
             <fieldset className="flex flex-col gap-2">
               <legend className="mb-1 font-display text-sm font-extrabold uppercase tracking-[0.06em] text-muted">
-                Game type
+                {t('library.gameType')}
               </legend>
               <div className="flex flex-wrap gap-2">
                 {GAME_TYPES.map((g) => (
@@ -157,14 +154,14 @@ function GameLibrary() {
                     selected={filters.types.includes(g)}
                     onToggle={() => update({ types: toggle(filters.types, g) })}
                   >
-                    {GAME_TYPE_LABELS[g].emoji} {GAME_TYPE_LABELS[g].label}
+                    {GAME_TYPE_EMOJI[g]} {t(`gameTypes.${g}`)}
                   </Chip>
                 ))}
               </div>
             </fieldset>
             <fieldset className="flex flex-col gap-2">
               <legend className="mb-1 font-display text-sm font-extrabold uppercase tracking-[0.06em] text-muted">
-                Difficulty &amp; length
+                {t('library.difficultyLength')}
               </legend>
               <div className="flex flex-wrap gap-2">
                 {([1, 2, 3] as const).map((d) => (
@@ -173,16 +170,16 @@ function GameLibrary() {
                     selected={filters.difficulty.includes(d)}
                     onToggle={() => update({ difficulty: toggle(filters.difficulty, d) })}
                   >
-                    {DIFFICULTY_LABELS[d]}
+                    {t(`difficulty.d${d}`)}
                   </Chip>
                 ))}
-                {(Object.keys(DURATION_LABELS) as DurationBucket[]).map((d) => (
+                {(['quick', 'medium', 'long'] as const).map((d) => (
                   <Chip
                     key={d}
                     selected={filters.duration.includes(d)}
                     onToggle={() => update({ duration: toggle(filters.duration, d) })}
                   >
-                    ⏱ {DURATION_LABELS[d]}
+                    ⏱ {t(`duration.${d}`)}
                   </Chip>
                 ))}
               </div>

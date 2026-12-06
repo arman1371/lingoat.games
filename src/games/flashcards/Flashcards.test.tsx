@@ -1,4 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
+import { fa } from '@/i18n/fa';
+import { useSettingsStore, DEFAULT_SETTINGS } from '@/store/settingsStore';
 import { ImageManifestContext } from '@/lib/useImageManifest';
 import { renderGame } from '@/test/render';
 import Flashcards from './Flashcards';
@@ -12,6 +14,17 @@ const config = {
 const BACK: Record<string, string> = { Hallo: 'hello', Tschüss: 'bye' };
 
 describe('Flashcards', () => {
+  afterEach(() => useSettingsStore.setState({ ...DEFAULT_SETTINGS, uiLang: 'en' }));
+
+  it('shows its labels in the UI language', async () => {
+    useSettingsStore.setState({ uiLang: 'fa' });
+    const { user } = renderGame(Flashcards, config);
+    expect(screen.getByText(fa.flashcards.tapToFlip)).toBeInTheDocument();
+    await user.click(screen.getByTestId('card'));
+    expect(screen.getByRole('button', { name: fa.flashcards.again })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: fa.flashcards.gotIt })).toBeInTheDocument();
+  });
+
   it('flips a card, shows the note and rates it', async () => {
     const { user } = renderGame(Flashcards, config);
     const front = screen.getByTestId('card-text').textContent!;

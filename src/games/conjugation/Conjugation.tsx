@@ -36,7 +36,7 @@ export function Conjugation({ config, seed, onFinish }: GameProps<'conjugation'>
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Conjugation grid"
+      title={t('gameTypes.conjugation')}
       footer={
         overall ? (
           <FeedbackFooter
@@ -45,7 +45,7 @@ export function Conjugation({ config, seed, onFinish }: GameProps<'conjugation'>
             detail={
               overall !== 'correct' ? (
                 <>
-                  <p>Check the highlighted forms in the table.</p>
+                  <p>{t('game.conjugation.check')}</p>
                   {overall === 'wrong' && cells ? (
                     <MistakeHint
                       why={conjugationWhy(table.forms, cells, values)}
@@ -66,7 +66,9 @@ export function Conjugation({ config, seed, onFinish }: GameProps<'conjugation'>
       }
     >
       <div className="text-center">
-        <p className="text-sm font-bold uppercase tracking-wide text-muted">Complete the table</p>
+        <p className="text-sm font-bold uppercase tracking-wide text-muted">
+          {t('game.conjugation.complete')}
+        </p>
         <h2 className="text-3xl font-extrabold text-ink" data-testid="prompt">
           {table.verb}
         </h2>

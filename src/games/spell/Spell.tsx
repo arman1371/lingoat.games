@@ -54,7 +54,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Spell it"
+      title={t('gameTypes.spell')}
       footer={
         verdict ? (
           <FeedbackFooter
@@ -80,10 +80,10 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
       <div className="flex flex-col items-center gap-3 text-center">
         <WordImage id={item.id} emoji={item.emoji} />
         <h2 className="text-2xl font-extrabold text-ink" data-testid="prompt">
-          {item.mode === 'dictation' && canSpeak ? 'Type what you hear' : item.hint}
+          {item.mode === 'dictation' && canSpeak ? t('game.spell.typeWhatYouHear') : item.hint}
         </h2>
         {item.mode === 'dictation' && item.speak ? (
-          <SpeakButton text={item.speak} size="lg" label="Play the audio again" />
+          <SpeakButton text={item.speak} size="lg" label={t('game.playAgain')} />
         ) : null}
         {item.mode === 'dictation' && !canSpeak ? (
           <p className="rounded-xl bg-warning-soft p-3 text-ink" data-testid="tts-fallback">
@@ -95,7 +95,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
       {item.mode === 'unscramble' ? (
         <div className="flex flex-col items-center gap-4">
           <div
-            aria-label="Your word"
+            aria-label={t('game.spell.yourWord')}
             data-testid="answer-line"
             className="flex min-h-16 w-full flex-wrap items-center justify-center gap-2 rounded-2xl bg-sunken p-3"
           >
@@ -106,7 +106,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
                   key={id}
                   type="button"
                   disabled={verdict !== null}
-                  aria-label={`Remove ${tile.ch}`}
+                  aria-label={t('game.remove', { word: tile.ch })}
                   onClick={() => setPicked((p) => p.filter((x) => x !== id))}
                   className="press h-12 min-w-12 rounded-xl px-3 font-display text-xl font-bold border-2 border-line bg-surface text-ink shadow-[0_4px_0_var(--edge)]"
                 >
@@ -115,7 +115,11 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
               );
             })}
           </div>
-          <div className="flex flex-wrap justify-center gap-2" role="group" aria-label="Letters">
+          <div
+            className="flex flex-wrap justify-center gap-2"
+            role="group"
+            aria-label={t('game.spell.letters')}
+          >
             {tiles.map((tile) => (
               <button
                 key={tile.id}
@@ -142,7 +146,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
             value={typed}
             onChange={(e) => setTyped(e.target.value)}
             disabled={verdict !== null}
-            aria-label="Your answer"
+            aria-label={t('game.spell.yourAnswer')}
             autoComplete="off"
             autoCapitalize="off"
             autoCorrect="off"

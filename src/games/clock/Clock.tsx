@@ -51,7 +51,7 @@ export function ClockMaster({ config, seed, onFinish }: GameProps<'clock'>) {
     <GameFrame
       index={seq.index}
       total={seq.total}
-      title="Clock master"
+      title={t('gameTypes.clock')}
       footer={
         verdict !== null ? (
           <FeedbackFooter
@@ -80,7 +80,7 @@ export function ClockMaster({ config, seed, onFinish }: GameProps<'clock'>) {
             </h2>
             <AnalogClock time={target} />
             <p className="text-lg font-bold text-muted">
-              {round.style === 'formal' ? 'Official time' : 'Everyday speech'}
+              {t(round.style === 'formal' ? 'game.clock.official' : 'game.clock.everyday')}
             </p>
           </div>
           <ChoiceList
@@ -94,7 +94,9 @@ export function ClockMaster({ config, seed, onFinish }: GameProps<'clock'>) {
       ) : (
         <>
           <div className="flex flex-col items-center gap-3 text-center">
-            <p className="text-sm font-bold uppercase tracking-wide text-muted">Set the clock to</p>
+            <p className="text-sm font-bold uppercase tracking-wide text-muted">
+              {t('game.clock.setTo')}
+            </p>
             <h2
               className="flex items-center gap-3 text-3xl font-extrabold text-ink"
               data-testid="prompt"
@@ -102,20 +104,23 @@ export function ClockMaster({ config, seed, onFinish }: GameProps<'clock'>) {
               {phrase}
               <SpeakButton text={phrase} />
             </h2>
-            <AnalogClock time={set} label={`Your clock shows ${formatDigital(set)}`} />
+            <AnalogClock
+              time={set}
+              label={t('game.clock.yourClock', { time: formatDigital(set) })}
+            />
             <p className="text-3xl font-extrabold tabular-nums text-primary" data-testid="digital">
               {formatDigital(set)}
             </p>
           </div>
           <div className="grid grid-cols-2 gap-3">
             <Stepper
-              label="Hour"
+              label={t('game.clock.hour')}
               onMinus={() => setSet((s) => ({ ...s, hour: wrapHour(s.hour, -1) }))}
               onPlus={() => setSet((s) => ({ ...s, hour: wrapHour(s.hour, 1) }))}
               disabled={verdict !== null}
             />
             <Stepper
-              label="Minutes"
+              label={t('game.clock.minutes')}
               onMinus={() => setSet((s) => ({ ...s, minute: wrapMinute(s.minute, -5) }))}
               onPlus={() => setSet((s) => ({ ...s, minute: wrapMinute(s.minute, 5) }))}
               disabled={verdict !== null}
@@ -148,7 +153,7 @@ function Stepper({
       <div className="flex gap-2">
         <Button
           variant="secondary"
-          aria-label={`${label} minus`}
+          aria-label={t('game.clock.minus', { label })}
           disabled={disabled}
           onClick={onMinus}
         >
@@ -156,7 +161,7 @@ function Stepper({
         </Button>
         <Button
           variant="secondary"
-          aria-label={`${label} plus`}
+          aria-label={t('game.clock.plus', { label })}
           disabled={disabled}
           onClick={onPlus}
         >
