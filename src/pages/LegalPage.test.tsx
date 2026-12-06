@@ -27,13 +27,16 @@ describe('Legal pages', () => {
     );
   });
 
-  it('links the contact form in the Impressum as a second contact channel', async () => {
+  it('links the contact form in the Impressum, in a new tab, announced in both languages', async () => {
     renderApp('/impressum');
-    const links = await screen.findAllByRole('link', {
-      name: 'https://contact.example.test/erika/',
+    const [de, en] = await screen.findAllByRole('link', {
+      name: /https:\/\/contact\.example\.test\/erika\//,
     });
-    expect(links).toHaveLength(2); // German and English text
-    expect(links[0]).toHaveAttribute('href', 'https://contact.example.test/erika/');
+    expect(de).toHaveAttribute('href', 'https://contact.example.test/erika/');
+    expect(de).toHaveAttribute('target', '_blank');
+    expect(de).toHaveAttribute('rel', 'noopener noreferrer');
+    expect(de).toHaveAccessibleName(/öffnet in einem neuen Tab/);
+    expect(en).toHaveAccessibleName(/opens in a new tab/);
     expect(screen.getByText(/Kontaktformular:/)).toBeInTheDocument();
   });
 

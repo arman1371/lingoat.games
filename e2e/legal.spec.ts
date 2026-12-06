@@ -15,11 +15,11 @@ for (const [path, heading] of [
   });
 }
 
-test('/impressum links the contact form as a second contact channel', async ({ page }) => {
+test('/impressum links the contact form in a new tab', async ({ page }) => {
   await page.goto('/impressum');
-  await expect(
-    page.getByRole('link', { name: 'https://contact.example.test/erika/' }).first(),
-  ).toHaveAttribute('href', 'https://contact.example.test/erika/');
+  const link = page.getByRole('link', { name: /contact\.example\.test\/erika/ }).first();
+  await expect(link).toHaveAttribute('href', 'https://contact.example.test/erika/');
+  await expect(link).toHaveAttribute('target', '_blank');
 });
 
 test('the home page stays indexable and links to the legal pages', async ({ page }) => {

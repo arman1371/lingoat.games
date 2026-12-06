@@ -3,17 +3,24 @@ import { Card } from '@/components/ui/Card';
 import { t } from '@/i18n';
 import { getLegal, type LegalDoc, type LegalId } from '@/legal/legal';
 
-/** Legal paragraphs are plain text; https links in them (e.g. the contact form) become real links. */
-function Text({ text }: Readonly<{ text: string }>) {
+const NEW_TAB = { de: '(öffnet in einem neuen Tab)', en: '(opens in a new tab)' } as const;
+
+/**
+ * Legal paragraphs are plain text; https links in them (e.g. the contact form) become real links. They open in a
+ * new tab so the reader keeps the legal page, and say so for screen readers in the language of their block.
+ */
+function Text({ text, lang }: Readonly<{ text: string; lang: 'de' | 'en' }>) {
   return text.split(/(https:\/\/\S+)/).map((part, i) =>
     i % 2 ? (
       <a
         key={part}
         href={part}
+        target="_blank"
         rel="noopener noreferrer"
         className="font-bold text-primary underline"
       >
         {part}
+        <span className="sr-only"> {NEW_TAB[lang]}</span>
       </a>
     ) : (
       part
@@ -32,7 +39,7 @@ function Doc({ doc, lang, level }: Readonly<{ doc: LegalDoc; lang: 'de' | 'en'; 
           <S className="font-extrabold text-ink">{heading}</S>
           {paragraphs.map((p) => (
             <p key={p} className="whitespace-pre-line text-sm text-ink">
-              <Text text={p} />
+              <Text text={p} lang={lang} />
             </p>
           ))}
         </Card>
