@@ -54,19 +54,9 @@ const change = vocabList(U, 'Environment and a new life', [
 
 const vocab = [...town, ...nature, ...animals, ...change];
 
-const pictureQuiz = byDe(
-  vocab,
-  'le cheval',
-  'la vache',
-  'l’île',
-  'le coucher de soleil',
-);
+const pictureQuiz = byDe(vocab, 'le cheval', 'la vache', 'l’île', 'le coucher de soleil');
 
-const heard = byDe(
-  vocab,
-  'l’agriculteur, l’agricultrice',
-  'tranquillement',
-);
+const heard = byDe(vocab, 'l’agriculteur, l’agricultrice', 'tranquillement');
 
 export const grandAir: UnitContent = {
   unit: unitFr({

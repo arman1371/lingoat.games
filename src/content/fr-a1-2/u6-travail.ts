@@ -65,13 +65,7 @@ const pictureQuiz = byDe(
   'le courriel',
 );
 
-const heard = byDe(
-  vocab,
-  'le métier',
-  'la candidature',
-  'les horaires',
-  'le but',
-);
+const heard = byDe(vocab, 'le métier', 'la candidature', 'les horaires', 'le but');
 
 export const travail: UnitContent = {
   unit: unitFr({

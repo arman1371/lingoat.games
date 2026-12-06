@@ -1688,6 +1688,79 @@ export const LESSONS = {
     rule: 'برای برنامه و قصد آینده: be + going to + فعل ساده. I’m going to visit Sara. We’re going to eat out. منفی: I’m not going to … سؤال: Are you going to …؟ نشانه‌ها: tomorrow, next week, tonight.',
     examples: ['I’m going to cook dinner.', 'She is going to travel.', 'Are you going to come?'],
   },
+  // English A2.1 – written in Persian for Persian speakers; the examples are English
+  'en-a21-past-continuous': {
+    title: 'گذشته‌ی استمراری',
+    rule: 'برای کاری که در یک لحظه‌ی گذشته در جریان بود: was / were + فعل-ing. I was reading. They were waiting. با when و while کاری را که وسط آن اتفاقی افتاد نشان می‌دهیم: I was walking when it started to rain.',
+    examples: [
+      'I was reading at nine. → ساعت نه داشتم می‌خواندم.',
+      'They were waiting for the bus. → منتظر اتوبوس بودند.',
+      'She called while I was cooking.',
+    ],
+  },
+  'en-a21-comparatives': {
+    title: 'صفت تفضیلی و عالی',
+    rule: 'صفت کوتاه: -er و -est (cheap → cheaper → the cheapest). صفت بلند: more و the most (expensive → more expensive → the most expensive). بی‌قاعده: good → better → the best، bad → worse → the worst. برای «از» بعد از تفضیلی than می‌آید: Tehran is bigger than Shiraz.',
+    examples: [
+      'This hotel is cheaper than that one. → این هتل از آن ارزان‌تر است.',
+      'It is the most beautiful city. → زیباترین شهر است.',
+      'Today is worse than yesterday.',
+    ],
+  },
+  'en-a21-present-perfect': {
+    title: 'حال کامل: have you ever …؟',
+    rule: 'برای تجربه یا اتفاقی که اثرش تا الان هست: have / has + اسم مفعول (go → gone، see → seen، eat → eaten، be → been). I have visited Rome. سؤال: Have you ever …؟ پاسخ: Yes, I have. / No, I haven’t. با زمان مشخص گذشته (yesterday, in 2020) به کار نمی‌رود.',
+    examples: [
+      'I have been to Turkey. → به ترکیه رفته‌ام.',
+      'Have you ever eaten sushi? → تا حالا سوشی خورده‌ای؟',
+      'She has never flown.',
+    ],
+  },
+  'en-a21-should-must': {
+    title: 'should, must, have to',
+    rule: 'should یعنی «بهتر است» (توصیه). must و have to یعنی «باید» (اجبار یا قانون). منفی‌ها فرق دارند: mustn’t یعنی «نباید، ممنوع است» اما don’t have to یعنی «لازم نیست». بعد از همه‌ی این‌ها فعل ساده می‌آید و should و must را s نمی‌گیرند.',
+    examples: [
+      'You should see a doctor. → بهتر است پیش دکتر بروی.',
+      'You mustn’t park here. → نباید اینجا پارک کنی.',
+      'I don’t have to work today. → امروز لازم نیست کار کنم.',
+    ],
+  },
+  'en-a21-quantifiers': {
+    title: 'some, any, much, many',
+    rule: 'some در جمله‌ی مثبت و any در سؤال و منفی. اسم قابل‌شمارش (apple) با many و اسم ناشمارش (water, rice) با much می‌آید. a lot of برای هر دو در جمله‌ی مثبت خوب است. How many apples؟ How much water؟ a few و a little برای «کمی».',
+    examples: [
+      'I’d like some water. → کمی آب می‌خواهم.',
+      'Is there any milk? → شیر هست؟',
+      'We don’t have many eggs. → تخم‌مرغ زیادی نداریم.',
+    ],
+  },
+  'en-a21-could': {
+    title: 'Could I …? / Could you …?',
+    rule: 'برای درخواست مؤدبانه از could استفاده کن: Could I … ؟ یعنی «می‌توانم … ؟» (اجازه گرفتن) و Could you … ؟ یعنی «می‌شود … ؟» (از دیگری خواستن). بعد از آن فعل ساده می‌آید و با please مؤدب‌تر می‌شود.',
+    examples: [
+      'Could I have the key, please? → می‌شود کلید را بگیرم؟',
+      'Could you help me? → می‌توانید کمکم کنید؟',
+      'Could you repeat that? → تکرار می‌کنید؟',
+    ],
+  },
+  'en-a21-will-if': {
+    title: 'will و if',
+    rule: 'برای پیش‌بینی و وعده از will استفاده کن: It will rain tomorrow. شکل کوتاه ’ll و منفی won’t است. در جمله‌ی شرطی ساده بعد از if زمان حال می‌آید و در نتیجه will: If it rains, we’ll stay at home. ✗ If it will rain.',
+    examples: [
+      'It will be sunny tomorrow. → فردا آفتابی می‌شود.',
+      'If you hurry, you’ll catch the train. → اگر عجله کنی به قطار می‌رسی.',
+      'I won’t be late.',
+    ],
+  },
+  'en-a21-adverbs': {
+    title: 'قید حالت، too و enough',
+    rule: 'قید حالت معمولاً با -ly از صفت ساخته می‌شود: slow → slowly، careful → carefully. بی‌قاعده: good → well، fast → fast، hard → hard. too یعنی «بیش از حد» (قبل از صفت: too cold) و enough یعنی «به اندازه‌ی کافی» (بعد از صفت: warm enough).',
+    examples: [
+      'She drives carefully. → او با احتیاط رانندگی می‌کند.',
+      'It’s too hot to walk. → برای راه رفتن زیادی گرم است.',
+      'The room is big enough.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

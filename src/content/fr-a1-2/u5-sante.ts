@@ -92,13 +92,7 @@ const pictureQuiz = byDe(
   'le bandage',
 );
 
-const heard = byDe(
-  vocab,
-  'la migraine',
-  'l’angine',
-  'le médicament',
-  'Au secours !',
-);
+const heard = byDe(vocab, 'la migraine', 'l’angine', 'le médicament', 'Au secours !');
 
 export const sante: UnitContent = {
   unit: unitFr({
