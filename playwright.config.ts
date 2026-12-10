@@ -2,7 +2,11 @@ import { defineConfig, devices } from '@playwright/test';
 
 // In the sandbox Playwright's bundled browser revision may not match the pre-installed one.
 const executablePath = process.env.PW_CHROMIUM_PATH || undefined;
-const launchOptions = executablePath ? { executablePath, args: ['--no-sandbox'] } : {};
+// The fake camera lets the QR scanner open without a device or a permission prompt.
+const args = ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'];
+const launchOptions = executablePath
+  ? { executablePath, args: ['--no-sandbox', ...args] }
+  : { args };
 
 export default defineConfig({
   testDir: './e2e',

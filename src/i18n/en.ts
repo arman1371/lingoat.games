@@ -221,6 +221,19 @@ export const en = {
     errorTitle: "Can't import this file",
     errorRetry: 'Choose another file',
     errorClose: 'Close',
+    qrSend: 'Send with QR codes',
+    qrScan: 'Scan QR codes',
+    qrSendHelp:
+      'On the other device open Profile, choose "Scan QR codes" and point its camera at this screen. Keep both devices steady until it finishes.',
+    qrPreparing: 'Preparing codes…',
+    qrFrame: 'Code {n} of {total}',
+    qrScanHelp: 'Point the camera at the codes on the other device and hold steady.',
+    qrScanProgress: 'Received {got} of {total} codes',
+    qrScanWaiting: 'Waiting for the first code…',
+    qrVideo: 'Camera view',
+    qrCameraError:
+      "The camera isn't available. Allow camera access, or move your progress with a file instead.",
+    qrClose: 'Close',
     errors: {
       'too-large': 'This file is too large to be a Lingoat progress file. Nothing was changed.',
       'not-json': 'This is not a Lingoat progress file, or it is damaged. Nothing was changed.',
