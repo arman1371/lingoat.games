@@ -123,6 +123,12 @@ export const en = {
     setting: 'Daily goal (XP)',
   },
   profile: { title: 'Profile', subtitle: 'Everything is saved on this device.' },
+  install: {
+    title: 'Install Lingoat',
+    text: 'Add it to your home screen. It works offline too.',
+    button: 'Install app',
+    iosHint: 'Tap Share, then “Add to Home Screen”. It works offline too.',
+  },
   credits: {
     title: 'Image credits',
     link: 'Image credits',

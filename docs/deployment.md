@@ -52,6 +52,8 @@ Notes
 - `public/_headers` sets long-lived caching for hashed assets and `no-cache` for `index.html` and the
   service worker, so new releases reach installed PWAs quickly.
 - The service worker (vite-plugin-pwa, `autoUpdate`) precaches the shell and every level chunk for offline play.
+  Profile shows an "Install app" button when the browser fires `beforeinstallprompt` (`src/lib/installPrompt.ts`), and an
+  "Add to Home Screen" hint on iOS.
 
 ## Other hosts
 
