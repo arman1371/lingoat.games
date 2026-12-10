@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { lazy, Suspense, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
@@ -35,6 +35,13 @@ import {
   type SettingsData,
   type ThemeSetting,
 } from '@/store/settingsStore';
+
+const QrSendDialog = lazy(() =>
+  import('@/components/QrSendDialog').then((m) => ({ default: m.QrSendDialog })),
+);
+const QrScanDialog = lazy(() =>
+  import('@/components/QrScanDialog').then((m) => ({ default: m.QrScanDialog })),
+);
 
 const GITHUB_REPO_URL = 'https://github.com/arman1371/lingoat.games';
 
@@ -87,23 +94,30 @@ export function SettingsPage() {
   const [importMode, setImportMode] = useState<ImportMode>('merge');
   const [importError, setImportError] = useState<ImportErrorCode | null>(null);
 
+  const [qr, setQr] = useState<'send' | 'scan' | null>(null);
+  const [qrJson, setQrJson] = useState('');
+
+  const currentExport = () =>
+    buildExport(pickSettings(useSettingsStore.getState()), allProgress(), {
+      appVersion: __APP_VERSION__,
+    });
+
   const exportData = () => {
-    download(
-      buildExport(pickSettings(useSettingsStore.getState()), allProgress(), {
-        appVersion: __APP_VERSION__,
-      }),
-    );
+    download(currentExport());
     setToast(t('data.exported'));
   };
 
-  const chooseFile = async (file: File | undefined) => {
-    if (!file) return;
-    const text = file.size > TRANSFER_MAX_BYTES ? '' : await file.text();
-    const result = parseImport(text, file.size);
+  const importText = (text: string, size: number = text.length) => {
+    const result = parseImport(text, size);
     if (result.ok) {
       setImportMode('merge');
       setPending(result.file);
     } else setImportError(result.error);
+  };
+
+  const chooseFile = async (file: File | undefined) => {
+    if (!file) return;
+    importText(file.size > TRANSFER_MAX_BYTES ? '' : await file.text(), file.size);
   };
 
   const applyImportNow = () => {
@@ -235,6 +249,19 @@ export function SettingsPage() {
         >
           {t('data.import')}
         </Button>
+        <Button
+          variant="secondary"
+          icon={<Icon name="upload" />}
+          onClick={() => {
+            setQrJson(JSON.stringify(currentExport()));
+            setQr('send');
+          }}
+        >
+          {t('data.qrSend')}
+        </Button>
+        <Button variant="secondary" icon={<Icon name="download" />} onClick={() => setQr('scan')}>
+          {t('data.qrScan')}
+        </Button>
         <input
           ref={picker}
           type="file"
@@ -353,6 +380,18 @@ export function SettingsPage() {
       >
         {importError ? t(`data.errors.${importError}`) : null}
       </Dialog>
+      <Suspense fallback={null}>
+        {qr === 'send' ? <QrSendDialog json={qrJson} onClose={() => setQr(null)} /> : null}
+        {qr === 'scan' ? (
+          <QrScanDialog
+            onText={(text, size) => {
+              setQr(null);
+              importText(text, size);
+            }}
+            onClose={() => setQr(null)}
+          />
+        ) : null}
+      </Suspense>
       <Toast message={toast} onDismiss={() => setToast(null)} />
     </div>
   );

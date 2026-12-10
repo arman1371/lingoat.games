@@ -321,6 +321,19 @@ for (const scheme of ['light', 'dark'] as const) {
       await expectNoViolations(page, 'language sheet');
     });
 
+    test('the QR send and scan dialogs have no violations', async ({ page }) => {
+      await page.goto('/profile');
+      await page.getByRole('button', { name: 'Send with QR codes' }).click();
+      await expect(page.getByTestId('qr-code')).toBeVisible();
+      await settle(page);
+      await expectNoViolations(page, 'QR send dialog');
+      await page.getByRole('button', { name: 'Close' }).click();
+      await page.getByRole('button', { name: 'Scan QR codes' }).click();
+      await expect(page.getByTestId('qr-progress')).toBeVisible();
+      await settle(page);
+      await expectNoViolations(page, 'QR scan dialog');
+    });
+
     test('an open game, feedback state and result screen have no violations', async ({ page }) => {
       await page.goto('/play/a1-1-hallo-time-of-day?seed=1');
       await page.getByTestId('start').click();

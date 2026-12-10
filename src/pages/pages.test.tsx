@@ -977,3 +977,24 @@ describe('Notebook', () => {
     expect(Object.keys(useProgressStore.getState().mistakes)).toEqual([`${quiz.id}::${first}`]);
   });
 });
+
+describe('QR transfer', () => {
+  it('send shows a QR code with a frame counter', async () => {
+    const { user } = renderApp('/profile');
+    await user.click(await screen.findByRole('button', { name: 'Send with QR codes' }));
+    expect(await screen.findByTestId('qr-code')).toBeInTheDocument();
+    expect(screen.getByTestId('qr-frame')).toHaveTextContent(/^Code 1 of \d+$/);
+    await user.click(screen.getByRole('button', { name: 'Close' }));
+    await waitFor(() => expect(screen.queryByTestId('qr-code')).not.toBeInTheDocument());
+  });
+
+  it('scan explains when the camera is unavailable', async () => {
+    Object.defineProperty(navigator, 'mediaDevices', {
+      configurable: true,
+      value: { getUserMedia: vi.fn().mockRejectedValue(new Error('denied')) },
+    });
+    const { user } = renderApp('/profile');
+    await user.click(await screen.findByRole('button', { name: 'Scan QR codes' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent("camera isn't available");
+  });
+});

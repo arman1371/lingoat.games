@@ -96,3 +96,22 @@ test('replace makes the device an exact copy of the file', async ({ page, browse
   );
   expect(games).toEqual([GAME]);
 });
+
+test('QR transfer: the sender cycles codes and the scanner opens the camera', async ({ page }) => {
+  await playPerfectly(page, GAME);
+  await page.goto('/profile');
+  await page.getByRole('button', { name: 'Send with QR codes' }).click();
+  const send = page.getByRole('dialog', { name: 'Send with QR codes' });
+  await expect(send.getByTestId('qr-code')).toBeVisible();
+  await expect(send.getByTestId('qr-frame')).toHaveText(/^Code \d+ of \d+$/);
+  await send.getByRole('button', { name: 'Close' }).click();
+
+  await page.getByRole('button', { name: 'Scan QR codes' }).click();
+  const scan = page.getByRole('dialog', { name: 'Scan QR codes' });
+  await expect(scan.getByTestId('qr-progress')).toHaveText('Waiting for the first code…');
+  await expect
+    .poll(() => scan.locator('video').evaluate((v: HTMLVideoElement) => v.videoWidth))
+    .toBeGreaterThan(0);
+  await scan.getByRole('button', { name: 'Close' }).click();
+  await expect(scan).toBeHidden();
+});
