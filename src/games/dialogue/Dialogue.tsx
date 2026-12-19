@@ -106,7 +106,9 @@ function SceneView({
             key={i}
             className={`flex items-end gap-2 ${line.who === 'you' ? 'justify-end' : 'justify-start'}`}
           >
-            {line.who === 'npc' ? <Mascot mood="happy" size={36} className="shrink-0" /> : null}
+            {line.who === 'npc' ? (
+              <Mascot mood="happy" size={36} className="shrink-0" animated={false} />
+            ) : null}
             <div
               className={`anim-pop max-w-[85%] rounded-3xl px-4 py-3 ${
                 line.who === 'you' ? 'bg-primary text-on-primary' : 'bg-surface-2 text-ink'

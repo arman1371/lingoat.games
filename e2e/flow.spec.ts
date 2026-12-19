@@ -225,8 +225,12 @@ test.describe('progress and review', () => {
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
     await page.reload();
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    const goaty = page.locator('svg[data-mood] g.goaty').first();
+    await page.getByLabel('Full', { exact: true }).check({ force: true });
+    await expect(goaty).toHaveCSS('animation-iteration-count', 'infinite');
     await page.getByLabel('Reduced').check({ force: true });
     await expect(page.locator('html')).toHaveAttribute('data-reduced-motion', 'true');
+    await expect(goaty).toHaveCSS('animation-iteration-count', '1');
 
     await page.getByRole('button', { name: 'Reset German progress' }).click();
     await page
