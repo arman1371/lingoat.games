@@ -6,7 +6,15 @@ const PHONE = { width: 390, height: 844 };
 const overflow = (page: Page) =>
   page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight);
 const settle = (page: Page) =>
-  page.evaluate(() => Promise.allSettled(document.getAnimations().map((anim) => anim.finished)));
+  page.evaluate(() =>
+    Promise.allSettled(
+      document
+        .getAnimations()
+        // looping idle motion (Goaty) never finishes
+        .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+        .map((anim) => anim.finished),
+    ),
+  );
 
 test.describe('game screen', () => {
   test.use({ viewport: PHONE });

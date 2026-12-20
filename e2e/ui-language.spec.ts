@@ -6,7 +6,13 @@ async function expectNoViolations(page: Page, label: string) {
     const frame = () => new Promise<void>((done) => requestAnimationFrame(() => done()));
     for (let i = 0; i < 3; i++) {
       await frame();
-      await Promise.allSettled(document.getAnimations().map((a) => a.finished));
+      await Promise.allSettled(
+        document
+          .getAnimations()
+          // looping idle motion (Goaty) never finishes
+          .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+          .map((a) => a.finished),
+      );
     }
   });
   const results = await new AxeBuilder({ page })

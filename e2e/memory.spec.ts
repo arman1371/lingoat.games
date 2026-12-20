@@ -25,7 +25,15 @@ const cardOf = (page: Page, pairId: string, side: 'a' | 'b') =>
 
 async function expectNoViolations(page: Page, label: string) {
   // let the shake / pop animations finish: axe measures contrast on the current frame
-  await page.evaluate(() => Promise.allSettled(document.getAnimations().map((a) => a.finished)));
+  await page.evaluate(() =>
+    Promise.allSettled(
+      document
+        .getAnimations()
+        // looping idle motion (Goaty) never finishes
+        .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+        .map((a) => a.finished),
+    ),
+  );
   const results = await new AxeBuilder({ page })
     .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
     .analyze();
