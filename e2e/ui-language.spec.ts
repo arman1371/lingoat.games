@@ -101,6 +101,31 @@ test.describe('the later German levels in Persian', () => {
   });
 });
 
+test.describe('the French course in Persian', () => {
+  test.use({ locale: 'fa-IR' });
+
+  test('explains French units and grammar lessons in Persian and switches back to English', async ({
+    page,
+  }) => {
+    await page.goto('/fr');
+    await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
+    await expect(page.getByText('اولین قدم‌ها: سلام و احوال‌پرسی').first()).toBeVisible();
+    await expect(page.getByText('First steps: greetings')).toHaveCount(0);
+
+    await page.goto('/fr/levels/fr-a1-1/units/fr-a1-1-bonjour');
+    await expect(page.getByText('Greet people and say goodbye')).toHaveCount(0);
+
+    await page.goto('/fr/library/grammar/fr-etre-avoir');
+    await expect(page.getByText('Two verbs you need in almost every sentence')).toHaveCount(0);
+    await expectNoViolations(page, 'french grammar (fa)');
+
+    await page.goto('/fr/settings');
+    await page.getByText('English', { exact: true }).click();
+    await page.goto('/fr/levels/fr-a1-1/units/fr-a1-1-bonjour');
+    await expect(page.getByText('Greet people and say goodbye').first()).toBeVisible();
+  });
+});
+
 test('every bundled font ships its licence text', async ({ request }) => {
   for (const name of ['fredoka', 'plus-jakarta-sans', 'vazirmatn']) {
     const res = await request.get(`/licenses/fonts/${name}.txt`);
