@@ -1,17 +1,17 @@
 # Graph Report - lingoat.games  (2026-12-21)
 
 ## Corpus Check
-- 969 files · ~1,506,908 words
+- 998 files · ~1,836,023 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 12 file(s) not represented in the graph (top: (none) 5, .css 2, .example 1)
 
 ## Summary
-- 5518 nodes · 16563 edges · 218 communities (194 shown, 24 thin omitted)
+- 5587 nodes · 16702 edges · 230 communities (198 shown, 32 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 228 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5a2b4628`
+- Built from commit: `efe8a84e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,19 +22,19 @@
 - german/conjugation.ts
 - UnitContent
 - B1.1 coverage and research doc
-- typed
-- spoken.ts
 - meta
+- spoken.ts
+- listen
 - @testing-library/react
-- tf
+- you
 - package.json
 - progressStore.ts
-- you
+- gap
 - devDependencies
 - ref_i18n
-- en-a1-1/helpers.ts
+- qs
 - react
-- u1-registres.ts
+- u6-subjonctif.ts
 - build.mjs
 - e2e/helpers.ts
 - compilerOptions
@@ -46,19 +46,19 @@
 - compilerOptions
 - PlayPage.tsx
 - rng.ts
-- q
+- say
 - heard
 - C1.1 – syllabus research, coverage and overlap with A1.1–B1.2
 - u4-zahlen.ts
 - lib.ts
 - scripts
-- byDe
+- you
 - What You Must Do When Invoked
 - graphify reference: extra exports and benchmark
-- ref_store_settingsstore
-- vocabList
+- Memory.tsx
+- unit
 - vocabGames
-- qs
+- cards
 - q
 - fa/index.ts
 - dependencies
@@ -96,7 +96,7 @@
 - C2.1 – syllabus research, coverage and overlap with A1.1–C1.2
 - progressTransfer.ts
 - articles.ts
-- say
+- en-a1-1/helpers.ts
 - worker/index.ts
 - u4-logement.ts
 - u11-sport.ts
@@ -105,22 +105,22 @@
 - B2.1 – syllabus research, coverage and overlap with A1.1–B1.2
 - DESIGN/manifest.json
 - u2-medias.ts
-- French C2.1 – syllabus research and plan
+- fr-c1-1/helpers.ts
 - sent
 - fr-c2-2/index.ts
 - scoring.test.ts
 - french/conjugation.ts
-- ref_test_playability
+- fr-b1-1/index.ts
 - fetch.ts
 - u10-cause.ts
 - lib/report.ts
-- b2-1/index.ts
+- grammar/grammar.test.tsx
 - tenses.ts
 - Design System Inspired by Lingoat
 - ui.test.tsx
-- fr-a1-1/index.ts
+- fa.test.ts
 - turnstile.ts
-- fr-a1-2/index.ts
+- fr-a1-2/helpers.ts
 - translate.ts
 - WordImage.tsx
 - forms.ts
@@ -133,11 +133,11 @@
 - u12-culture.ts
 - grammar/schema.ts
 - README (lingoat)
-- vitest
+- speech.ts
 - compound.ts
-- fr-c2-1/index.ts
+- router.tsx
 - Icon.tsx
-- u8-temps.ts
+- ReportButton.tsx
 - filters.ts
 - fr-b1-2/u7-ville.ts
 - u6-table.ts
@@ -146,10 +146,10 @@
 - u6-convaincre.ts
 - fr-b1-2/helpers.ts
 - grammar/index.ts
-- Conjugation.tsx
+- src_content_en_a1_1_helpers_activity
 - French A2.1 – syllabus research and plan
 - legal.ts
-- sent
+- tf
 - subjunctive.ts
 - Grammar lesson sources
 - u8-rapporter.ts
@@ -158,26 +158,26 @@
 - fr-b2-1/index.ts
 - u2-presenter.ts
 - u8-cause.ts
-- u4-famille.ts
-- fr-b1-2/index.ts
+- Sentence.tsx
+- u4-regrets.ts
 - AppLayout.tsx
-- u6-subjonctif.ts
+- g
 - ActivityCard.tsx
-- u7-nature.ts
+- tf
 - u2-paysages.ts
 - u5-sentiments.ts
 - grammar.test.ts
 - u7-cuisine.ts
-- u2-humour.ts
-- u5-concession.ts
+- unitEn
+- StatePanel.tsx
 - u5-planete.ts
 - fr-b2-1/helpers.ts
 - u8-etudes.ts
-- fr-a1-2/helpers.ts
+- fr-a1-2/u5-sante.ts
 - fr-a2-1/index.ts
 - vite.config.ts
 - French B1.2 – syllabus research and plan
-- path.ts
+- notebook.ts
 - Dict
 - u12-ville.ts
 - u1-identite.ts
@@ -187,32 +187,32 @@
 - u11-logement.ts
 - a2-2/index.ts
 - C2.2 – syllabus research, coverage and overlap with A1.1–C2.1
-- French A1.1 – syllabus research and plan
+- u1-actu.ts
 - Deployment doc
 - u3-souvenirs.ts
 - u7-tag.ts
 - builders.ts
-- u7-relief.ts
-- fr-a1-1/u7-ville.ts
-- u8-langues.ts
+- adjectives.ts
+- ref_lib_german_conjugation
+- konjunktiv1.ts
 - images/index.ts
 - market/logic.ts
 - French B2.2 – syllabus research and plan
 - u6-migrations.ts
 - installPrompt.ts
-- u3-recit.ts
-- u8-institutions.ts
-- u9-debat.ts
+- worker/report.test.ts
+- LessonId
+- u8-plans.ts
 - French C2.2 – syllabus research and plan
 - persons.ts
 - u10-cites.ts
 - FeedbackBanner.tsx
 - moreTenses.ts
-- u3-hypotheses.ts
-- Toast.tsx
+- fr-b1-2/index.ts
+- u8-future.ts
 - Lingoat Usage
 - u7-demarches.ts
-- C1.2 – syllabus research, coverage and overlap with A1.1–B1.1
+- u5-made.ts
 - Lingoat Source Evidence
 - sources.ts
 - fonts.test.ts
@@ -220,18 +220,30 @@
 - fa/c2-2.ts
 - fa/a2-1.ts
 - fa/b1-2.ts
-- grammar/c2-2.ts
+- u1-regrets.ts
 - fa/b2-1.ts
-- fa/b2-2.ts
+- u6-places.ts
 - fa/c1-1.ts
-- fa/c2-1.ts
-- grammar-a1-2.ts
+- u7-nouns.ts
+- u2-emphasis.ts
 - grammar-b1-1.ts
 - grammar-b2-1.ts
-- grammar-b2-2.ts
-- grammar-c1-1.ts
+- u6-idioms.ts
+- fa/a1-1.ts
 - grammar-c1-2.ts
 - grammar-notes.ts
+- fa/b1-1.ts
+- fa/c1-2.ts
+- fa/fr-a2-2.ts
+- fa/fr-b1-1.ts
+- fa/fr-b2-1.ts
+- fa/fr-b2-2.ts
+- grammar-a2-2.ts
+- grammar-b1-2.ts
+- grammar-c2-1.ts
+- grammar-fr-a1-1.ts
+- grammar-fr-c1-1.ts
+- grammar-fr-c2-1.ts
 
 ## God Nodes (most connected - your core abstractions)
 1. `UnitContent` - 358 edges
@@ -254,8 +266,8 @@
   docs/c2-1-coverage.md → src/content/c2-1/helpers.ts
 - `French A1.1 (25 topics)` --references--> `frConjugationTable()`  [INFERRED]
   docs/grammar-sources.md → src/content/grammar/build.ts
-- `C1.2 – syllabus research, coverage and overlap with A1.1–B1.1` --references--> `main()`  [INFERRED]
-  docs/c1-2-coverage.md → scripts/images/fetch.ts
+- `One-time setup (by hand)` --references--> `main()`  [INFERRED]
+  docs/code-quality.md → scripts/images/fetch.ts
 
 ## Import Cycles
 - None detected.
@@ -264,83 +276,83 @@
 - **B1.1 research sources** — docs_b1_1_coverage_schritte, docs_b1_1_coverage_menschen, docs_b1_1_coverage_netzwerk, docs_b1_1_coverage_ziel, docs_b1_1_coverage_goethe_b1, docs_b1_1_coverage_cefr [EXTRACTED 1.00]
 - **Level authoring knowledge (procedure, coverage rules, level docs)** — docs_adding_content_new_level, docs_a2_2_coverage, docs_b1_1_coverage [INFERRED 0.85]
 
-## Communities (218 total, 24 thin omitted)
+## Communities (230 total, 32 thin omitted)
 
 ### Community 0 - "Gapfill.test.tsx"
-Cohesion: 0.11
-Nodes (18): ref_lib_german_nouns, ref_lib_installprompt, @testing-library/user-event, InstallAppCard(), cheese, chips, nouns, typed (+10 more)
+Cohesion: 0.08
+Nodes (29): ref_i18n_fa, ref_lib_german_nouns, ref_test_render, ref_test_speech, @testing-library/user-event, answerRight(), answerWrong(), config (+21 more)
 
 ### Community 1 - "content/schema.ts"
 Cohesion: 0.04
-Nodes (68): VocabList, ContentContext, ContentProvider(), loadLevel(), Props, State, Probe(), Strict() (+60 more)
+Nodes (67): VocabList, VocabPathOptions, ContentContext, ContentProvider(), Props, State, Probe(), Strict() (+59 more)
 
 ### Community 2 - "images/manifest.json"
 Cohesion: 0.00
 Nodes (500): a1-1-einkaufen-apfel, a1-1-einkaufen-banane, a1-1-einkaufen-bier, a1-1-einkaufen-broetchen, a1-1-einkaufen-brot, a1-1-einkaufen-butter, a1-1-einkaufen-das-kilo, a1-1-einkaufen-das-stueck (+492 more)
 
 ### Community 3 - "german/conjugation.ts"
-Cohesion: 0.13
-Nodes (23): conjugate(), conjugatePreterite(), DATIVE_REFLEXIVE_PRONOUNS, f(), Forms, IRREGULAR, konjunktiv2, MIXED_PRETERITE (+15 more)
+Cohesion: 0.18
+Nodes (18): conjugate(), conjugatePreterite(), DATIVE_REFLEXIVE_PRONOUNS, f(), IRREGULAR, konjunktiv2, MIXED_PRETERITE, needsE() (+10 more)
 
 ### Community 4 - "UnitContent"
 Cohesion: 0.05
-Nodes (32): UnitContent, unitB12(), europe, home, vocab, reviews, theatre, vocab (+24 more)
+Nodes (28): UnitContent, opinions, screen, vocab, phrases, service, vocab, dream (+20 more)
 
 ### Community 5 - "B1.1 coverage and research doc"
 Cohesion: 0.16
 Nodes (14): A2.2 coverage doc, A2.2 communication goals, A2.2 grammar coverage (Konjunktiv II, Passiv, adjective endings, relative clauses), Rule: teach new, extend, only review inside activities, B1.1 coverage and research doc, CEFR B1 global scale (Council of Europe), Goethe-Zertifikat B1 and word list, Menschen B1 (Hueber) (+6 more)
 
-### Community 6 - "typed"
-Cohesion: 0.04
-Nodes (62): typed(), authorities, countries, forms, nat(), vocab, Blanks, compound() (+54 more)
+### Community 6 - "meta"
+Cohesion: 0.03
+Nodes (79): meta(), typed(), authorities, countries, forms, nat(), vocab, events (+71 more)
 
 ### Community 7 - "spoken.ts"
-Cohesion: 0.06
-Nodes (57): year(), below1000(), numberToEnglish(), ONES, priceToEnglish(), TENS, formalTimeEn(), hour12() (+49 more)
+Cohesion: 0.05
+Nodes (63): Build plan, Cross-check against an A1 curriculum overview, Cross-check against the official A1 exam page, French A1.1 – syllabus research and plan, How the units were chosen, Sources (what was actually read), year(), below1000() (+55 more)
 
-### Community 8 - "meta"
-Cohesion: 0.03
-Nodes (102): meta(), tf(), quizEmoji(), Blanks, compound(), modalPerfectTable(), passiveFutureTable(), passivePerfectTable() (+94 more)
+### Community 8 - "listen"
+Cohesion: 0.05
+Nodes (73): dictation(), help, phrases, vocab, green, mobility, vocab, law (+65 more)
 
 ### Community 9 - "@testing-library/react"
-Cohesion: 0.07
-Nodes (30): ref_app_router, ref_components_installappcard, ref_components_ui_toast, ref_components_ui_toggle, ref_content_a1_1, ref_content_a1_2, ref_content_a2_1, ref_content_a2_2 (+22 more)
+Cohesion: 0.10
+Nodes (20): ref_app_router, ref_content_a1_1, ref_content_a1_2, ref_content_a2_1, ref_content_a2_2, ref_content_b1_1, ref_content_b1_2, ref_content_b2_1 (+12 more)
 
-### Community 10 - "tf"
-Cohesion: 0.06
-Nodes (37): src_content_en_a1_1_helpers_activity, src_content_en_a1_1_helpers_byde, enForms(), tf(), content, units, all, byes (+29 more)
+### Community 10 - "you"
+Cohesion: 0.05
+Nodes (41): src_content_en_a1_1_helpers_byde, you(), units, all, byes, greet, hello, hellos (+33 more)
 
 ### Community 11 - "package.json"
 Cohesion: 0.07
-Nodes (30): description, name, private, type, version, @dnd-kit/sortable, @dnd-kit/utilities, eslint (+22 more)
+Nodes (30): description, name, private, type, version, aws4fetch, @dnd-kit/sortable, @dnd-kit/utilities (+22 more)
 
 ### Community 12 - "progressStore.ts"
 Cohesion: 0.10
 Nodes (27): zustand, ref_zustand_middleware, ActivityProgress, createProgressStore(), dailyXp, getProgressStore(), initialProgress(), nextStreak() (+19 more)
 
-### Community 13 - "you"
+### Community 13 - "gap"
 Cohesion: 0.03
-Nodes (144): customTable(), gap(), pastTable(), Pronoun, Question, readRound(), sepTable(), setRound() (+136 more)
+Nodes (117): gap(), readRound(), sent(), sepTable(), setRound(), sortItems(), table(), Blanks (+109 more)
 
 ### Community 14 - "devDependencies"
 Cohesion: 0.07
 Nodes (29): devDependencies, aws4fetch, @axe-core/playwright, eslint, @eslint/js, eslint-plugin-jsx-a11y, eslint-plugin-react-hooks, globals (+21 more)
 
 ### Community 15 - "ref_i18n"
-Cohesion: 0.03
-Nodes (70): ref_app_language, ref_app_path, ref_components_activitycard, ref_components_dailygoalcard, ref_components_grammar_grammarindex, ref_components_grammar_grammarlesson, ref_components_grammar_unitgrammar, ref_components_grammar_usegrammar (+62 more)
+Cohesion: 0.04
+Nodes (66): ref_app_language, ref_app_path, ref_components_activitycard, ref_components_dailygoalcard, ref_components_grammar_fulllessonlink, ref_components_grammar_grammarindex, ref_components_grammar_grammarlesson, ref_components_grammar_unitgrammar (+58 more)
 
-### Community 16 - "en-a1-1/helpers.ts"
-Cohesion: 0.06
-Nodes (41): g(), Question, SixForms, SpellRow, split(), Turn, Wrong, content (+33 more)
+### Community 16 - "qs"
+Cohesion: 0.12
+Nodes (13): qs(), all, home, places, rooms, all, newsList, pressureList (+5 more)
 
 ### Community 17 - "react"
 Cohesion: 0.08
 Nodes (55): What the issue contains, ref_components_ui_feedbackbanner, ref_components_ui_speakbutton, ref_components_ui_umlautkeyboard, ref_components_wordimage, @dnd-kit/core, ref_lib_answer_check, ref_lib_tts (+47 more)
 
-### Community 18 - "u1-registres.ts"
-Cohesion: 0.18
-Nodes (10): derived, familiar, formal, nuance, registres, seeing, speaking, verbsOfSightAndSpeech (+2 more)
+### Community 18 - "u6-subjonctif.ts"
+Cohesion: 0.06
+Nodes (27): derived, familiar, formal, nuance, registres, seeing, speaking, verbsOfSightAndSpeech (+19 more)
 
 ### Community 19 - "build.mjs"
 Cohesion: 0.14
@@ -348,7 +360,7 @@ Nodes (10): ref_node_fs_promises, ref_node_path, ref_node_url, ICO_SIZES, PNGS, 
 
 ### Community 20 - "e2e/helpers.ts"
 Cohesion: 0.04
-Nodes (60): PAGES, PLAYED, PLAYED, PLAYED, PLAYED, PLAYED, PLAYED, PLAYED (+52 more)
+Nodes (59): PAGES, PLAYED, PLAYED, PLAYED, PLAYED, PLAYED, PLAYED, PLAYED (+51 more)
 
 ### Community 21 - "compilerOptions"
 Cohesion: 0.09
@@ -359,8 +371,8 @@ Cohesion: 0.20
 Nodes (23): compare(), examples(), mistake(), p(), section(), tip(), forms(), FRB21_U10_TOPICS (+15 more)
 
 ### Community 23 - "kit.ts"
-Cohesion: 0.06
-Nodes (67): Meta, VocabRow, VocabPathOptions, unitFr(), units, AVOIR, buildUnit(), conditionnel() (+59 more)
+Cohesion: 0.15
+Nodes (34): unitFr(), units, AVOIR, buildUnit(), conditionnel(), conditionnelPasse(), ETRE, futurAnterieur() (+26 more)
 
 ### Community 24 - "Clock.tsx"
 Cohesion: 0.20
@@ -368,31 +380,31 @@ Nodes (14): ref_lib_french_time, ref_lib_german_time, ref_lib_rng, ref_lib_spoke
 
 ### Community 25 - "u1-trips.ts"
 Cohesion: 0.10
-Nodes (47): src_content_en_a2_1_helpers_activity, src_content_en_a2_1_helpers_cards, src_content_en_a2_1_helpers_g, src_content_en_a2_1_helpers_meta, src_content_en_a2_1_helpers_q, src_content_en_a2_1_helpers_qs, src_content_en_a2_1_helpers_say, src_content_en_a2_1_helpers_sent (+39 more)
+Nodes (46): src_content_en_a2_1_helpers_activity, src_content_en_a2_1_helpers_cards, src_content_en_a2_1_helpers_g, src_content_en_a2_1_helpers_meta, src_content_en_a2_1_helpers_q, src_content_en_a2_1_helpers_qs, src_content_en_a2_1_helpers_say, src_content_en_a2_1_helpers_sent (+38 more)
 
 ### Community 26 - "say"
 Cohesion: 0.06
-Nodes (45): say(), Blanks, compound(), futur2Table(), k1PerfectTable(), k1Table(), k2ModalPastTable(), konjunktiv1() (+37 more)
+Nodes (44): say(), balance, tempo, vocab, Blanks, compound(), futur2Table(), k1PerfectTable() (+36 more)
 
 ### Community 27 - "compilerOptions"
 Cohesion: 0.11
 Nodes (18): compilerOptions, allowImportingTsExtensions, lib, module, moduleDetection, moduleResolution, noEmit, noUncheckedIndexedAccess (+10 more)
 
 ### Community 28 - "PlayPage.tsx"
-Cohesion: 0.04
-Nodes (48): How it is protected, Report a problem, Setup (once, in the Cloudflare and GitHub dashboards), Tests, What the player sees, ref_components_grammar_fulllessonlink, ref_components_reportbutton, ref_components_ui_confetti (+40 more)
+Cohesion: 0.08
+Nodes (24): ref_components_reportbutton, ref_content_fa_subtitles, ref_content_schema, ref_games_market_logic, ref_games_memory_logic, ref_games_registry, ref_games_shared_nounarticle, ref_games_shared_progressslot (+16 more)
 
 ### Community 29 - "rng.ts"
 Cohesion: 0.40
 Nodes (8): createRng(), hashString(), parseSeed(), pickMany(), pickOne(), randomSeed(), Rng, shuffle()
 
-### Community 30 - "q"
-Cohesion: 0.07
-Nodes (36): q(), unitEn(), you(), units, all, jobList, jobs, workList (+28 more)
+### Community 30 - "say"
+Cohesion: 0.10
+Nodes (17): say(), all, body, care, doctor, all, looks, manner (+9 more)
 
 ### Community 31 - "heard"
 Cohesion: 0.04
-Nodes (55): ref_lib_german_numbers, ref_lib_german_ordinals, einkaufen, food, genderItems, shopping, vocab, src_content_a1_2_helpers_activity (+47 more)
+Nodes (50): ref_lib_german_numbers, ref_lib_german_ordinals, einkaufen, food, genderItems, shopping, vocab, src_content_a1_2_helpers_activity (+42 more)
 
 ### Community 32 - "C1.1 – syllabus research, coverage and overlap with A1.1–B1.2"
 Cohesion: 0.18
@@ -410,9 +422,9 @@ Nodes (19): The pipeline (`scripts/images/`), cleanQuery(), cropsWell(), germanQ
 Cohesion: 0.12
 Nodes (17): scripts, build, check, deploy, dev, format, format:check, icons (+9 more)
 
-### Community 36 - "byDe"
+### Community 36 - "you"
 Cohesion: 0.05
-Nodes (40): countries, country(), languages, vocab, woher, words, byDe(), lx() (+32 more)
+Nodes (54): you(), Blanks, compound(), modalPerfectTable(), passiveFutureTable(), passivePerfectTable(), passivePreteriteTable(), SixForms (+46 more)
 
 ### Community 37 - "What You Must Do When Invoked"
 Cohesion: 0.08
@@ -422,37 +434,37 @@ Nodes (24): For /graphify add and --watch, For /graphify query, For the commit h
 Cohesion: 0.22
 Nodes (8): graphify reference: extra exports and benchmark, Step 6b - Wiki (only if --wiki flag), Step 7 - Neo4j export (only if --neo4j or --neo4j-push flag), Step 7a - FalkorDB export (only if --falkordb or --falkordb-push flag), Step 7b - SVG export (only if --svg flag), Step 7c - GraphML export (only if --graphml flag), Step 7d - MCP server (only if --mcp flag), Step 8 - Token reduction benchmark (only if total_words > 5000)
 
-### Community 39 - "ref_store_settingsstore"
-Cohesion: 0.08
-Nodes (30): ref_i18n_fa, ref_lib_sfx, ref_store_settingsstore, ref_test_render, ref_test_speech, Blitz(), answerRight(), answerWrong() (+22 more)
+### Community 39 - "Memory.tsx"
+Cohesion: 0.13
+Nodes (19): ref_content_lessons, ref_lib_sfx, Dict, Blitz(), buildColumns(), isMatch(), MemoryCard, MemoryColumns (+11 more)
 
-### Community 40 - "vocabList"
+### Community 40 - "unit"
 Cohesion: 0.06
-Nodes (37): freizeit, hobbies, vocab, unitB11(), events, phrases, vocab, environment (+29 more)
+Nodes (53): customTable(), pastTable(), Pronoun, Question, Turn, unit12(), chores, people (+45 more)
 
 ### Community 41 - "vocabGames"
-Cohesion: 0.06
-Nodes (39): meta(), vocabGames(), all, food, meals, content, units, all (+31 more)
-
-### Community 42 - "qs"
 Cohesion: 0.07
-Nodes (33): cards(), qs(), content, units, all, doings, routine, times (+25 more)
+Nodes (26): meta(), vocabGames(), all, seasons, weather, weatherWords, all, problemList (+18 more)
+
+### Community 42 - "cards"
+Cohesion: 0.10
+Nodes (17): cards(), all, body, health, ill, adjectives, all, compare (+9 more)
 
 ### Community 43 - "q"
 Cohesion: 0.05
-Nodes (55): q(), cards(), gh(), IMPARFAIT_ENDINGS, qh(), SUBJONCTIF_IRREGULAR, subjTable(), Table (+47 more)
+Nodes (63): q(), cards(), gh(), qh(), unitFr(), units, contrats, equipe (+55 more)
 
 ### Community 44 - "fa/index.ts"
-Cohesion: 0.14
-Nodes (11): common, A11_GRAMMAR_FA, A21_GRAMMAR_FA, GRAMMAR_DICTS, LESSON_DICT(), LEVEL_DICTS, Loader, loadPersianGrammar() (+3 more)
+Cohesion: 0.08
+Nodes (19): common, frA21, frC11, frC22, A12_GRAMMAR_FA, FR_A12_GRAMMAR_FA, FR_B22_GRAMMAR_FA, FR_C22_GRAMMAR_FA (+11 more)
 
 ### Community 45 - "dependencies"
 Cohesion: 0.15
 Nodes (13): dependencies, @dnd-kit/core, @dnd-kit/sortable, @dnd-kit/utilities, @fontsource-variable/fredoka, @fontsource-variable/plus-jakarta-sans, @fontsource-variable/vazirmatn, motion (+5 more)
 
 ### Community 46 - "nouns.ts"
-Cohesion: 0.20
-Nodes (19): Gender, bareNoun(), buildNounIndex(), CASE_TAGS, drillsCase(), findGapNoun(), GapNoun, GENDER (+11 more)
+Cohesion: 0.24
+Nodes (16): bareNoun(), buildNounIndex(), CASE_TAGS, drillsCase(), findGapNoun(), GENDER, isCapitalised(), isDeterminer() (+8 more)
 
 ### Community 47 - "guard.ts"
 Cohesion: 0.13
@@ -471,16 +483,16 @@ Cohesion: 0.32
 Nodes (8): pickGermanVoice(), pickVoice(), setSpeechLanguage(), speak(), SpeakOptions, stopSpeaking(), Utterance, ttsSupported()
 
 ### Community 51 - "a1-1/index.ts"
-Cohesion: 0.07
-Nodes (30): ref_content, ref_test_factories, hints, units, vocab, sortitTranslations, hints, hints (+22 more)
+Cohesion: 0.10
+Nodes (24): ref_lib_german_forms, hints, units, vocab, hints, hints, hints, adjectiveHint() (+16 more)
 
 ### Community 54 - "srs.ts"
 Cohesion: 0.39
 Nodes (7): addMistake(), dayNumber(), INTERVAL_DAYS, isDue(), Mistake, mistakeKey(), reviewMistake()
 
 ### Community 55 - "main"
-Cohesion: 0.15
-Nodes (14): Code quality: SonarQube Cloud, One-time setup (by hand), Build plan, French C1.2 – syllabus research and plan, How the units were chosen, Sources (what was actually read), Code graph (Graphify), Locally (+6 more)
+Cohesion: 0.10
+Nodes (19): C1.2 – syllabus research, coverage and overlap with A1.1–B1.1, Grammar, How the units were chosen, Overlap with earlier levels, Sources, Code quality: SonarQube Cloud, One-time setup (by hand), Build plan (+11 more)
 
 ### Community 56 - "i18n/index.ts"
 Cohesion: 0.19
@@ -491,12 +503,12 @@ Cohesion: 0.33
 Nodes (5): For /graphify explain, For /graphify path, graphify reference: query, path, explain, Step 0 — Constrained query expansion (REQUIRED before traversal), Step 1 — Traversal
 
 ### Community 58 - "worker/report.ts"
-Cohesion: 0.17
-Nodes (18): addPlusOne(), createIssue(), fail(), get(), githubHeaders(), GuardStub, handleReport(), issueBody() (+10 more)
+Cohesion: 0.25
+Nodes (15): addPlusOne(), createIssue(), fail(), get(), githubHeaders(), GuardStub, handleReport(), issueBody() (+7 more)
 
 ### Community 59 - "u3-nombres.ts"
-Cohesion: 0.15
-Nodes (6): num(), NUMBERS, numberVocab, numCard(), vocab, words
+Cohesion: 0.14
+Nodes (7): nombres, num(), NUMBERS, numberVocab, numCard(), vocab, words
 
 ### Community 60 - "e2e/tsconfig.json"
 Cohesion: 0.33
@@ -507,8 +519,8 @@ Cohesion: 0.17
 Nodes (11): Accessibility & Inclusion, Brand Commitments, Capabilities and Constraints, Evidence on Hand, Operating Context, Platform, Positioning, Product (+3 more)
 
 ### Community 62 - "upload.ts"
-Cohesion: 0.16
-Nodes (18): aws4fetch, ref_node_util, bucketUrl(), CACHE_CONTROL, CONTENT_TYPE, decodeXml(), OBJECT_NAME, parseList() (+10 more)
+Cohesion: 0.17
+Nodes (17): ref_node_util, bucketUrl(), CACHE_CONTROL, CONTENT_TYPE, decodeXml(), OBJECT_NAME, parseList(), planUpload() (+9 more)
 
 ### Community 63 - "graphify reference: add a URL and watch a folder"
 Cohesion: 0.50
@@ -531,16 +543,16 @@ Cohesion: 0.50
 Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
 
 ### Community 73 - "fr-c1-2/helpers.ts"
-Cohesion: 0.11
-Nodes (56): pick(), act(), blitz(), cards(), challenge(), conj(), definitions(), dictated() (+48 more)
+Cohesion: 0.08
+Nodes (68): pick(), act(), blitz(), cards(), challenge(), conj(), definitions(), dictated() (+60 more)
 
 ### Community 74 - "u1-voyage.ts"
 Cohesion: 0.14
 Nodes (13): emojiWords, Gap, GAPS, LESSON, lodging, meaning(), PAIRS, phrases (+5 more)
 
 ### Community 75 - "controls.test.tsx"
-Cohesion: 0.10
-Nodes (20): ChoiceCards(), Props, Mascot(), src_components_ui_mascot_mascotmood, Props, MASCOT_MOODS, MASCOT_SHAPES, MascotMood (+12 more)
+Cohesion: 0.12
+Nodes (14): ChoiceCards(), Props, Props, Segment(), Skeleton(), Props, TextField(), ICON (+6 more)
 
 ### Community 76 - "B2.2 – syllabus research, coverage and overlap with A1.1–B2.1"
 Cohesion: 0.20
@@ -555,20 +567,20 @@ Cohesion: 0.09
 Nodes (31): applyImport(), applyImportAll(), buildExport(), count, day, exportFileName(), id, ImportErrorCode (+23 more)
 
 ### Community 79 - "articles.ts"
-Cohesion: 0.18
-Nodes (14): DeclensionKind, declineAdjective(), ENDINGS, stemBeforeEnding(), GENDERS, Case, DEFINITE, definiteArticle() (+6 more)
+Cohesion: 0.31
+Nodes (8): DEFINITE, definiteArticle(), genderOfArticle(), INDEFINITE, indefiniteArticle(), negativeArticle(), possessive(), PossessiveStem
 
-### Community 80 - "say"
-Cohesion: 0.05
-Nodes (38): say(), all, seasons, weatherWords, content, units, all, lifeList (+30 more)
+### Community 80 - "en-a1-1/helpers.ts"
+Cohesion: 0.07
+Nodes (32): enForms(), q(), Question, SixForms, SpellRow, split(), Turn, Wrong (+24 more)
 
 ### Community 81 - "worker/index.ts"
-Cohesion: 0.22
-Nodes (9): CacheLike, Env, fetch(), get(), R2ObjectLike, serveImage(), env(), run() (+1 more)
+Cohesion: 0.24
+Nodes (8): CacheLike, Env, fetch(), get(), R2ObjectLike, serveImage(), run(), ReportEnv
 
 ### Community 82 - "u4-logement.ts"
 Cohesion: 0.18
-Nodes (10): tfRows(), building, CMP, furniture, IF, phrases, REL, renting (+2 more)
+Nodes (10): quizRows(), building, CMP, furniture, IF, phrases, REL, renting (+2 more)
 
 ### Community 83 - "u11-sport.ts"
 Cohesion: 0.15
@@ -580,7 +592,7 @@ Nodes (9): B1.2 – syllabus research, coverage and overlap with A1.1–B1.1, Co
 
 ### Community 85 - "build.ts"
 Cohesion: 0.08
-Nodes (32): ref_lib_german_adjectives, ref_lib_german_articles, ref_lib_german_conjugation, A11_TOPICS, CASES, GENDERS, A12_TOPICS, A21_TOPICS (+24 more)
+Nodes (30): ref_lib_german_adjectives, ref_lib_german_articles, A11_TOPICS, CASES, GENDERS, A12_TOPICS, A21_TOPICS, superlativeRows() (+22 more)
 
 ### Community 86 - "B2.1 – syllabus research, coverage and overlap with A1.1–B1.2"
 Cohesion: 0.22
@@ -592,15 +604,15 @@ Nodes (28): category, componentsManifest, craft, applies, exemptions, suggested,
 
 ### Community 88 - "u2-medias.ts"
 Cohesion: 0.05
-Nodes (54): DialogueScene, gap(), GapItem, mc(), npc(), QuizQuestion, Turn, unitFr() (+46 more)
+Nodes (52): DialogueScene, gap(), GapItem, mc(), npc(), QuizQuestion, Turn, unitFr() (+44 more)
 
-### Community 89 - "French C2.1 – syllabus research and plan"
+### Community 89 - "fr-c1-1/helpers.ts"
 Cohesion: 0.09
-Nodes (27): French C1.1 – syllabus research and plan, How the units were chosen, Known limits, Left out on purpose, Sources (what was actually read), Unit 1 – Les médias et l'information, Units 2 to 11, Vocabulary integrity (+19 more)
+Nodes (31): French C1.1 – syllabus research and plan, How the units were chosen, Known limits, Left out on purpose, Sources (what was actually read), Unit 1 – Les médias et l'information, Units 2 to 11, Vocabulary integrity (+23 more)
 
 ### Community 90 - "sent"
-Cohesion: 0.06
-Nodes (35): sent(), content, units, all, inversion, rareList, surpriseList, all (+27 more)
+Cohesion: 0.12
+Nodes (13): sent(), all, doings, routine, times, all, decisionList, hypothetical (+5 more)
 
 ### Community 91 - "fr-c2-2/index.ts"
 Cohesion: 0.17
@@ -614,13 +626,13 @@ Nodes (4): accuracy(), GameResult, starsFor(), xpFor()
 Cohesion: 0.17
 Nodes (16): Unit 2 – Félicitations ! (`fetes`), French A1.2 (30 topics), conjugateFr(), ER_ENDINGS, ER_STRONG_STEM, forms(), FrenchForms, IR_ENDINGS (+8 more)
 
-### Community 94 - "ref_test_playability"
-Cohesion: 0.06
-Nodes (27): ref_test_playability, content, units, sentiments, souvenirs, travail, consommer, monde (+19 more)
+### Community 94 - "fr-b1-1/index.ts"
+Cohesion: 0.17
+Nodes (11): content, units, sentiments, souvenirs, travail, consommer, monde, medias (+3 more)
 
 ### Community 95 - "fetch.ts"
-Cohesion: 0.14
-Nodes (20): ref_node_crypto, apiTurn, byId(), CACHE, download(), downloadTurn, downloadWithRetry(), exists() (+12 more)
+Cohesion: 0.13
+Nodes (21): ref_node_crypto, sharp, apiTurn, byId(), CACHE, download(), downloadTurn, downloadWithRetry() (+13 more)
 
 ### Community 96 - "u10-cause.ts"
 Cohesion: 0.17
@@ -630,9 +642,9 @@ Nodes (11): presentTable(), cause, causes, connectors, events, mean(), PART, ROL
 Cohesion: 0.17
 Nodes (16): cleanNote(), isId(), isType(), NOTE_MAX, REPORT_BASE_LABEL, REPORT_BODY_MAX, REPORT_PATH, REPORT_TYPE_META (+8 more)
 
-### Community 98 - "b2-1/index.ts"
-Cohesion: 0.10
-Nodes (18): key(), REVIEW_WORDS, content, units, vocab, sortitTranslations, wissenschaft, unterwegs (+10 more)
+### Community 98 - "grammar/grammar.test.tsx"
+Cohesion: 0.09
+Nodes (13): ref_content_grammar, ref_games_shared_hints, ref_games_shared_mistakehint, ref_legal_legal, GrammarLesson(), LessonMeta(), Props, Rich() (+5 more)
 
 ### Community 99 - "tenses.ts"
 Cohesion: 0.17
@@ -646,29 +658,29 @@ Nodes (26): 1. Visual Theme & Atmosphere, 2. Color Palette & Roles, 3. Typograph
 Cohesion: 0.10
 Nodes (16): ref_games_shared_gameframe, DailyGoalCard(), Card(), Props, COLORS, Confetti(), Logo(), MARK (+8 more)
 
-### Community 102 - "fr-a1-1/index.ts"
-Cohesion: 0.16
-Nodes (10): content, units, bonjour, byes, feelings, hellos, manners, polite (+2 more)
+### Community 102 - "fa.test.ts"
+Cohesion: 0.10
+Nodes (20): ref_testing_library_jest_dom_vitest, vitest, loadLevel(), GRAMMAR_ENGLISH_KEYS, grammarStrings(), SKIPPED, englishStrings(), src_content_fa_index_common_dict (+12 more)
 
 ### Community 103 - "turnstile.ts"
 Cohesion: 0.22
 Nodes (4): TURNSTILE_SITE_KEY, TurnstileApi, TurnstileOptions, Window
 
-### Community 104 - "fr-a1-2/index.ts"
-Cohesion: 0.08
-Nodes (22): units, chores, heard, journee, morning, order, pictureQuiz, vocab (+14 more)
+### Community 104 - "fr-a1-2/helpers.ts"
+Cohesion: 0.05
+Nodes (41): ref_lib_french_passecompose, pcAnyTable(), pcTable(), sortCards(), unitFr(), chores, heard, journee (+33 more)
 
 ### Community 105 - "translate.ts"
-Cohesion: 0.24
-Nodes (9): escapeRe(), KeyOf, SKIP_KEYS, Template, templates, templatesOf(), dict, translateDeep() (+1 more)
+Cohesion: 0.08
+Nodes (15): a12, a22, Lb22, frC12, A11_GRAMMAR_FA, A21_GRAMMAR_FA, Gb22, FR_A22_GRAMMAR_FA (+7 more)
 
 ### Community 106 - "WordImage.tsx"
 Cohesion: 0.07
 Nodes (24): In the app, ref_content_images, ref_lib_useimagemanifest, ref_lib_wordphotos, Props, SIZES, manifest, TileProps (+16 more)
 
 ### Community 107 - "forms.ts"
-Cohesion: 0.16
-Nodes (16): adjectiveEnding(), row(), adjectiveEndingWhy(), adjectiveRule(), AFTER, CASE_NAME, CASES, contrastForms() (+8 more)
+Cohesion: 0.17
+Nodes (14): adjectiveEndingWhy(), adjectiveRule(), AFTER, CASE_NAME, CASES, contrastForms(), DEFINITE, describeForm() (+6 more)
 
 ### Community 108 - "u9-recit.ts"
 Cohesion: 0.29
@@ -683,8 +695,8 @@ Cohesion: 0.17
 Nodes (12): Build plan, French A1.2 – syllabus research and plan, How the units were chosen, Notes for the other French levels, Sources (what was actually read), Unit 1 – Ma journée (`journee`), Unit 3 – Chez moi (`logement`), Unit 5 – Pas de chance ! (`sante`) (+4 more)
 
 ### Community 111 - "label"
-Cohesion: 0.05
-Nodes (54): ref_content_items, ref_content_tags, ref_test_contentsuite, label(), earlierLevels, key(), REVIEW_WORDS, content (+46 more)
+Cohesion: 0.03
+Nodes (74): ref_content_items, ref_content_tags, ref_test_contentsuite, ref_test_playability, label(), earlierLevels, key(), REVIEW_WORDS (+66 more)
 
 ### Community 112 - "French A2.2 – syllabus research and plan"
 Cohesion: 0.33
@@ -699,32 +711,28 @@ Cohesion: 0.15
 Nodes (12): arts, culture, KIND, mean(), OPP, opposition, phrases, PS (+4 more)
 
 ### Community 115 - "grammar/schema.ts"
-Cohesion: 0.12
-Nodes (14): ENB22_TOPICS, mistakes(), S, BlockSchema, Callout, Compare, Examples, lessonId (+6 more)
+Cohesion: 0.11
+Nodes (16): ENB22_TOPICS, mistakes(), S, BlockSchema, Callout, Compare, Examples, GrammarTopicSchema (+8 more)
 
 ### Community 116 - "README (lingoat)"
-Cohesion: 0.11
+Cohesion: 0.12
 Nodes (25): CLAUDE.md project notes, npm run check, Repo rules (tests, zod content, seeded rng, i18n, a11y), Adding content guide, Authoring helpers and german grammar generators, Grammar hints: mini lessons and why, Integrity between levels (no repeated vocab), Procedure: add a new game engine (+17 more)
-
-### Community 117 - "vitest"
-Cohesion: 0.29
-Nodes (3): ref_testing_library_jest_dom_vitest, vitest, Utterance
 
 ### Community 118 - "compound.ts"
 Cohesion: 0.22
 Nodes (14): conditionnelPasse(), futurAnterieur(), gerondif(), PARTICIPE_PRESENT, participePresent(), PLURAL, plusQueParfait(), withAuxiliary() (+6 more)
 
-### Community 119 - "fr-c2-1/index.ts"
-Cohesion: 0.20
-Nodes (8): units, cause, causes, effects, quizWords, roleItems, verbs, vocab
+### Community 119 - "router.tsx"
+Cohesion: 0.10
+Nodes (9): ref_react_dom_client, ref_react_router_dom, createAppRouter(), createRoutes(), createTestRouter(), pages, routerOptions(), src_index (+1 more)
 
 ### Community 120 - "Icon.tsx"
 Cohesion: 0.14
 Nodes (17): src_components_ui_icon_iconname, Props, IconButton(), Props, Size, SIZES, Variant, VARIANTS (+9 more)
 
-### Community 121 - "u8-temps.ts"
-Cohesion: 0.17
-Nodes (9): clothes, days, months, pictureQuiz, POSITION_CARDS, SORT_CARDS, temps, vocab (+1 more)
+### Community 121 - "ReportButton.tsx"
+Cohesion: 0.11
+Nodes (15): How it is protected, Report a problem, Setup (once, in the Cloudflare and GitHub dashboards), Tests, What the player sees, ref_components_ui_dialog, ref_components_ui_iconbutton, ref_lib_report (+7 more)
 
 ### Community 122 - "filters.ts"
 Cohesion: 0.23
@@ -739,8 +747,8 @@ Cohesion: 0.18
 Nodes (9): ref_lib_french_numbers, drinksMeals, foods, phrases, pictureQuiz, quantities, SORT_CARDS, table (+1 more)
 
 ### Community 125 - "u6-futur.ts"
-Cohesion: 0.18
-Nodes (9): sentRows(), FUT, ideas, IRR, phrases, SI, tech, verbs (+1 more)
+Cohesion: 0.20
+Nodes (9): tfRows(), FUT, ideas, IRR, phrases, SI, tech, verbs (+1 more)
 
 ### Community 126 - "table"
 Cohesion: 0.12
@@ -756,11 +764,11 @@ Nodes (10): ref_lib_french_compound, ref_lib_french_conditional, conditionnelTab
 
 ### Community 129 - "grammar/index.ts"
 Cohesion: 0.07
-Nodes (30): ref_content_fa, ref_lib_german_konjunktiv1, useLessons(), B21_TOPICS, sein, werden, B22_TOPICS, FR11_TOPICS_B (+22 more)
+Nodes (31): ref_content_fa, ref_lib_german_konjunktiv1, useLessons(), B21_TOPICS, sein, werden, B22_TOPICS, FR11_TOPICS_B (+23 more)
 
-### Community 130 - "Conjugation.tsx"
-Cohesion: 0.22
-Nodes (13): ref_lib_german_forms, Conjugation(), config, forms, CellVerdicts, conjugationWhy(), Forms, gradeTable() (+5 more)
+### Community 130 - "src_content_en_a1_1_helpers_activity"
+Cohesion: 0.10
+Nodes (17): src_content_en_a1_1_helpers_activity, all, clothes, clothesWords, shop, all, food, lifestyle (+9 more)
 
 ### Community 131 - "French A2.1 – syllabus research and plan"
 Cohesion: 0.40
@@ -770,9 +778,9 @@ Nodes (4): Build plan, French A2.1 – syllabus research and plan, Sources (what
 Cohesion: 0.26
 Nodes (13): contactForm(), datenschutzDe(), datenschutzEn(), doc(), getLegal(), HAFTUNG, impressumDe(), impressumEn() (+5 more)
 
-### Community 133 - "sent"
+### Community 133 - "tf"
 Cohesion: 0.03
-Nodes (83): sent(), futurTable(), GapRow, imparfaitTable(), pcReflexiveTable(), pcTable(), QuizRow, SentRow (+75 more)
+Nodes (87): tf(), environment, materials, vocab, futurTable(), GapRow, imparfaitTable(), pcReflexiveTable() (+79 more)
 
 ### Community 134 - "subjunctive.ts"
 Cohesion: 0.21
@@ -787,8 +795,8 @@ Cohesion: 0.18
 Nodes (10): sp(), formal, INV, mean(), messages, phrases, REP, STYLE (+2 more)
 
 ### Community 137 - "u5-portrait.ts"
-Cohesion: 0.20
-Nodes (9): unitFr21(), character, CT, EQ, faces, looks, phrases, PP (+1 more)
+Cohesion: 0.18
+Nodes (9): sentRows(), character, CT, EQ, faces, looks, phrases, PP (+1 more)
 
 ### Community 138 - "u9-etudes.ts"
 Cohesion: 0.18
@@ -799,79 +807,79 @@ Cohesion: 0.14
 Nodes (13): units, cites, ville, identite, parcours, ADVICE, care, phrases (+5 more)
 
 ### Community 142 - "u2-presenter.ts"
-Cohesion: 0.10
-Nodes (21): Build plan, frTable(), Table, unitFr(), countries, GENDER_CARDS, jobs, nationalities (+13 more)
+Cohesion: 0.04
+Nodes (48): frTable(), Table, unitFr(), countries, GENDER_CARDS, jobs, nationalities, pairs (+40 more)
 
 ### Community 143 - "u8-cause.ts"
 Cohesion: 0.29
-Nodes (6): sent(), effects, judging, phrases, SIDE, vocab
+Nodes (6): tf(), effects, judging, phrases, SIDE, vocab
 
-### Community 144 - "u4-famille.ts"
-Cohesion: 0.18
-Nodes (10): adjectives, CEST_CARDS, emojiFamily, famille, family, meaning(), PAIRS, phrases (+2 more)
+### Community 144 - "Sentence.tsx"
+Cohesion: 0.23
+Nodes (10): buildTiles(), isCorrectSentence(), moveItem(), sentenceOf(), WordTile, Sentence(), ALT, config (+2 more)
 
-### Community 145 - "fr-b1-2/index.ts"
-Cohesion: 0.14
-Nodes (13): content, units, hypotheses, feelings, links, mean(), phrases, PQP (+5 more)
+### Community 145 - "u4-regrets.ts"
+Cohesion: 0.20
+Nodes (9): scene(), feelings, links, mean(), phrases, PQP, TIME, verbs (+1 more)
 
 ### Community 146 - "AppLayout.tsx"
 Cohesion: 0.06
-Nodes (25): Legal pages (Germany), ref_components_ui_logo, ref_components_ui_statpill, ref_content_languages, ref_i18n_langs, ref_react_dom_client, ref_react_router_dom, AppLayout() (+17 more)
+Nodes (33): Legal pages (Germany), ref_components_installappcard, ref_components_ui_choicecards, ref_components_ui_logo, ref_components_ui_statpill, ref_components_ui_toast, ref_components_ui_toggle, ref_content_languages (+25 more)
 
-### Community 147 - "u6-subjonctif.ts"
-Cohesion: 0.18
-Nodes (9): moodItems, quizWords, reporting, Six, subjonctif, Table, timeShift, triggers (+1 more)
+### Community 147 - "g"
+Cohesion: 0.12
+Nodes (13): g(), all, best, places, records, all, asking, officeList (+5 more)
 
 ### Community 148 - "ActivityCard.tsx"
-Cohesion: 0.13
-Nodes (14): ref_content_gametypes, ActivityCard(), Props, Chip(), ChipProps, Tag(), GameTile(), SIZES (+6 more)
+Cohesion: 0.14
+Nodes (13): ActivityCard(), Props, Chip(), ChipProps, Tag(), GameTile(), SIZES, TILE (+5 more)
 
-### Community 149 - "u7-nature.ts"
-Cohesion: 0.20
-Nodes (9): sortCards(), animals, change, grandAir, heard, nature, pictureQuiz, town (+1 more)
+### Community 149 - "tf"
+Cohesion: 0.12
+Nodes (13): tf(), all, city, directions, placesWords, actions, all, office (+5 more)
 
 ### Community 150 - "u2-paysages.ts"
-Cohesion: 0.18
-Nodes (10): sortCards(), FORMS, L, landscapes, mean(), outdoors, paysages, phrases (+2 more)
+Cohesion: 0.20
+Nodes (9): sortCards(), FORMS, L, landscapes, mean(), outdoors, phrases, vocab (+1 more)
 
 ### Community 151 - "u5-sentiments.ts"
 Cohesion: 0.25
 Nodes (8): meta(), vocabGames(), feelings, looks, phrases, sentiments, TIME, vocab
 
 ### Community 152 - "grammar.test.ts"
-Cohesion: 0.03
-Nodes (91): sortitTranslations, units, vocab, sortitTranslations, heimat, kunst, diskussion, kollegen (+83 more)
+Cohesion: 0.02
+Nodes (123): sortitTranslations, units, vocab, sortitTranslations, heimat, kunst, diskussion, kollegen (+115 more)
 
 ### Community 153 - "u7-cuisine.ts"
 Cohesion: 0.18
-Nodes (10): presentTable(), actions, kitchen, measures, MS, NQ, OB, phrases (+2 more)
+Nodes (10): spellRows(), actions, kitchen, measures, MS, NQ, OB, phrases (+2 more)
 
-### Community 154 - "u2-humour.ts"
-Cohesion: 0.25
-Nodes (6): humour, humourUnit, irony, kinds, paronyms, vocab
+### Community 154 - "unitEn"
+Cohesion: 0.12
+Nodes (13): unitEn(), all, dreams, moneyList, opinionList, all, forecast, techList (+5 more)
 
-### Community 155 - "u5-concession.ts"
-Cohesion: 0.25
-Nodes (7): concession, concessionUnit, hypothesis, moodItems, opposition, quizWords, vocab
+### Community 155 - "StatePanel.tsx"
+Cohesion: 0.21
+Nodes (11): Mascot(), src_components_ui_mascot_mascotmood, Props, MASCOT_MOODS, MASCOT_SHAPES, MascotMood, MascotShape, Kind (+3 more)
 
 ### Community 156 - "u5-planete.ts"
-Cohesion: 0.20
-Nodes (9): unitFr(), actions, mean(), phrases, planet, planete, PREP, prepositions (+1 more)
+Cohesion: 0.22
+Nodes (8): unitFr(), actions, mean(), phrases, planet, PREP, prepositions, vocab
 
 ### Community 157 - "fr-b2-1/helpers.ts"
-Cohesion: 0.20
+Cohesion: 0.22
 Nodes (7): g(), Question, SixForms, SpellRow, split(), Turn, Wrong
 
 ### Community 158 - "u8-etudes.ts"
-Cohesion: 0.18
-Nodes (10): gaps(), quizRows(), CAUSE, CONS, PCI, phrases, study, system (+2 more)
+Cohesion: 0.20
+Nodes (9): gaps(), CAUSE, CONS, PCI, phrases, study, system, verbs (+1 more)
 
-### Community 159 - "fr-a1-2/helpers.ts"
+### Community 159 - "fr-a1-2/u5-sante.ts"
 Cohesion: 0.10
-Nodes (22): ref_lib_french_passecompose, pcAnyTable(), pcTable(), presentTable(), unitFr(), compare, heard, holiday (+14 more)
+Nodes (19): presentTable(), accidents, advice, body, doctor, heard, pharmacy, pictureQuiz (+11 more)
 
 ### Community 160 - "fr-a2-1/index.ts"
-Cohesion: 0.18
+Cohesion: 0.20
 Nodes (9): units, parcours, sorties, souvenirs, logement, portrait, futur, cuisine (+1 more)
 
 ### Community 161 - "vite.config.ts"
@@ -882,21 +890,21 @@ Nodes (5): ref_node_fs, @tailwindcss/vite, vite, vite-plugin-pwa, @vitejs/plugin
 Cohesion: 0.33
 Nodes (5): French B1.2 – syllabus research and plan, How the units were chosen, Open points, Sources (what was actually read), Status
 
-### Community 163 - "path.ts"
-Cohesion: 0.29
-Nodes (6): nextActivity(), pathStates(), playUrl(), queueAfter(), StepState, path
+### Community 163 - "notebook.ts"
+Cohesion: 0.13
+Nodes (13): ref_content, ref_test_factories, nextActivity(), pathStates(), playUrl(), queueAfter(), StepState, path (+5 more)
 
 ### Community 164 - "Dict"
-Cohesion: 0.12
-Nodes (9): a11, a12, a22, Lb11, Lc12, A22_GRAMMAR_FA, Gc21, Gc22 (+1 more)
+Cohesion: 0.07
+Nodes (14): Lc21, frA11, frA12, frB12, frC21, Gc11, Gc22, FR_A21_GRAMMAR_FA (+6 more)
 
 ### Community 165 - "u12-ville.ts"
 Cohesion: 0.29
-Nodes (6): src_content_fr_b2_1_helpers_activity, citizens, green, KIND, phrases, vocab
+Nodes (6): cards(), citizens, green, KIND, phrases, vocab
 
 ### Community 166 - "u1-identite.ts"
 Cohesion: 0.29
-Nodes (6): unitFr(), identity, phrases, SORT, traits, vocab
+Nodes (6): you(), identity, phrases, SORT, traits, vocab
 
 ### Community 167 - "Button.tsx"
 Cohesion: 0.18
@@ -904,11 +912,11 @@ Nodes (9): Button(), Props, Size, SIZES, Variant, VARIANTS, ConfirmDialog(), Con
 
 ### Community 168 - "u2-parcours.ts"
 Cohesion: 0.29
-Nodes (6): cards(), family, MOOD, phrases, stages, vocab
+Nodes (6): src_content_fr_b2_1_helpers_activity, family, MOOD, phrases, stages, vocab
 
 ### Community 169 - "u6-travail.ts"
-Cohesion: 0.22
-Nodes (8): goals, heard, pictureQuiz, search, skills, study, vocab, work
+Cohesion: 0.20
+Nodes (9): goals, heard, pictureQuiz, search, skills, study, travail, vocab (+1 more)
 
 ### Community 170 - "u11-logement.ts"
 Cohesion: 0.25
@@ -916,15 +924,15 @@ Nodes (7): say(), describing, logement, phrases, PREP, renting, vocab
 
 ### Community 171 - "a2-2/index.ts"
 Cohesion: 0.03
-Nodes (86): content, units, vocab, alltag, stadt, wohnen, arbeit, gesundheit (+78 more)
+Nodes (68): content, units, vocab, sortitTranslations, alltag, stadt, wohnen, arbeit (+60 more)
 
 ### Community 172 - "C2.2 – syllabus research, coverage and overlap with A1.1–C2.1"
 Cohesion: 0.25
 Nodes (7): C2.2 – syllabus research, coverage and overlap with A1.1–C2.1, Game types, Grammar overlap with A1.1–C2.1, How the units were chosen, How the work was split with C2.1, Topics and grammar left out, What C2 material exists (and what does not)
 
-### Community 173 - "French A1.1 – syllabus research and plan"
-Cohesion: 0.29
-Nodes (5): Cross-check against an A1 curriculum overview, Cross-check against the official A1 exam page, French A1.1 – syllabus research and plan, How the units were chosen, Sources (what was actually read)
+### Community 173 - "u1-actu.ts"
+Cohesion: 0.15
+Nodes (12): actu, clefts, disinfo, Gap, opinion, press, quizWords, relatives (+4 more)
 
 ### Community 174 - "Deployment doc"
 Cohesion: 0.17
@@ -932,27 +940,27 @@ Nodes (11): ProgressRepository (local-first storage seam), Deployment doc, Cloud
 
 ### Community 175 - "u3-souvenirs.ts"
 Cohesion: 0.18
-Nodes (10): spellRows(), EN, IMP, landscapes, memories, phrases, USE, verbs (+2 more)
+Nodes (10): unitFr21(), EN, IMP, landscapes, memories, phrases, USE, verbs (+2 more)
 
 ### Community 176 - "u7-tag.ts"
 Cohesion: 0.18
 Nodes (6): dayParts, days, routine, tag, timeWords, vocab
 
 ### Community 177 - "builders.ts"
-Cohesion: 0.04
-Nodes (108): byes, feelings, hallo, hellos, polite, vocab, people, phrases (+100 more)
+Cohesion: 0.02
+Nodes (172): byes, feelings, hallo, hellos, polite, vocab, people, phrases (+164 more)
 
-### Community 178 - "u7-relief.ts"
-Cohesion: 0.25
-Nodes (7): markers, nouns, press, quizWords, relief, structureItems, vocab
+### Community 178 - "adjectives.ts"
+Cohesion: 0.26
+Nodes (11): adjectiveEnding(), DeclensionKind, declineAdjective(), ENDINGS, stemBeforeEnding(), GENDERS, row(), Case (+3 more)
 
-### Community 179 - "fr-a1-1/u7-ville.ts"
-Cohesion: 0.20
-Nodes (9): phrases, pictureQuiz, places, route, SORT_CARDS, ville, vocab, where (+1 more)
+### Community 179 - "ref_lib_german_conjugation"
+Cohesion: 0.31
+Nodes (4): ref_lib_german_conjugation, B11_TOPICS, B12_TOPICS, B1_SOURCES
 
-### Community 180 - "u8-langues.ts"
-Cohesion: 0.20
-Nodes (9): difficulties, encourage, heard, langues, learning, opinions, pictureQuiz, practise (+1 more)
+### Community 180 - "konjunktiv1.ts"
+Cohesion: 0.39
+Nodes (5): Forms, PRONOUNS, konjunktiv1(), konjunktiv1Perfect(), SEIN
 
 ### Community 181 - "images/index.ts"
 Cohesion: 0.36
@@ -974,17 +982,17 @@ Nodes (8): q(), qs(), KIND, migrations, people, phrases, reasons, vocab
 Cohesion: 0.31
 Nodes (9): emit(), InstallEvent, InstallState, isIos(), isStandalone(), listeners, snapshot(), subscribe() (+1 more)
 
-### Community 186 - "u3-recit.ts"
-Cohesion: 0.20
-Nodes (8): events, recit, registerItems, Six, Table, tenseItems, times, vocab
-
-### Community 187 - "u8-institutions.ts"
+### Community 186 - "worker/report.test.ts"
 Cohesion: 0.25
-Nodes (7): europe, france, institutions, powers, quizWords, vocab, whereItems
+Nodes (4): env(), limit(), Call, goodBody
 
-### Community 188 - "u9-debat.ts"
-Cohesion: 0.25
-Nodes (7): debat, debate, linkItems, positions, quizWords, structure, vocab
+### Community 187 - "LessonId"
+Cohesion: 0.40
+Nodes (6): Meta, VocabRow, Games, UnitSpec, LessonId, TagId
+
+### Community 188 - "u8-plans.ts"
+Cohesion: 0.40
+Nodes (4): all, plans, plansWords, talk
 
 ### Community 189 - "French C2.2 – syllabus research and plan"
 Cohesion: 0.40
@@ -996,7 +1004,7 @@ Nodes (8): ALL_PERSONS, ENGLISH_PRONOUNS, EnglishPronoun, FrenchPronoun, Person,
 
 ### Community 191 - "u10-cites.ts"
 Cohesion: 0.29
-Nodes (6): you(), cityLife, oldNew, phrases, ROLE, vocab
+Nodes (6): unitFr(), cityLife, oldNew, phrases, ROLE, vocab
 
 ### Community 192 - "FeedbackBanner.tsx"
 Cohesion: 0.33
@@ -1006,13 +1014,13 @@ Nodes (5): FEEDBACK_TINT, FeedbackBanner(), FeedbackKind, Props, STYLE
 Cohesion: 0.38
 Nodes (5): COND_ENDINGS, conditionnel(), PLURAL, plusQueParfait(), ETRE_VERBS
 
-### Community 194 - "u3-hypotheses.ts"
-Cohesion: 0.18
-Nodes (10): scene(), COND, dreams, KIND, links, mean(), phrases, SI (+2 more)
+### Community 194 - "fr-b1-2/index.ts"
+Cohesion: 0.12
+Nodes (15): units, paysages, COND, dreams, hypotheses, KIND, links, mean() (+7 more)
 
-### Community 195 - "Toast.tsx"
-Cohesion: 0.33
-Nodes (5): ICON, Props, STYLE, Toast(), Tone
+### Community 195 - "u8-future.ts"
+Cohesion: 0.40
+Nodes (4): all, career, future, verbs
 
 ### Community 196 - "Lingoat Usage"
 Cohesion: 0.33
@@ -1020,11 +1028,11 @@ Nodes (5): Avoid, Design Highlights, Do, Lingoat Usage, Read Order
 
 ### Community 197 - "u7-demarches.ts"
 Cohesion: 0.29
-Nodes (6): tf(), paperwork, phrases, SUBJ, travel, vocab
+Nodes (6): sent(), paperwork, phrases, SUBJ, travel, vocab
 
-### Community 198 - "C1.2 – syllabus research, coverage and overlap with A1.1–B1.1"
-Cohesion: 0.33
-Nodes (5): C1.2 – syllabus research, coverage and overlap with A1.1–B1.1, Grammar, How the units were chosen, Overlap with earlier levels, Sources
+### Community 198 - "u5-made.ts"
+Cohesion: 0.40
+Nodes (4): all, historyList, made, makeList
 
 ### Community 199 - "Lingoat Source Evidence"
 Cohesion: 0.40
@@ -1042,25 +1050,45 @@ Nodes (3): FONT_CREDITS, FontCredit, licenses
 Cohesion: 0.48
 Nodes (6): panelId(), Props, Tab, tabId(), TabPanel(), Tabs()
 
+### Community 206 - "u1-regrets.ts"
+Cohesion: 0.40
+Nodes (4): all, chanceList, mistakeList, regrets
+
+### Community 208 - "u6-places.ts"
+Cohesion: 0.40
+Nodes (4): all, cityList, peopleList, places
+
+### Community 210 - "u7-nouns.ts"
+Cohesion: 0.40
+Nodes (4): all, buyList, nouns, qualityList
+
+### Community 211 - "u2-emphasis.ts"
+Cohesion: 0.40
+Nodes (4): all, causeList, emphasis, priorityList
+
+### Community 214 - "u6-idioms.ts"
+Cohesion: 0.40
+Nodes (4): all, businessList, emotionList, idioms
+
 ## Knowledge Gaps
-- **2703 isolated node(s):** `singleQuote`, `semi`, `trailingComma`, `printWidth`, `schemaVersion` (+2698 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3005 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **2735 isolated node(s):** `singleQuote`, `semi`, `trailingComma`, `printWidth`, `schemaVersion` (+2730 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3040 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **32 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `UnitContent` connect `UnitContent` to `content/schema.ts`, `typed`, `meta`, `tf`, `you`, `en-a1-1/helpers.ts`, `u1-registres.ts`, `kit.ts`, `u1-trips.ts`, `say`, `q`, `heard`, `u4-zahlen.ts`, `byDe`, `vocabList`, `vocabGames`, `qs`, `q`, `u3-nombres.ts`, `fr-c1-2/helpers.ts`, `u1-voyage.ts`, `say`, `u4-logement.ts`, `u11-sport.ts`, `u2-medias.ts`, `sent`, `u10-cause.ts`, `b2-1/index.ts`, `fr-a1-1/index.ts`, `fr-a1-2/index.ts`, `u9-recit.ts`, `u4-doute.ts`, `u3-logement.ts`, `u12-culture.ts`, `fr-c2-1/index.ts`, `u8-temps.ts`, `fr-b1-2/u7-ville.ts`, `u6-table.ts`, `u6-futur.ts`, `u6-convaincre.ts`, `fr-b1-2/helpers.ts`, `sent`, `u8-rapporter.ts`, `u5-portrait.ts`, `u9-etudes.ts`, `fr-b2-1/index.ts`, `u2-presenter.ts`, `u8-cause.ts`, `u4-famille.ts`, `fr-b1-2/index.ts`, `u6-subjonctif.ts`, `u7-nature.ts`, `u2-paysages.ts`, `u5-sentiments.ts`, `grammar.test.ts`, `u7-cuisine.ts`, `u2-humour.ts`, `u5-concession.ts`, `u5-planete.ts`, `fr-b2-1/helpers.ts`, `u8-etudes.ts`, `fr-a1-2/helpers.ts`, `u12-ville.ts`, `u1-identite.ts`, `u2-parcours.ts`, `u6-travail.ts`, `u11-logement.ts`, `a2-2/index.ts`, `u3-souvenirs.ts`, `u7-tag.ts`, `builders.ts`, `u7-relief.ts`, `fr-a1-1/u7-ville.ts`, `u8-langues.ts`, `u6-migrations.ts`, `u3-recit.ts`, `u8-institutions.ts`, `u9-debat.ts`, `u10-cites.ts`, `u3-hypotheses.ts`, `u7-demarches.ts`?**
-  _High betweenness centrality (0.075) - this node is a cross-community bridge._
-- **Why does `react` connect `react` to `Gapfill.test.tsx`, `content/schema.ts`, `Conjugation.tsx`, `@testing-library/react`, `package.json`, `ref_i18n`, `AppLayout.tsx`, `ActivityCard.tsx`, `Clock.tsx`, `PlayPage.tsx`, `Button.tsx`, `ref_store_settingsstore`, `installPrompt.ts`, `FeedbackBanner.tsx`, `Toast.tsx`, `Tabs.tsx`, `controls.test.tsx`, `ui.test.tsx`, `WordImage.tsx`, `Icon.tsx`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
-- **Why does `activity()` connect `builders.ts` to `UnitContent`, `typed`, `meta`, `tf`, `you`, `en-a1-1/helpers.ts`, `u1-registres.ts`, `kit.ts`, `u1-trips.ts`, `say`, `q`, `heard`, `u4-zahlen.ts`, `byDe`, `vocabList`, `vocabGames`, `qs`, `q`, `u3-nombres.ts`, `fr-c1-2/helpers.ts`, `u1-voyage.ts`, `say`, `u4-logement.ts`, `u11-sport.ts`, `u2-medias.ts`, `sent`, `u10-cause.ts`, `fr-a1-1/index.ts`, `fr-a1-2/index.ts`, `u9-recit.ts`, `u4-doute.ts`, `u3-logement.ts`, `u12-culture.ts`, `fr-c2-1/index.ts`, `u8-temps.ts`, `fr-b1-2/u7-ville.ts`, `u6-table.ts`, `u6-futur.ts`, `u6-convaincre.ts`, `fr-b1-2/helpers.ts`, `sent`, `u8-rapporter.ts`, `u5-portrait.ts`, `u9-etudes.ts`, `fr-b2-1/index.ts`, `u2-presenter.ts`, `u8-cause.ts`, `u4-famille.ts`, `fr-b1-2/index.ts`, `u6-subjonctif.ts`, `u7-nature.ts`, `u2-paysages.ts`, `u5-sentiments.ts`, `u7-cuisine.ts`, `u2-humour.ts`, `u5-concession.ts`, `u5-planete.ts`, `fr-b2-1/helpers.ts`, `u8-etudes.ts`, `fr-a1-2/helpers.ts`, `u12-ville.ts`, `u1-identite.ts`, `u2-parcours.ts`, `u6-travail.ts`, `u11-logement.ts`, `u3-souvenirs.ts`, `u7-tag.ts`, `u7-relief.ts`, `fr-a1-1/u7-ville.ts`, `u8-langues.ts`, `u6-migrations.ts`, `u3-recit.ts`, `u8-institutions.ts`, `u9-debat.ts`, `u10-cites.ts`, `u3-hypotheses.ts`, `u7-demarches.ts`?**
-  _High betweenness centrality (0.043) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `Gapfill.test.tsx`, `content/schema.ts`, `@testing-library/react`, `package.json`, `ref_i18n`, `Sentence.tsx`, `AppLayout.tsx`, `ActivityCard.tsx`, `Clock.tsx`, `StatePanel.tsx`, `PlayPage.tsx`, `Memory.tsx`, `Button.tsx`, `installPrompt.ts`, `FeedbackBanner.tsx`, `Tabs.tsx`, `controls.test.tsx`, `grammar/grammar.test.tsx`, `ui.test.tsx`, `WordImage.tsx`, `router.tsx`, `Icon.tsx`, `ReportButton.tsx`?**
+  _High betweenness centrality (0.070) - this node is a cross-community bridge._
+- **Why does `UnitContent` connect `UnitContent` to `content/schema.ts`, `meta`, `listen`, `you`, `gap`, `qs`, `u6-subjonctif.ts`, `kit.ts`, `u1-trips.ts`, `say`, `say`, `heard`, `u4-zahlen.ts`, `you`, `unit`, `vocabGames`, `cards`, `q`, `u3-nombres.ts`, `fr-c1-2/helpers.ts`, `u1-voyage.ts`, `en-a1-1/helpers.ts`, `u4-logement.ts`, `u11-sport.ts`, `u2-medias.ts`, `fr-c1-1/helpers.ts`, `sent`, `u10-cause.ts`, `fr-a1-2/helpers.ts`, `u9-recit.ts`, `u4-doute.ts`, `label`, `u3-logement.ts`, `u12-culture.ts`, `fr-b1-2/u7-ville.ts`, `u6-table.ts`, `u6-futur.ts`, `u6-convaincre.ts`, `fr-b1-2/helpers.ts`, `src_content_en_a1_1_helpers_activity`, `tf`, `u8-rapporter.ts`, `u5-portrait.ts`, `u9-etudes.ts`, `fr-b2-1/index.ts`, `u2-presenter.ts`, `u8-cause.ts`, `u4-regrets.ts`, `g`, `tf`, `u2-paysages.ts`, `u5-sentiments.ts`, `grammar.test.ts`, `u7-cuisine.ts`, `unitEn`, `u5-planete.ts`, `fr-b2-1/helpers.ts`, `u8-etudes.ts`, `fr-a1-2/u5-sante.ts`, `u12-ville.ts`, `u1-identite.ts`, `u2-parcours.ts`, `u6-travail.ts`, `u11-logement.ts`, `a2-2/index.ts`, `u1-actu.ts`, `u3-souvenirs.ts`, `u7-tag.ts`, `builders.ts`, `u6-migrations.ts`, `u8-plans.ts`, `u10-cites.ts`, `fr-b1-2/index.ts`, `u8-future.ts`, `u7-demarches.ts`, `u5-made.ts`, `u1-regrets.ts`, `u6-places.ts`, `u7-nouns.ts`, `u2-emphasis.ts`, `u6-idioms.ts`?**
+  _High betweenness centrality (0.067) - this node is a cross-community bridge._
+- **Why does `zod` connect `@testing-library/react` to `grammar/schema.ts`, `content/schema.ts`, `package.json`, `progressTransfer.ts`?**
+  _High betweenness centrality (0.044) - this node is a cross-community bridge._
 - **What connects `singleQuote`, `semi`, `trailingComma` to the rest of the system?**
-  _2703 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _2735 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Gapfill.test.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10752688172043011 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08084163898117387 - nodes in this community are weakly interconnected._
 - **Should `content/schema.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.039144835892803376 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.03884372177055104 - nodes in this community are weakly interconnected._
 - **Should `images/manifest.json` be split into smaller, more focused modules?**
   _Cohesion score 0.003992015968063872 - nodes in this community are weakly interconnected._
