@@ -855,6 +855,7 @@ export const TAGS = {
     label: 'It stands to reason, It remains to be seen, Suffice it to say',
     group: 'grammar',
     emoji: '🏛️',
+  },
   // grammar points – English C1.2 (a course for Persian speakers)
   'en-c12-reference-chains': {
     label: 'the former / the latter, such + noun, shell nouns',
@@ -935,6 +936,7 @@ export const TAGS = {
     label: 'I was wondering if…, It might be worth -ing, With respect…',
     group: 'grammar',
     emoji: '🪶',
+  },
   // grammar points – English C2.1 (a course for Persian speakers)
   'en-c21-register-shift': {
     label: 'Register shift: ask / question / interrogate, whereby',
@@ -1015,6 +1017,87 @@ export const TAGS = {
     label: 'Connotation: frugal/stingy, candid/blunt, meticulous/pedantic',
     group: 'grammar',
     emoji: '🎨',
+  },
+  // grammar points – English C2.2 (a course for Persian speakers)
+  'en-c22-literary-syntax': {
+    label: 'Free indirect discourse, poetic inversion & zeugma',
+    group: 'grammar',
+    emoji: '🪶',
+  },
+  'en-c22-figurative-devices': {
+    label: 'Metonymy, synecdoche, oxymoron & hyperbole',
+    group: 'grammar',
+    emoji: '🎭',
+  },
+  'en-c22-legal-structures': {
+    label: 'shall, whereas, notwithstanding, pursuant to',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c22-nominal-density': {
+    label: 'Dense noun phrases & the extent to which',
+    group: 'grammar',
+    emoji: '🏛️',
+  },
+  'en-c22-uk-us-grammar': {
+    label: 'UK vs US grammar (team are/is, gotten, just/yet)',
+    group: 'grammar',
+    emoji: '🗺️',
+  },
+  'en-c22-uk-us-lexis': {
+    label: 'UK vs US false friends (table, quite, homely)',
+    group: 'grammar',
+    emoji: '🔀',
+  },
+  'en-c22-proverb-grammar': {
+    label: 'Elliptical proverbs (Easy come, easy go; Waste not)',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-c22-cultural-allusions': {
+    label: 'Achilles’ heel, Pandora’s box, catch-22, Pyrrhic victory',
+    group: 'grammar',
+    emoji: '🏺',
+  },
+  'en-c22-logical-connectors': {
+    label: 'ergo, vis-à-vis, a priori, ipso facto, conversely',
+    group: 'grammar',
+    emoji: '🧠',
+  },
+  'en-c22-counterfactual-chains': {
+    label: 'Even had …, Were it to have …, What if … were to …',
+    group: 'grammar',
+    emoji: '⛓️',
+  },
+  'en-c22-sensory-modifiers': {
+    label: 'painstakingly crafted, hauntingly evocative, richly textured',
+    group: 'grammar',
+    emoji: '🎨',
+  },
+  'en-c22-participle-adjectives-c2': {
+    label: 'awe-inspiring, much-vaunted, hard-won, ill-fated',
+    group: 'grammar',
+    emoji: '✨',
+  },
+  'en-c22-complex-clauses-c2': {
+    label: 'however daunting it may seem, whatever the cost, whoever',
+    group: 'grammar',
+    emoji: '🌍',
+  },
+  'en-c22-precision-quantifiers': {
+    label: 'a fraction of, upwards of, scarcely any, all but',
+    group: 'grammar',
+    emoji: '📊',
+  },
+  'en-c22-nuance-particles': {
+    label: 'incidentally, admittedly, mind you, if anything, for all that',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c22-c2-synthesis': {
+    label: 'like/as, fewer/less, lie/lay, imply/infer, comprise',
+    group: 'grammar',
+    emoji: '🏆',
   },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },

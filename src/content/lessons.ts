@@ -2587,6 +2587,9 @@ export const LESSONS = {
       'It stands to reason that higher tariffs will raise retail prices.',
       'It remains to be seen whether the agreement will hold.',
       'Suffice it to say, the negotiations did not go smoothly.',
+    ],
+  },
+  // English C1.2 – written in Persian for Persian speakers
   'en-c12-reference-chains': {
     title: 'زنجیره‌ی ارجاع: the former / the latter و اسم‌های پوسته',
     rule: 'برای اشاره به دو مورد قبلی، the former اولی و the latter دومی است. برای پرهیز از تکرار، از such + اسم (such measures) و اسم‌های پوسته‌ای مثل this trend، this phenomenon، these findings استفاده می‌کنیم تا کل جمله‌ی قبل را در یک عبارت اسمی جمع کنیم.',
@@ -2729,6 +2732,8 @@ export const LESSONS = {
       'I was wondering if we might trim the opening montage.',
       'It might be worth reconsidering the pacing in act two.',
       'With respect, I’d beg to differ on the soundtrack.',
+    ],
+  },
   // English C2.1 – written in Persian for Persian speakers
   'en-c21-register-shift': {
     title: 'تغییر سطح زبان: ask / question / interrogate و قیدهای رسمی',
@@ -2872,6 +2877,147 @@ export const LESSONS = {
       'She is frugal with resources, not stingy.',
       'His candid critique helped, whereas hers felt needlessly blunt.',
       'A meticulous editor catches errors; a pedantic one stalls progress.',
+    ],
+  },
+  // English C2.2 – written in Persian for Persian speakers
+  'en-c22-literary-syntax': {
+    title: 'نحو ادبی: گفتار غیرمستقیم آزاد، وارونگی و حذف',
+    rule: 'در نثر ادبی، گفتار غیرمستقیم آزاد صدای شخصیت را بدون فعل نقل‌قول در سوم‌شخص می‌آورد. وارونگی شاعرانه قید مکان یا صفت را اول جمله می‌گذارد (Down fell the rain). زنجیره‌ی وجه وصفی و ایجاز (zeugma و ellipsis) نثر را فشرده و آهنگین می‌کنند.',
+    examples: [
+      'Could she really leave before dawn? She would not hesitate again.',
+      'Across the silent valley echoed the distant bells.',
+      'He lost his temper and his keys in the same afternoon.',
+    ],
+  },
+  'en-c22-figurative-devices': {
+    title: 'آرایه‌های ادبی: مجاز، کنایه، پارادوکس و حسن‌تعبیر',
+    rule: 'مجاز مرسل (metonymy) نامی مرتبط را جای مفهوم می‌گذارد (the Crown برای سلطنت) و مجاز جزء به کل (synecdoche) بخش را جای کل می‌آورد (all hands on deck). oxymoron دو مفهوم متضاد کنار هم است، euphemism تعبیر نرم‌تر، hyperbole اغراق و personification جان‌بخشی است.',
+    examples: [
+      'The White House issued a brief statement. (metonymy)',
+      'A deafening silence followed the announcement. (oxymoron)',
+      'The wind whispered through the empty orchard. (personification)',
+    ],
+  },
+  'en-c22-legal-structures': {
+    title: 'ساختارهای حقوقی: shall، whereas، notwithstanding',
+    rule: 'در متن قرارداد و قانون، shall برای الزام حقوقی به کار می‌رود (The tenant shall pay). whereas مقدمه و زمینه را می‌آورد، notwithstanding یعنی «با وجود»، pursuant to یعنی «به موجب»، subject to یعنی «مشروط به» و without prejudice to یعنی «بدون لطمه به».',
+    examples: [
+      'The contractor shall deliver the final report within thirty days.',
+      'Notwithstanding the delay, the agreement remains binding.',
+      'Pursuant to Clause 4, all disputes are subject to arbitration.',
+    ],
+  },
+  'en-c22-nominal-density': {
+    title: 'فشردگی اسمی و عبارت‌های the extent / degree to which',
+    rule: 'نثر حقوقی و رسمی اطلاعات را در گروه‌های اسمی چندلایه با پیش‌وابسته و پس‌وابسته جمع می‌کند. برای سنجش میزان در ساختارهای رسمی از the extent to which و the degree to which استفاده می‌کنیم؛ حرف اضافه to قبل از which می‌آید، نه that.',
+    examples: [
+      'The extent to which the statute applies remains contested.',
+      'A newly enacted municipal housing ordinance took effect today.',
+      'The degree to which courts defer to agencies varies widely.',
+    ],
+  },
+  'en-c22-uk-us-grammar': {
+    title: 'تفاوت‌های دستوری انگلیسی بریتانیایی و آمریکایی',
+    rule: 'در بریتانیا اسم‌های جمع‌نما (team, government) می‌توانند فعل جمع بگیرند (The team are ready)، اما در آمریکا معمولاً مفردند. آمریکا از gotten و گذشته‌ی ساده با just/already/yet استفاده می‌کند؛ بریتانیا got، حال کامل و have you got را ترجیح می‌دهد. different from/to/than هم متفاوت است.',
+    examples: [
+      'UK: The committee have reached a decision. · US: The committee has reached a decision.',
+      'UK: Have you eaten yet? · US: Did you eat yet?',
+      'UK: It has got much colder. · US: It has gotten much colder.',
+    ],
+  },
+  'en-c22-uk-us-lexis': {
+    title: 'واژه‌های دوپهلو در انگلیسی بریتانیایی و آمریکایی',
+    rule: 'بعضی واژه‌ها در بریتانیا و آمریکا معنای متفاوت یا حتی متضاد دارند: table a motion در بریتانیا یعنی «طرح کردن» اما در آمریکا «به تعویق انداختن». homely در بریتانیا «دنج» و در آمریکا «بی‌ظرافت» است؛ momentarily در آمریکا «به‌زودی» و در بریتانیا «برای لحظه‌ای کوتاه».',
+    examples: [
+      'UK: She tabled a proposal for debate. · US: They tabled the bill until autumn.',
+      'UK: quite good (نسبتاً خوب) · US: quite good (خیلی خوب)',
+      'UK: a fortnight (دو هفته) · US: two weeks',
+    ],
+  },
+  'en-c22-proverb-grammar': {
+    title: 'ساختار حذفی در ضرب‌المثل‌های انگلیسی',
+    rule: 'بسیاری از ضرب‌المثل‌های انگلیسی فعل یا فاعل را حذف می‌کنند و بر تقارن تکیه دارند: Out of sight, out of mind؛ Easy come, easy go؛ Better safe than sorry. الگوی The + صفت تفضیلی …، the + صفت تفضیلی و امر کهن Waste not, want not نیز بسیار رایج‌اند.',
+    examples: ['Out of sight, out of mind.', 'The sooner, the better.', 'Waste not, want not.'],
+  },
+  'en-c22-cultural-allusions': {
+    title: 'اشارات فرهنگی و ادبی: Achilles’ heel، catch-22 و …',
+    rule: 'در انگلیسی سطح استادی اشاره‌های اسطوره‌ای، تاریخی و ادبی بار معنایی فشرده دارند: Achilles’ heel (نقطه‌ضعف مهلک)، Pandora’s box (سرچشمه‌ی دردسرهای بی‌پایان)، Pyrrhic victory (پیروزی پرهزینه)، catch-22 (بن‌بست دوگانه) و red herring (انحراف حواس).',
+    examples: [
+      'Poor logistics proved to be the campaign’s Achilles’ heel.',
+      'Winning the lawsuit at bankrupting cost was a Pyrrhic victory.',
+      'You need experience to get a job, and a job to get experience—a classic catch-22.',
+    ],
+  },
+  'en-c22-logical-connectors': {
+    title: 'پیوندهای منطقی و فلسفی: ergo، vis-à-vis، a priori',
+    rule: 'در استدلال فلسفی و دانشگاهی از پیوندهای دقیق و وام‌واژه‌های لاتین و فرانسوی استفاده می‌شود: ergo (بنابراین)، ipso facto (به‌خودی‌خود)، a priori (پیشینی)، vis-à-vis (در قبال/نسبت به)، conversely (برعکس)، by the same token (به همان قیاس) و mutatis mutandis (با اعمال تغییرات لازم).',
+    examples: [
+      'The premise is false; ergo, the conclusion cannot stand.',
+      'Rights entail duties; by the same token, authority entails accountability.',
+      'We must reassess our policy vis-à-vis emerging technologies.',
+    ],
+  },
+  'en-c22-counterfactual-chains': {
+    title: 'زنجیره‌های شرطی خلاف واقع: Even had …، Were it to have …',
+    rule: 'برای بررسی زنجیره‌ای پیامدهای فرضی در فلسفه و اخلاق، شرط‌های وارونه و لایه‌لایه به کار می‌روند: Even had they intervened…، Were the policy to have succeeded…، What if courts were to reject…. زمان هر بند رابطه‌ی گذشته و نتیجه‌ی آن را دقیق مشخص می‌کند.',
+    examples: [
+      'Even had the warning arrived earlier, the outcome might not have changed.',
+      'Were the treaty to have been ratified, emissions would be lower today.',
+      'What if the committee were to overturn its own precedent?',
+    ],
+  },
+  'en-c22-sensory-modifiers': {
+    title: 'توصیف‌گرهای حسی و نقد هنری: قید + صفت',
+    rule: 'در نقد هنر و ادبیات، قیدهای دقیق بار حسی و ارزشی صفت را تیز می‌کنند: painstakingly crafted (با وسواس ساخته)، hauntingly evocative (برانگیزاننده و ماندگار)، starkly minimalist (به‌شدت مینیمال)، deeply resonant (عمیقاً تأثیرگذار) و richly textured (پربافت و غنی).',
+    examples: [
+      'The film offers a hauntingly evocative portrait of exile.',
+      'Her starkly minimalist sculptures command the entire gallery.',
+      'The novel is a richly textured meditation on memory.',
+    ],
+  },
+  'en-c22-participle-adjectives-c2': {
+    title: 'صفت‌های مرکب وصفی: awe-inspiring، much-vaunted، hard-won',
+    rule: 'صفت‌های مرکب با اسم مفعول یا وجه وصفی پیش از اسم خط تیره می‌گیرند: اسم/قید + -ing برای اثر فعال (awe-inspiring, thought-provoking) و قید/صفت + اسم مفعول برای حالت مفعولی (much-vaunted, little-known, hard-won, ill-fated). پس از فعل ربطی معمولاً بدون خط تیره‌اند.',
+    examples: [
+      'The museum unveiled a little-known masterpiece from 1640.',
+      'Their hard-won reforms reshaped public architecture.',
+      'The much-vaunted exhibition drew mixed reviews.',
+    ],
+  },
+  'en-c22-complex-clauses-c2': {
+    title: 'جمله‌واره‌های قیدی و شرطی پیچیده: however، whatever، no matter',
+    rule: 'برای تعمیم یا تقابل در سیاست‌گذاری از کلمات -ever و no matter استفاده می‌کنیم: however + صفت/قید + فاعل + فعل (however daunting it may seem)، whatever + اسم (whatever the cost)، no matter how/what و whoever + فعل. بعد از این بندها ترتیب اصلی جمله حفظ می‌شود.',
+    examples: [
+      'However daunting the transition may seem, delay is costlier.',
+      'Whatever the short-term cost, grid modernisation is essential.',
+      'No matter how ambitious the pledge, enforcement determines results.',
+    ],
+  },
+  'en-c22-precision-quantifiers': {
+    title: 'مقدارنماهای دقیق: a fraction of، upwards of، all but',
+    rule: 'برای بیان دقیق آمار و نسبت‌ها در گزارش و سیاست‌گذاری: a fraction of (کسری کوچک)، the overwhelming majority (اکثریت قاطع)، upwards of (بیش از)، scarcely any (تقریباً هیچ)، virtually none (عملاً هیچ)، all but (تقریباً به‌طور کامل) و anything but (به‌هیچ‌وجه).',
+    examples: [
+      'Only a fraction of the pledged funds reached rural communities.',
+      'The project will cost upwards of two billion dollars.',
+      'The coastal wetlands have been all but erased by erosion.',
+    ],
+  },
+  'en-c22-nuance-particles': {
+    title: 'نشانه‌های ظرافت و موضع‌گیری: mind you، if anything، for all that',
+    rule: 'نشانه‌های موضع‌گیری لحن گوینده را دقیق تنظیم می‌کنند: incidentally (به‌مناسبت/راستی)، frankly (صادقانه)، admittedly (باید پذیرفت)، mind you (البته یادت باشد)، by all means (حتماً)، for all that (با همه‌ی این‌ها) و if anything (اگر قرار باشد چیزی بگویم، حتی بیشتر).',
+    examples: [
+      'The draft is ambitious—mind you, the budget is still uncertain.',
+      'He did not soften his critique; if anything, he sharpened it.',
+      'The talks were tense; for all that, both delegations signed.',
+    ],
+  },
+  'en-c22-c2-synthesis': {
+    title: 'جمع‌بندی ظرایف C2: like/as، fewer/less، lie/lay، imply/infer',
+    rule: 'در سطح استادی تفاوت‌های دقیق تعیین‌کننده‌اند: fewer برای شمارا و less برای ناشمارا؛ lie (دراز کشیدن، لازم: lay/lain) و lay (گذاشتن، متعدی: laid)؛ rise (لازم) و raise (متعدی)؛ imply (اشاره کردن) و infer (برداشت کردن)؛ disinterested (بی‌طرف) و uninterested (بی‌علاقه)؛ کل comprises اجزا.',
+    examples: [
+      'Fewer delegates attended this year, and there was less debate.',
+      'Her tone implied doubt, from which I inferred a refusal.',
+      'The panel comprises five disinterested experts.',
     ],
   },
   'fr-tu-vous': {

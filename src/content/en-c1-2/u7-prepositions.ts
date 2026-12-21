@@ -180,7 +180,10 @@ export const prepositions: UnitContent = {
                 'lower',
                 'در عبارت with a view to، کلمه‌ی to حرف اضافه است و فعلِ -ing می‌گیرد: lowering.',
               ],
-              ['be lowered', 'به‌جز نبود -ing، ساختار معلومِ lowering با فاعل The firm هماهنگ است.'],
+              [
+                'be lowered',
+                'به‌جز نبود -ing، ساختار معلومِ lowering با فاعل The firm هماهنگ است.',
+              ],
               ['have lowered', 'بعد از حرف اضافه‌ی to از مصدر ساده استفاده نمی‌کنیم.'],
             ],
             'شرکت بدهی کوتاه‌مدت خود را با هدف کاهش اقساط ماهانه بازساختار کرد.',
