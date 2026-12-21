@@ -19,7 +19,7 @@ export function useLessons(): (id: LessonId) => Lesson {
     };
   }, [fa]);
   return (id) => {
-    const l = LESSONS[id];
+    const l: Lesson = LESSONS[id];
     return fa && dict ? { ...l, title: dict[l.title] ?? l.title, rule: dict[l.rule] ?? l.rule } : l;
   };
 }

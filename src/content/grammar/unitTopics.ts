@@ -619,6 +619,27 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
     { topic: 'en-b22-formal-conditionals' },
     { topic: 'en-b22-as-if' },
   ],
+  // ---- English C1.1 (for Persian speakers) ----------------------------------------------------
+  'en-c1-1-tenses': [{ topic: 'en-c11-aspect-nuance' }, { topic: 'en-c11-future-in-past' }],
+  'en-c1-1-modals': [{ topic: 'en-c11-epistemic-modals' }, { topic: 'en-c11-modal-expressions' }],
+  'en-c1-1-phrasals': [{ topic: 'en-c11-three-part-phrasals' }, { topic: 'en-c11-phrasal-nouns' }],
+  'en-c1-1-clauses': [
+    { topic: 'en-c11-nonfinite-clauses' },
+    { topic: 'en-c11-sentential-relatives' },
+  ],
+  'en-c1-1-argument': [{ topic: 'en-c11-concessive-c1' }, { topic: 'en-c11-cause-consequence-c1' }],
+  'en-c1-1-verbs': [
+    { topic: 'en-c11-perfect-infinitive' },
+    { topic: 'en-c11-verb-preposition-ing' },
+  ],
+  'en-c1-1-comparison': [
+    { topic: 'en-c11-advanced-comparison' },
+    { topic: 'en-c11-gradable-ungradable' },
+  ],
+  'en-c1-1-reporting': [
+    { topic: 'en-c11-reporting-verbs-c1' },
+    { topic: 'en-c11-impersonal-stance' },
+  ],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

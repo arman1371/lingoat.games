@@ -775,6 +775,87 @@ export const TAGS = {
     emoji: '📜',
   },
   'en-b22-as-if': { label: 'as if / as though + were / had', group: 'grammar', emoji: '🎭' },
+  // grammar points – English C1.1 (a course for Persian speakers)
+  'en-c11-aspect-nuance': {
+    label: 'Dynamic stative verbs & historic present',
+    group: 'grammar',
+    emoji: '🕰️',
+  },
+  'en-c11-future-in-past': {
+    label: 'was going to, was about to, was to have done, would',
+    group: 'grammar',
+    emoji: '⏪',
+  },
+  'en-c11-epistemic-modals': {
+    label: 'will / would, should / ought to, may well, could easily',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c11-modal-expressions': {
+    label: 'be bound to, be liable to, be apt to, stand to',
+    group: 'grammar',
+    emoji: '🎯',
+  },
+  'en-c11-three-part-phrasals': {
+    label: 'put up with, get round to, come down to, live up to',
+    group: 'grammar',
+    emoji: '🧩',
+  },
+  'en-c11-phrasal-nouns': {
+    label: 'breakthrough, setback, outcome, backlash, upshot',
+    group: 'grammar',
+    emoji: '📦',
+  },
+  'en-c11-nonfinite-clauses': {
+    label: 'With + O + -ing/pp, What with …, Given that …',
+    group: 'grammar',
+    emoji: '🧱',
+  },
+  'en-c11-sentential-relatives': {
+    label: ', which …, at which point, in which case, whereby',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-c11-concessive-c1': {
+    label: 'notwithstanding, albeit, much as, even so, granted that',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c11-cause-consequence-c1': {
+    label: 'stem from, give rise to, hence, thereby, on the grounds that',
+    group: 'grammar',
+    emoji: '➡️',
+  },
+  'en-c11-perfect-infinitive': {
+    label: 'seem to have done, claim to have been, glad to have met',
+    group: 'grammar',
+    emoji: '⏳',
+  },
+  'en-c11-verb-preposition-ing': {
+    label: 'insist on, object to, resent, be accustomed to + -ing',
+    group: 'grammar',
+    emoji: '⚙️',
+  },
+  'en-c11-advanced-comparison': {
+    label: 'the more … the more, nowhere near as, all the more',
+    group: 'grammar',
+    emoji: '📏',
+  },
+  'en-c11-gradable-ungradable': {
+    label: 'utterly, virtually, downright, infinitely, marginally',
+    group: 'grammar',
+    emoji: '🌡️',
+  },
+  'en-c11-reporting-verbs-c1': {
+    label: 'allege, concede, refute, urge, boast, hint, vow',
+    group: 'grammar',
+    emoji: '🗞️',
+  },
+  'en-c11-impersonal-stance': {
+    label: 'It stands to reason, It remains to be seen, Suffice it to say',
+    group: 'grammar',
+    emoji: '🏛️',
+  },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },

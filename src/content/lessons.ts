@@ -2444,6 +2444,151 @@ export const LESSONS = {
       'It looks as if it is going to rain.',
     ],
   },
+  // English C1.1 – written in Persian for Persian speakers
+  'en-c11-aspect-nuance': {
+    title: 'کاربرد پویای فعل‌های حالتی و حال تاریخی',
+    rule: 'برخی فعل‌های حالتی در حالت استمراری معنی موقت یا رفتاری می‌گیرند: He’s being difficult (الان لجبازی می‌کند)، I’m thinking of moving (در فکرم)، I’m seeing a specialist (ملاقات می‌کنم)، I’m loving this course (الان حسابی لذت می‌برم). در روایت زنده و تیترها، حال ساده جای گذشته را می‌گیرد (حال تاریخی).',
+    examples: [
+      'He’s usually calm, so I don’t know why he’s being so difficult today.',
+      'We’re thinking of relocating to Lisbon next autumn.',
+      'In 1989 the wall falls and Europe enters a new era.',
+    ],
+  },
+  'en-c11-future-in-past': {
+    title: 'آینده در گذشته: was going to، was to have done، would',
+    rule: 'برای بیان آینده از دید گذشته: was/were going to (قصد قبلی که اغلب انجام نشد)، was/were about to (لحظه‌ای قبل از وقوع)، was/were to + فعل (سرنوشت یا برنامه‌ی رسمی گذشته)، was/were to have + اسم مفعول (برنامه‌ای که لغو شد)، و would + فعل ساده برای نتیجه‌ی بعدی در روایت تاریخی.',
+    examples: [
+      'We were about to board when the gate suddenly changed.',
+      'The treaty was to reshape the entire region.',
+      'The summit was to have taken place in May, but it was postponed.',
+    ],
+  },
+  'en-c11-epistemic-modals': {
+    title: 'درجه‌های اطمینان: will / would، should، may well، could easily',
+    rule: 'will / won’t گاهی حدس قوی درباره‌ی حال یا رفتار همیشگی است (That will be the courier). would رفتار همیشگی گذشته یا حدس محتاطانه است. should / ought to انتظار منطقی را نشان می‌دهد. may well / might well احتمال نسبتاً بالا و could easily / might just احتمال قابل‌توجه یا ضعیف را می‌رساند.',
+    examples: [
+      'That’ll be the courier at the door — I ordered those samples yesterday.',
+      'The results should be ready by Friday afternoon.',
+      'The new trial may well overturn earlier assumptions.',
+    ],
+  },
+  'en-c11-modal-expressions': {
+    title: 'عبارت‌های وجهی: be bound to، be liable to، be apt to، stand to',
+    rule: 'به‌جای فعل‌های وجهی ساده از عبارت‌های دقیق‌تر استفاده می‌کنیم: be bound to (حتمی است)، be liable to (مستعد یا در معرض)، be apt to (معمولاً تمایل دارد)، be supposed to (قرار است / گفته می‌شود)، stand to (در معرض سود یا زیان است)، be unlikely to (بعید است). همه‌ی این‌ها با فعل ساده می‌آیند.',
+    examples: [
+      'Without proper funding, the project is liable to stall.',
+      'Investors stand to lose millions if the merger collapses.',
+      'Early prototypes are apt to overheat under heavy loads.',
+    ],
+  },
+  'en-c11-three-part-phrasals': {
+    title: 'افعال عبارتی سه‌بخشی: put up with، get round to، live up to',
+    rule: 'افعال عبارتی سه‌بخشی (فعل + قید + حرف اضافه) جدانشدنی‌اند؛ مفعول و ضمیر همیشه بعد از حرف اضافه‌ی آخر می‌آیند: put up with it، get round to doing it. بعد از حرف اضافه‌ی آخر، فعل به‌صورت -ing می‌آید: look forward to meeting، get round to replying، come down to choosing.',
+    examples: [
+      'I can’t put up with these constant delays any longer.',
+      'It all comes down to finding a realistic schedule.',
+      'Did the new manager live up to your expectations?',
+    ],
+  },
+  'en-c11-phrasal-nouns': {
+    title: 'اسم‌های ساخته‌شده از افعال عبارتی: breakthrough، setback، backlash',
+    rule: 'بسیاری از افعال عبارتی به اسم تبدیل می‌شوند: یا ذره اول می‌آید (outcome، outcry، downturn، upshot) یا آخر (breakthrough، setback، takeover، backlash). این اسم‌ها قابل‌شمارش‌اند و با حرف تعریف و جمع (-s) می‌آیند؛ تکیه‌ی تلفظ معمولاً روی بخش اول است.',
+    examples: [
+      'The sudden takeover triggered a fierce backlash from staff.',
+      'Despite an early setback, the team achieved a major breakthrough.',
+      'The upshot of the review was a complete restructuring.',
+    ],
+  },
+  'en-c11-nonfinite-clauses': {
+    title: 'جمله‌واره‌های بی‌شخص: With + مفعول + -ing/pp، What with، Given that',
+    rule: 'با With + مفعول + -ing / اسم مفعول / صفت علت یا زمینه‌ی همزمان را فشرده بیان می‌کنیم (With costs rising, …). What with + اسم دلیلِ فشار یا مشکل را می‌گوید. Given (that) یعنی «با توجه به اینکه». در جمله‌واره‌ی وصفیِ آغاز جمله، فاعل باید همان فاعل جمله‌ی اصلی باشد تا وصف معلق نشود.',
+    examples: [
+      'With inflation rising sharply, households are cutting back.',
+      'Given that the data is incomplete, we should remain cautious.',
+      'What with the strike and the storm, barely anyone arrived on time.',
+    ],
+  },
+  'en-c11-sentential-relatives': {
+    title: 'جمله‌واره‌ی موصولی کل جمله: , which …، at which point، whereby',
+    rule: 'ویرگول + which می‌تواند به کل جمله‌ی قبل اشاره کند (نه فقط یک اسم)، و فعلش همیشه مفرد است؛ اینجا that درست نیست. برای پیوند دقیق‌تر: at which point (در آن لحظه)، in which case (در آن صورت)، by which time (تا آن زمان) و whereby (که از طریق آن، در متن رسمی).',
+    examples: [
+      'The editor retracted the story, which damaged the paper’s credibility.',
+      'The vote may end in a tie, in which case the chair decides.',
+      'They launched a scheme whereby freelancers are paid within ten days.',
+    ],
+  },
+  'en-c11-concessive-c1': {
+    title: 'تضاد و پذیرش رسمی: notwithstanding، albeit، much as، even so',
+    rule: 'notwithstanding + اسم (با وجودِ)؛ albeit + صفت/قید/عبارت کوتاه بدون فعل کامل (هرچند)؛ much as + فاعل + فعل (با اینکه خیلی)؛ granted (that) + جمله (قبول است که)؛ even so و all the same در شروع جمله‌ی جدید به معنی «با این حال» می‌آیند.',
+    examples: [
+      'The proposal was approved, albeit with several amendments.',
+      'Notwithstanding these objections, the committee voted in favour.',
+      'Much as I admire her ambition, the timeline is unrealistic.',
+    ],
+  },
+  'en-c11-cause-consequence-c1': {
+    title: 'علت و نتیجه در استدلال رسمی: stem from، give rise to، hence، thereby',
+    rule: 'stem from + علت (ناشی شدن از) و give rise to + نتیجه (باعث ایجاد … شدن). on the grounds that + جمله یعنی «به این دلیل رسمی که». hence + اسم یا عبارت کوتاه (از این رو). thereby + فعل-ing نتیجه‌ی مستقیم عمل قبل را نشان می‌دهد. consequently جمله‌ی جدید را با ویرگول آغاز می‌کند.',
+    examples: [
+      'Most of the confusion stems from unclear guidelines.',
+      'They automated the checks, thereby halving processing times.',
+      'The appeal was rejected on the grounds that the deadline had passed.',
+    ],
+  },
+  'en-c11-perfect-infinitive': {
+    title: 'مصدر کامل: seem to have done، claim to have been، glad to have met',
+    rule: 'to have + اسم مفعول نشان می‌دهد کاری پیش از زمان فعل اصلی انجام شده است: بعد از seem، appear، claim، pretend، happen، و صفت‌هایی مثل glad، relieved، sorry. شکل مجهول آن to have been + اسم مفعول است. would like to have + اسم مفعول حسرت کاری انجام‌نشده در گذشته است.',
+    examples: [
+      'The patient seems to have recovered remarkably quickly.',
+      'Several witnesses claim to have seen the suspect earlier.',
+      'I would like to have attended the lecture, but I was abroad.',
+    ],
+  },
+  'en-c11-verb-preposition-ing': {
+    title: 'فعل + حرف اضافه + -ing: insist on، object to، resent، prevent from',
+    rule: 'وقتی to حرف اضافه است (object to، look forward to، be accustomed to، be committed to)، بعدش -ing یا اسم می‌آید، نه فعل ساده. بعد از insist on، resent، prevent … from هم -ing می‌آید و می‌توان فاعل آن را به‌صورت مفعولی یا ملکی آورد: insist on him / his attending.',
+    examples: [
+      'Many participants objected to being filmed without consent.',
+      'She insisted on reviewing the draft before publication.',
+      'We are not accustomed to working under such tight scrutiny.',
+    ],
+  },
+  'en-c11-advanced-comparison': {
+    title: 'مقایسه‌ی پیشرفته: the more … the more، nowhere near as، all the more',
+    rule: 'The + صفت/قید تفضیلی …، the + تفضیلی … رابطه‌ی مستقیم دو تغییر را می‌گوید. nowhere near as / nothing like as یعنی «اصلاً به اندازه‌ی … نیست». half / twice as … as نسبت دقیق می‌دهد. all the more + صفت/قید یعنی «بیشتر از قبل به این دلیل».',
+    examples: [
+      'The longer negotiations drag on, the harder a deal becomes.',
+      'This quarter’s revenue is nowhere near as strong as forecast.',
+      'The delay made the final breakthrough all the more rewarding.',
+    ],
+  },
+  'en-c11-gradable-ungradable': {
+    title: 'قیدهای شدت با صفت‌های درجه‌پذیر و مطلق: utterly، virtually، marginally',
+    rule: 'صفت‌های مطلق/شدید (exhausted، absurd، impossible، identical) با very نمی‌آیند؛ با utterly، virtually، downright، completely می‌آیند. برای مقایسه از infinitely، vastly، considerably، marginally استفاده می‌کنیم (infinitely better، marginally cheaper).',
+    examples: [
+      'The revised budget is marginally lower than last year’s.',
+      'Such an assumption is downright misleading.',
+      'The two economic models are virtually identical.',
+    ],
+  },
+  'en-c11-reporting-verbs-c1': {
+    title: 'افعال گزارشی دقیق: allege، concede، refute، urge، boast، vow',
+    rule: 'هر فعل گزارشی الگوی خودش را دارد: allege / concede / hint + that؛ refute + اسم/ادعا؛ urge + مفعول + to + فعل؛ vow + to + فعل یا that؛ boast about/of + -ing یا boast that؛ accuse + مفعول + of + -ing. الگوی فعل را همراه خودش حفظ کن.',
+    examples: [
+      'The spokesperson conceded that the rollout had been rushed.',
+      'Regulators urged the bank to disclose its exposure immediately.',
+      'The report refutes the claim that exports have stalled.',
+    ],
+  },
+  'en-c11-impersonal-stance': {
+    title: 'موضع‌گیری غیرشخصی و آکادمیک: It stands to reason، Suffice it to say',
+    rule: 'در نوشتار آکادمیک و تجاری به‌جای I think از ساختارهای غیرشخصی استفاده می‌کنیم: It stands to reason that (منطقی است که)، There is little doubt that (تردید کمی هست که)، It remains to be seen whether (باید دید آیا)، Suffice it to say (that) (همین بس که).',
+    examples: [
+      'It stands to reason that higher tariffs will raise retail prices.',
+      'It remains to be seen whether the agreement will hold.',
+      'Suffice it to say, the negotiations did not go smoothly.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',
