@@ -539,6 +539,86 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-a2-2-best': [{ topic: 'en-superlatives' }],
   'en-a2-2-people': [{ topic: 'en-relative-clauses' }, { topic: 'en-adverbs-manner' }],
   'en-a2-2-future': [{ topic: 'en-first-conditional' }, { topic: 'en-verb-ing' }],
+  // ---- English B1.1 (for Persian speakers) ----------------------------------------------------
+  'en-b1-1-news': [{ topic: 'en-b11-pp-vs-past' }, { topic: 'en-b11-for-since' }],
+  'en-b1-1-lately': [{ topic: 'en-b11-pp-continuous' }],
+  'en-b1-1-childhood': [{ topic: 'en-b11-used-to' }],
+  'en-b1-1-story': [{ topic: 'en-b11-past-perfect' }, { topic: 'en-b11-story-linkers' }],
+  'en-b1-1-made': [{ topic: 'en-b11-passive' }],
+  'en-b1-1-shop': [{ topic: 'en-b11-quantifiers' }, { topic: 'en-b11-articles' }],
+  'en-b1-1-travel': [{ topic: 'en-b11-obligation' }, { topic: 'en-b11-deduction' }],
+  'en-b1-1-dreams': [{ topic: 'en-b11-second-conditional' }, { topic: 'en-b11-wish' }],
+  // ---- English B1.2 (for Persian speakers) ----------------------------------------------------
+  'en-b1-2-regrets': [{ topic: 'en-b12-third-conditional' }, { topic: 'en-b12-should-have' }],
+  'en-b1-2-gossip': [{ topic: 'en-b12-reported-statements' }, { topic: 'en-b12-say-tell' }],
+  'en-b1-2-asking': [{ topic: 'en-b12-reported-questions' }, { topic: 'en-b12-reported-commands' }],
+  'en-b1-2-chat': [{ topic: 'en-b12-question-tags' }, { topic: 'en-b12-so-neither' }],
+  'en-b1-2-habits': [{ topic: 'en-b12-gerund-infinitive' }, { topic: 'en-b12-stop-remember' }],
+  'en-b1-2-places': [
+    { topic: 'en-b12-relative-defining' },
+    { topic: 'en-b12-relative-nondefining' },
+  ],
+  'en-b1-2-plans': [
+    { topic: 'en-b12-future-forms' },
+    { topic: 'en-b12-future-continuous' },
+    { topic: 'en-b12-time-clauses' },
+  ],
+  'en-b1-2-repairs': [{ topic: 'en-b12-passive-modals' }, { topic: 'en-b12-have-something-done' }],
+  // ---- English B2.1 (for Persian speakers) ----------------------------------------------------
+  'en-b2-1-hypothetical': [
+    { topic: 'en-b21-mixed-conditionals' },
+    { topic: 'en-b21-wish-if-only' },
+    { topic: 'en-b21-would-rather' },
+  ],
+  'en-b2-1-detective': [{ topic: 'en-b21-past-deduction' }, { topic: 'en-b21-could-needn-have' }],
+  'en-b2-1-reports': [{ topic: 'en-b21-passive-reporting' }, { topic: 'en-b21-causatives' }],
+  'en-b2-1-forecast': [
+    { topic: 'en-b21-future-perfect-continuous' },
+    { topic: 'en-b21-be-to-about-to' },
+    { topic: 'en-b21-forecast-verbs' },
+  ],
+  'en-b2-1-contrast': [
+    { topic: 'en-b21-concession' },
+    { topic: 'en-b21-cause-result' },
+    { topic: 'en-b21-purpose' },
+  ],
+  'en-b2-1-clauses': [{ topic: 'en-b21-participle-clauses' }, { topic: 'en-b21-reduced-relative' }],
+  'en-b2-1-nouns': [
+    { topic: 'en-b21-both-either-neither' },
+    { topic: 'en-b21-each-every-whole' },
+    { topic: 'en-b21-adjective-order' },
+    { topic: 'en-b21-articles-advanced' },
+  ],
+  'en-b2-1-workplace': [{ topic: 'en-b21-phrasal-verbs' }, { topic: 'en-b21-collocations' }],
+  // ---- English B2.2 (for Persian speakers) ----------------------------------------------------
+  'en-b2-2-inversion': [
+    { topic: 'en-b22-negative-inversion' },
+    { topic: 'en-b22-only-not-until' },
+    { topic: 'en-b22-so-such-inversion' },
+  ],
+  'en-b2-2-emphasis': [
+    { topic: 'en-b22-it-cleft' },
+    { topic: 'en-b22-wh-cleft' },
+    { topic: 'en-b22-fronting' },
+  ],
+  'en-b2-2-hedging': [{ topic: 'en-b22-hedging' }, { topic: 'en-b22-discourse-markers' }],
+  'en-b2-2-formal': [{ topic: 'en-b22-nominalisation' }, { topic: 'en-b22-formal-register' }],
+  'en-b2-2-clauses': [
+    { topic: 'en-b22-relative-advanced' },
+    { topic: 'en-b22-noun-clauses' },
+    { topic: 'en-b22-ellipsis-substitution' },
+  ],
+  'en-b2-2-idioms': [{ topic: 'en-b22-idioms' }, { topic: 'en-b22-advanced-collocations' }],
+  'en-b2-2-wordbuilding': [
+    { topic: 'en-b22-prefixes-suffixes' },
+    { topic: 'en-b22-word-families' },
+    { topic: 'en-b22-confusable-words' },
+  ],
+  'en-b2-2-subjunctive': [
+    { topic: 'en-b22-mandative-subjunctive' },
+    { topic: 'en-b22-formal-conditionals' },
+    { topic: 'en-b22-as-if' },
+  ],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

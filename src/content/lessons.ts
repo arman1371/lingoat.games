@@ -1816,6 +1816,634 @@ export const LESSONS = {
     rule: 'بعد از enjoy، like، love، hate و mind فعل با -ing می‌آید. بعد از enjoy و mind، to نمی‌آید. hope و want با to می‌آیند.',
     examples: ['I enjoy cooking.', 'She likes swimming.', 'I hope to go.'],
   },
+  // English B1.1 – written in Persian for Persian speakers
+  'en-b11-pp-vs-past': {
+    title: 'گذشته‌ی ساده یا حال کامل؟',
+    rule: 'اگر زمان مشخصِ تمام‌شده را می‌گویی (yesterday، last year، in 2019، ago) گذشته‌ی ساده بگو. اگر زمان مهم نیست و نتیجه یا تجربه تا حالا مهم است (ever، never، so far، just)، حال کامل (have + اسم مفعول) بگو.',
+    examples: [
+      'I saw him yesterday.',
+      'I have seen him today.',
+      'When did you move? / Have you ever moved?',
+    ],
+  },
+  'en-b11-for-since': {
+    title: 'for، since، already، yet، just',
+    rule: 'for + مدت (for two years)، since + نقطه‌ی شروع (since 2020). just یعنی همین الان، already یعنی «قبلاً / زودتر از انتظار» (جمله‌ی مثبت)، yet در منفی و سؤال، آخر جمله.',
+    examples: [
+      'I have lived here for ten years.',
+      'She has just left.',
+      'Have you eaten yet? Not yet.',
+    ],
+  },
+  'en-b11-pp-continuous': {
+    title: 'حال کامل استمراری',
+    rule: 'have / has been + فعل-ing برای کاری که از گذشته شروع شده و تا حالا ادامه دارد (یا تازه تمام شده و اثرش پیداست). با How long … و for / since می‌آید. فعل‌های حالت (know، like) استمراری نمی‌شوند.',
+    examples: [
+      'I have been waiting for an hour.',
+      'She has been working since nine.',
+      'It has been raining. The street is wet.',
+    ],
+  },
+  'en-b11-used-to': {
+    title: 'used to و would',
+    rule: 'used to + فعل ساده برای عادت یا وضعیتی در گذشته که دیگر وجود ندارد. منفی: didn’t use to. would فقط برای عادت‌های تکراری (نه وضعیت) می‌آید. be used to + -ing یعنی «عادت داشتن».',
+    examples: [
+      'I used to play football every day.',
+      'We would visit my grandma on Sundays.',
+      'She didn’t use to like tea.',
+    ],
+  },
+  'en-b11-past-perfect': {
+    title: 'گذشته‌ی کامل (had + اسم مفعول)',
+    rule: 'had + اسم مفعول برای کاری که پیش از یک کار دیگر در گذشته تمام شده بود. برای همه‌ی ضمیرها had است. منفی: hadn’t. سؤال: Had you …؟',
+    examples: [
+      'When I arrived, the film had started.',
+      'She hadn’t eaten, so she was hungry.',
+      'Had you met him before?',
+    ],
+  },
+  'en-b11-story-linkers': {
+    title: 'کلمه‌های ربط در داستان',
+    rule: 'ترتیب رویدادها را با at first، then، after that، meanwhile، in the end می‌گوییم. as soon as، by the time و until دو رویداد را به هم وصل می‌کنند. با by the time معمولاً کار اول را با had + اسم مفعول می‌گوییم.',
+    examples: [
+      'At first I was afraid, but in the end it was fun.',
+      'As soon as we arrived, it started to rain.',
+      'By the time I got there, he had left.',
+    ],
+  },
+  'en-b11-passive': {
+    title: 'مجهول (passive)',
+    rule: 'am / is / are / was / were + اسم مفعول. زمانی که انجام‌دهنده مهم نیست یا معلوم نیست. اگر لازم بود با by می‌آید. حال: Cars are made here. گذشته: The bridge was built in 1900.',
+    examples: [
+      'English is spoken in many countries.',
+      'The castle was built in 1250.',
+      'Were the letters sent yesterday?',
+    ],
+  },
+  'en-b11-quantifiers': {
+    title: 'few / little، plenty of، none',
+    rule: 'a few و few با شمردنی جمع، a little و little با نشمردنی. a few / a little یعنی «چند تا / کمی» (مثبت) و few / little یعنی «تقریباً هیچ» (منفی). plenty of یعنی «کلی». none جمله را کامل می‌کند، no قبل از اسم می‌آید.',
+    examples: [
+      'I have a few friends here.',
+      'We have little time.',
+      'There is plenty of milk. / There is no milk.',
+    ],
+  },
+  'en-b11-articles': {
+    title: 'a، the یا بدون حرف تعریف',
+    rule: 'a / an برای اولین بار و معمولاً یکی از چند تا. the وقتی شنونده می‌داند کدام (یا فقط یکی وجود دارد). برای حرف کلی با اسم جمع یا نشمردنی هیچ حرف تعریفی نمی‌آید: I love music. I like cats.',
+    examples: [
+      'I bought a jacket. The jacket is blue.',
+      'The sun is hot.',
+      'Prices are high. (کلی)',
+    ],
+  },
+  'en-b11-obligation': {
+    title: 'had to، be allowed to، be able to',
+    rule: 'گذشته‌ی must و have to می‌شود had to. need to یعنی «لازم است»، needn’t یعنی «لازم نیست». be allowed to یعنی «اجازه دارد» و be able to یعنی «توانستن» (برای یک بار در گذشته: was able to).',
+    examples: [
+      'I had to wait for an hour.',
+      'You aren’t allowed to park here.',
+      'She wasn’t able to come.',
+    ],
+  },
+  'en-b11-deduction': {
+    title: 'must be، might be، can’t be',
+    rule: 'برای حدس: must be (تقریباً مطمئنم که هست)، might / may / could be (شاید)، can’t be (مطمئنم نیست). با کار در جریان: must be -ing. برای گذشته: must have + اسم مفعول.',
+    examples: ['She must be tired.', 'He might be at home.', 'That can’t be true.'],
+  },
+  'en-b11-second-conditional': {
+    title: 'شرطی نوع دوم: if + گذشته، would',
+    rule: 'برای موقعیت خیالی یا غیرممکن حال: if + گذشته‌ی ساده، would + فعل ساده. بعد از if در این ساختار معمولاً were برای همه‌ی ضمیرها می‌آید: If I were you, I would wait.',
+    examples: [
+      'If I won the lottery, I would travel.',
+      'If she had more time, she would help.',
+      'If I were you, I would call him.',
+    ],
+  },
+  'en-b11-wish': {
+    title: 'I wish + گذشته',
+    rule: 'برای آرزوی چیزی که الان واقعی نیست: wish + گذشته‌ی ساده (I wish I had a car). با be معمولاً were: I wish I were taller. برای آرزو درباره‌ی کار دیگران: I wish you would …',
+    examples: [
+      'I wish I had more time.',
+      'She wishes she lived by the sea.',
+      'I wish it were summer.',
+    ],
+  },
+  // English B1.2 – written in Persian for Persian speakers
+  'en-b12-third-conditional': {
+    title: 'شرطی نوع سوم (If I had known …)',
+    rule: 'برای گذشته‌ی خیالی (کاری که انجام نشد): If + had + اسم مفعول، would have + اسم مفعول. بعد از if هرگز would نمی‌آید. کوتاه‌شده‌ها: had → ’d، would have → would’ve.',
+    examples: [
+      'If I had studied, I would have passed.',
+      'She wouldn’t have missed the train if she had left earlier.',
+      'If they had known, they would have helped.',
+    ],
+  },
+  'en-b12-should-have': {
+    title: 'should have و shouldn’t have',
+    rule: 'should have + اسم مفعول یعنی «باید می‌کردی (ولی نکردی)»؛ shouldn’t have + اسم مفعول یعنی «نباید می‌کردی (ولی کردی)». برای پشیمانی و انتقاد از گذشته. در گفتار should’ve، نه should of. I wish / If only + had + اسم مفعول هم پشیمانی گذشته را نشان می‌دهد.',
+    examples: [
+      'You should have told me.',
+      'I shouldn’t have shouted at him.',
+      'If only I had listened!',
+    ],
+  },
+  'en-b12-reported-statements': {
+    title: 'نقل‌قول غیرمستقیم: یک قدم به عقب',
+    rule: 'وقتی فعل گزارش گذشته است (said، told me)، زمان فعل یک قدم به عقب می‌رود: am/is → was، do → did، will → would، can → could، حال کامل و گذشته‌ی ساده → had + اسم مفعول. ضمیرها هم عوض می‌شوند (I → she).',
+    examples: [
+      '“I am tired.” → She said (that) she was tired.',
+      '“I will call you.” → He said he would call me.',
+      '“We have finished.” → They said they had finished.',
+    ],
+  },
+  'en-b12-say-tell': {
+    title: 'say یا tell؟ و تغییر قیدهای زمان',
+    rule: 'tell همیشه مفعول شخصی می‌گیرد (told me)، say نه (said that …؛ said to me). در نقل غیرمستقیم قیدها عوض می‌شوند: today → that day، yesterday → the day before، tomorrow → the next day، now → then، here → there.',
+    examples: [
+      'She told me that she was busy.',
+      'He said that he would be late.',
+      '“I’ll come tomorrow.” → She said she would come the next day.',
+    ],
+  },
+  'en-b12-reported-questions': {
+    title: 'سؤال نقل‌شده و سؤال غیرمستقیم',
+    rule: 'در سؤال نقل‌شده و سؤال مؤدبانه ترتیب جمله خبری است (بدون do / did و بدون جابه‌جایی فاعل). سؤال بله / نه با if یا whether می‌آید. زمان فعل مثل نقل‌قول یک قدم به عقب می‌رود. علامت سؤال فقط وقتی کل جمله سؤال است می‌آید.',
+    examples: [
+      'She asked me where I lived.',
+      'He asked if I was ready.',
+      'Could you tell me where the station is?',
+    ],
+  },
+  'en-b12-reported-commands': {
+    title: 'دستور و درخواست نقل‌شده',
+    rule: 'tell / ask / order / remind / warn / beg + مفعول + to + فعل ساده. منفی: not to + فعل. بعد از مفعول -ing نمی‌آید. «Don’t be late» → He told me not to be late.',
+    examples: [
+      'The doctor told me to drink more water.',
+      'She asked him not to play the music so loud.',
+      'He reminded me to send the report.',
+    ],
+  },
+  'en-b12-question-tags': {
+    title: 'Question tag',
+    rule: 'تگ سؤالی آخر جمله می‌آید تا تأیید بگیری. جمله‌ی مثبت → تگ منفی؛ جمله‌ی منفی → تگ مثبت. تگ با همان فعل کمکی ساخته می‌شود (be، have، can) و اگر فعل کمکی نبود، با do. استثناها: I’m → aren’t I؟ Let’s → shall we؟ دستور → will you؟',
+    examples: ['It’s cold, isn’t it?', 'You don’t smoke, do you?', 'Let’s go, shall we?'],
+  },
+  'en-b12-so-neither': {
+    title: 'So do I و Neither do I',
+    rule: 'برای موافقت با جمله‌ی مثبت: So + فعل کمکی + فاعل (So do I). برای موافقت با جمله‌ی منفی: Neither + فعل کمکی + فاعل (Neither can I). فعل کمکی همان فعل جمله‌ی اول است (be، have، can یا do). برای مخالفت پاسخ کوتاه می‌دهیم: I don’t.',
+    examples: [
+      'A: I love jazz. B: So do I.',
+      'A: She can’t swim. B: Neither can I.',
+      'A: I like sushi. B: I don’t.',
+    ],
+  },
+  'en-b12-gerund-infinitive': {
+    title: 'فعل + -ing یا to + فعل ساده',
+    rule: 'بعضی فعل‌ها -ing می‌گیرند (enjoy، avoid، finish، mind، suggest، keep، consider)، بعضی to + فعل ساده (decide، want، hope، plan، manage، afford، promise، refuse). بعد از حرف اضافه (look forward to) -ing می‌آید. want / tell / advise / allow + مفعول + to؛ make / let + مفعول + فعل ساده.',
+    examples: ['I enjoy swimming.', 'She decided to leave.', 'The teacher made us read the text.'],
+  },
+  'en-b12-stop-remember': {
+    title: 'stop، remember و try',
+    rule: 'بعضی فعل‌ها با -ing و با to معنی متفاوت دارند. stop + -ing یعنی دست کشیدن؛ stop + to یعنی ایستادن برای انجام کاری. remember + to یعنی «یادت باشد انجام بدهی»؛ remember + -ing یعنی خاطره‌ی کاری که کردی (forget مثل آن). try + to یعنی تلاش کردن؛ try + -ing یعنی امتحان کردن.',
+    examples: ['I stopped smoking.', 'We stopped to have a coffee.', 'Remember to lock the door.'],
+  },
+  'en-b12-relative-defining': {
+    title: 'جمله‌ی موصولی محدودکننده',
+    rule: 'who / that برای آدم‌ها، which / that برای چیزها، whose برای مالکیت، where برای مکان، when برای زمان. بدون ویرگول نوشته می‌شود و برای تشخیص اسم لازم است. اگر ضمیر موصولی مفعول جمله‌ی موصولی باشد می‌توان حذفش کرد؛ اگر فاعل باشد نه.',
+    examples: [
+      'The man who lives next door is an architect.',
+      'This is the village where I grew up.',
+      'The book (which) I bought is great.',
+    ],
+  },
+  'en-b12-relative-nondefining': {
+    title: 'جمله‌ی موصولی توضیحی (با ویرگول)',
+    rule: 'اطلاعات اضافی را بین دو ویرگول می‌گذاریم. فقط who، which، whose و where؛ that و حذف ضمیر ممکن نیست. which می‌تواند کل جمله‌ی قبل را توضیح بدهد: He passed, which surprised everyone.',
+    examples: [
+      'My brother, who lives in Berlin, is a teacher.',
+      'The tower, which is in Paris, is famous.',
+      'We visited Rome, where we saw the Colosseum.',
+    ],
+  },
+  'en-b12-future-forms': {
+    title: 'will، going to و حال استمراری برای آینده',
+    rule: 'will: تصمیم لحظه‌ای، قول و پیش‌بینی نظر شخصی. be going to: قصد از پیش و پیش‌بینی بر پایه‌ی نشانه‌ی فعلی. حال استمراری: قرار قطعی با زمان و مکان معین. حال ساده برای برنامه‌ی ثابت مثل ساعت قطار.',
+    examples: [
+      'I’ll open the window.',
+      'Look at those clouds! It’s going to rain.',
+      'I’m meeting Sara at six tomorrow.',
+    ],
+  },
+  'en-b12-future-continuous': {
+    title: 'آینده‌ی استمراری و آینده‌ی کامل',
+    rule: 'will be + فعل-ing: کاری که در لحظه‌ای معین از آینده در جریان است. will have + اسم مفعول: کاری که تا زمان معینی در آینده تمام شده است (با by + زمان). منفی: won’t be doing / won’t have done.',
+    examples: [
+      'This time tomorrow I’ll be lying on a beach.',
+      'By June she will have finished her degree.',
+      'Don’t call at eight. I’ll be having dinner.',
+    ],
+  },
+  'en-b12-time-clauses': {
+    title: 'جمله‌ی زمانی آینده',
+    rule: 'بعد از when، as soon as، until، before، after، while و if برای آینده حال ساده می‌آید، نه will. will فقط در جمله‌ی اصلی می‌آید. برای کاری که قبل از زمان دیگری تمام می‌شود می‌توان حال کامل هم گفت: I’ll call you when I have arrived.',
+    examples: [
+      'I’ll call you as soon as I get home.',
+      'We won’t start until everyone arrives.',
+      'If it rains, we’ll stay at home.',
+    ],
+  },
+  'en-b12-passive-modals': {
+    title: 'مجهول با فعل‌های کمکی و مجهول استمراری',
+    rule: 'فعل کمکی + be + اسم مفعول: The screen must be repaired. گذشته: modal + have been + اسم مفعول: The invoice should have been sent. استمراری: am / is / are being + اسم مفعول (در حال انجام): My car is being repaired.',
+    examples: [
+      'The leak has to be stopped.',
+      'This jacket can’t be mended.',
+      'Your order is being prepared.',
+    ],
+  },
+  'en-b12-have-something-done': {
+    title: 'have / get something done',
+    rule: 'have (یا get) + مفعول + اسم مفعول یعنی کاری را کس دیگری برای ما انجام می‌دهد: I’m having my car repaired. همان ساختار گاهی تجربه‌ی بد را می‌گوید: She had her phone stolen. فاعل را با by نشان نمی‌دهیم مگر لازم باشد.',
+    examples: [
+      'I had my hair cut yesterday.',
+      'We’re getting the roof repaired.',
+      'He has his suit dry-cleaned every month.',
+    ],
+  },
+  // English B2.1 – written in Persian for Persian speakers
+  'en-b21-mixed-conditionals': {
+    title: 'شرطی مختلط',
+    rule: 'برای ترکیب گذشته و حال: If + had + اسم مفعول، would + فعل ساده (علتِ گذشته، نتیجه‌ی حال) یا If + گذشته‌ی ساده، would have + اسم مفعول (حالتِ دائمی، نتیجه‌ی گذشته). بعد از if هرگز would نمی‌آید.',
+    examples: [
+      'If I had taken that job, I would be rich now.',
+      'If she were more careful, she wouldn’t have broken it.',
+      'I wouldn’t be here if you hadn’t invited me.',
+    ],
+  },
+  'en-b21-wish-if-only': {
+    title: 'wish و If only: گلایه و آرزو',
+    rule: 'حال و آینده‌ی خیالی: wish / If only + گذشته‌ی ساده (could). گلایه از رفتار دیگران یا آرزوی تغییر: wish + فاعل + would. پشیمانی از گذشته: wish + had + اسم مفعول. بعد از wish حال ساده و will نمی‌آید، و برای کار خودمان I wish I would نمی‌گوییم.',
+    examples: ['I wish I had a car.', 'I wish you would stop talking.', 'If only I had listened!'],
+  },
+  'en-b21-would-rather': {
+    title: 'I’d rather و It’s time',
+    rule: 'وقتی فاعل یکی است: I’d rather + فعل ساده. وقتی فاعل دوم داریم: I’d rather you + گذشته‌ی ساده (معنی حال). It’s time + فاعل + گذشته‌ی ساده (معنی حال) یا It’s time to + فعل ساده. about / high نشانه‌ی انتقاد است.',
+    examples: [
+      'I’d rather walk.',
+      'I’d rather you didn’t smoke.',
+      'It’s about time you tidied your room.',
+    ],
+  },
+  'en-b21-past-deduction': {
+    title: 'حدس درباره‌ی گذشته: must have، can’t have، might have',
+    rule: 'must have + اسم مفعول: تقریباً مطمئنم که شده. can’t / couldn’t have + اسم مفعول: تقریباً مطمئنم که نشده. might / may / could have + اسم مفعول: شاید شده. برای کار در جریان: must have been + -ing. در گفتار must’ve، نه must of.',
+    examples: [
+      'She must have forgotten her keys.',
+      'He can’t have stolen it.',
+      'They might have missed the train.',
+    ],
+  },
+  'en-b21-could-needn-have': {
+    title: 'could have، ought to have و needn’t have',
+    rule: 'could have + اسم مفعول: می‌توانست بشود ولی نشد. ought to have + اسم مفعول: باید می‌شد (مثل should have). needn’t have + اسم مفعول: کردی ولی لازم نبود. didn’t need to + فعل ساده: لازم نبود (و احتمالاً نکردی). بعد از ought همیشه to می‌آید.',
+    examples: [
+      'You could have been killed!',
+      'You ought to have apologised.',
+      'I needn’t have bought a ticket.',
+    ],
+  },
+  'en-b21-passive-reporting': {
+    title: 'مجهولِ گزارشی: It is said that … / He is said to …',
+    rule: 'برای باور و خبر عمومی: It is said / believed / thought / reported / expected that + جمله، یا فاعل + is said / believed … + to + فعل ساده (همزمان)، to be + -ing (در جریان)، to have + اسم مفعول (قبل از آن). بعد از to نباید had بیاید و با that فاعل دوباره نمی‌آید.',
+    examples: [
+      'It is believed that the painting is a fake.',
+      'The minister is reported to have resigned.',
+      'He is said to be very rich.',
+    ],
+  },
+  'en-b21-causatives': {
+    title: 'ساختارهای سببی: make، let، have، get، allow',
+    rule: 'make / let / have + مفعول + فعل ساده (بدون to). get / force / allow / persuade + مفعول + to + فعل. در مجهول: be made to + فعل، be allowed to + فعل (let مجهول ندارد). make معمولاً اجبار، get راضی کردن و have سفارش رسمی کار است.',
+    examples: [
+      'The teacher made us rewrite it.',
+      'My parents never let me stay out late.',
+      'She got her brother to lend her his car.',
+    ],
+  },
+  'en-b21-future-perfect-continuous': {
+    title: 'آینده‌ی کامل استمراری (will have been doing)',
+    rule: 'will have been + فعل-ing مدتِ کاری را نشان می‌دهد که تا زمانی در آینده ادامه داشته (با by و for). برای نتیجه‌ی تمام‌شده will have + اسم مفعول. فعل‌های حالتی استمراری نمی‌شوند: will have known، will have been.',
+    examples: [
+      'By June I will have been working here for ten years.',
+      'By the time you wake up, I will have been driving for three hours.',
+      'By midnight the shop will have closed.',
+    ],
+  },
+  'en-b21-be-to-about-to': {
+    title: 'be to، be about to، be due to، be bound to',
+    rule: 'be to: برنامه‌ی رسمی یا دستور. be about to: چند لحظه‌ی دیگر (با ساعت مشخص نمی‌آید). be due to: طبق جدول و برنامه. be bound / likely / sure to: اطمینان یا احتمال. was to و was about to آینده را از دید گذشته می‌گویند.',
+    examples: [
+      'The film is about to start.',
+      'The train is due to arrive at six.',
+      'She is bound to pass.',
+    ],
+  },
+  'en-b21-forecast-verbs': {
+    title: 'hope، expect، predict، anticipate',
+    rule: 'hope + to / that؛ بعد از hope مفعول + to نمی‌آید. expect + مفعول + to + فعل. predict that + will. anticipate + اسم یا -ing. look forward to + -ing (to حرف اضافه است). جواب کوتاه: I hope so / I hope not.',
+    examples: [
+      'I’m hoping to get a promotion.',
+      'We expect her to arrive tomorrow.',
+      'I’m looking forward to seeing you.',
+    ],
+  },
+  'en-b21-concession': {
+    title: 'تضاد: although، despite، whereas، however',
+    rule: 'although / even though + جمله (و بدون but). despite / in spite of + اسم یا -ing. despite the fact that + جمله. whereas / while برای مقایسه‌ی دو چیز متضاد. however / nevertheless / nonetheless جمله‌ی جدید را شروع می‌کنند و بعدشان ویرگول می‌آید. However + صفت یعنی «هر قدر هم».',
+    examples: [
+      'Although it was raining, we went out.',
+      'Despite the rain, we went out.',
+      'The tickets were expensive. Nevertheless, we went.',
+    ],
+  },
+  'en-b21-cause-result': {
+    title: 'علت و نتیجه: because of، so … that، as a result',
+    rule: 'because / since / as + جمله. because of / due to / owing to + اسم. so + صفت + that. such + a + صفت + اسم + that. در ابتدای جمله‌ی جدید: as a result، therefore، consequently. قبل از صفت تنها so می‌آید و قبل از a + صفت + اسم such.',
+    examples: [
+      'The match was cancelled because of the snow.',
+      'The soup was so hot that I couldn’t eat it.',
+      'It was such a good film that we watched it twice.',
+    ],
+  },
+  'en-b21-purpose': {
+    title: 'هدف: in order to، so that، so as not to',
+    rule: 'وقتی فاعل یکی است: to / in order to / so as to + فعل ساده (منفی: in order not to، so as not to). وقتی فاعل فرق دارد: so that + فاعل + can / could / will / would + فعل. کاربرد شیء: for + -ing. محض احتیاط: in case + جمله.',
+    examples: [
+      'I’m learning English to get a better job.',
+      'Speak slowly so that everyone can understand.',
+      'Take an umbrella in case it rains.',
+    ],
+  },
+  'en-b21-participle-clauses': {
+    title: 'جمله‌ی وصفی: Walking …, Having done …, Built in …',
+    rule: 'دو کار با یک فاعل را کوتاه می‌کند. -ing: کار همزمان یا علت. Having + اسم مفعول: کار قبلی. اسم مفعول: معنی مجهول. منفی: Not + -ing. فاعل جمله‌ی وصفی همان فاعل جمله‌ی اصلی است. بعد از while، after، before می‌توان -ing آورد.',
+    examples: [
+      'Walking along the beach, I found a shell.',
+      'Having finished the exam, she left.',
+      'Built in 1880, the hotel is now a museum.',
+    ],
+  },
+  'en-b21-reduced-relative': {
+    title: 'جمله‌ی موصولی کوتاه‌شده',
+    rule: 'who / which + فعل معلوم → -ing (the man sitting there). who / which + مجهول → اسم مفعول (the cars made in Germany). بعد از the first / last / only و something / nothing می‌توان to + فعل ساده گذاشت (the first woman to win).',
+    examples: [
+      'The man sitting next to the window is my uncle.',
+      'Most of the cars made in Germany are exported.',
+      'She was the first woman to win the prize.',
+    ],
+  },
+  'en-b21-both-either-neither': {
+    title: 'both، either، neither',
+    rule: 'برای دو چیز: both (هر دو، فعل جمع)، either (هر کدام از دو، مفرد)، neither (هیچ‌کدام، مفرد). both … and، either … or، neither … nor. neither خودش منفی است. در جمله‌ی منفی I don’t like either of them. برای بیش از دو: all، any، none.',
+    examples: [
+      'Both of my parents are teachers.',
+      'Neither of the answers is correct.',
+      'I don’t like either of the films.',
+    ],
+  },
+  'en-b21-each-every-whole': {
+    title: 'each، every، all، whole، none',
+    rule: 'every + اسم مفرد؛ each (of) یک‌به‌یک؛ all + اسم جمع یا ناشمارا؛ the whole + اسم مفرد (the whole day)؛ none of + جمع. فاصله‌ی منظم: every two hours. نمی‌گوییم the all day و every of.',
+    examples: [
+      'Every room has a sea view.',
+      'I spent the whole day cleaning.',
+      'All the guests enjoyed the party.',
+    ],
+  },
+  'en-b21-adjective-order': {
+    title: 'ترتیب صفت‌ها و گروه اسمی',
+    rule: 'ترتیب صفت‌ها: نظر، اندازه، سن، شکل، رنگ، منشأ، جنس، کاربرد، بعد اسم. اسمی که صفت می‌شود مفرد است: a twelve-hour flight، a winter coat. بین صفت‌های هم‌رده می‌توان ویرگول گذاشت.',
+    examples: [
+      'a lovely old Italian leather bag',
+      'a big white wooden house',
+      'a twelve-hour flight',
+    ],
+  },
+  'en-b21-articles-advanced': {
+    title: 'حرف تعریف: موارد پیشرفته',
+    rule: 'the + صفت برای گروه آدم‌ها (the rich). the با کشورهای جمع و مجموعه‌ها (the Netherlands، the Alps). a / an به صدا بستگی دارد (an hour، a university). تعجب: What a lovely surprise! نیم: half an hour. ساختار The more …, the better … با the.',
+    examples: [
+      'The rich should pay more tax.',
+      'We’re flying to the Netherlands.',
+      'What a lovely surprise!',
+    ],
+  },
+  'en-b21-phrasal-verbs': {
+    title: 'افعال عبارتی: جداشدنی و جدانشدنی',
+    rule: 'فعل + ذره. جداشدنی: مفعول اسم می‌تواند وسط یا آخر بیاید، ولی ضمیر باید وسط باشد (turn it off). جدانشدنی: ذره بعد از فعل می‌ماند (look after her). سه‌قسمتی‌ها جدانشدنی‌اند (put up with، run out of، look forward to). معنی را معمولاً باید حفظ کرد.',
+    examples: [
+      'Please back them up.',
+      'She looks after her grandmother.',
+      'We’ve run out of paper.',
+    ],
+  },
+  'en-b21-collocations': {
+    title: 'هم‌نشینی‌ها: make، do، take، get',
+    rule: 'فعل‌ها با اسم‌های خاص هم‌نشین‌اند: make a decision / a mistake / a profit / progress؛ do research / homework / damage؛ take a break / responsibility / a risk؛ get the hang of / a promotion. مثل meet a deadline و draw a conclusion، همراه با اسم یاد بگیر.',
+    examples: ['make a decision', 'do research', 'take a break'],
+  },
+  // English B2.2 – written in Persian for Persian speakers
+  'en-b22-negative-inversion': {
+    title: 'وارونگی بعد از قید منفی: Never have I …',
+    rule: 'وقتی Never، Rarely، Seldom، Little، Hardly، Scarcely یا No sooner اول جمله می‌آید، فعل کمکی جلوی فاعل می‌آید (ترتیب سؤالی). اگر فعل کمکی نباشد do/does/did اضافه می‌شود. Hardly / Scarcely با when و No sooner با than می‌آید و هر دو با had + اسم مفعول.',
+    examples: [
+      'Never have I seen such a crowd.',
+      'Hardly had we arrived when it started to rain.',
+      'No sooner had she left than the phone rang.',
+    ],
+  },
+  'en-b22-only-not-until': {
+    title: 'Only after، Not until، Not only و Under no circumstances',
+    rule: 'بعد از Only + (after / when / then / by …)، Not until، Not only و عبارت‌های منفی مثل Under no circumstances، On no account و At no time بخش اصلی جمله وارونه می‌شود: فعل کمکی + فاعل + فعل. در Not only … but also، وارونگی فقط در بخش اول است.',
+    examples: [
+      'Only after the results came out did they notice the error.',
+      'Not until I got home did I realise I had lost my keys.',
+      'Not only did he arrive late, but he also forgot the documents.',
+    ],
+  },
+  'en-b22-so-such-inversion': {
+    title: 'So … that و Such … that با وارونگی',
+    rule: 'برای تأکید رسمی: So + صفت + be + فاعل + that … (So tired was she that …) و Such + be + اسم + that … (Such was the demand that …). در حالت عادی: so + صفت، such + a/an + صفت + اسم. بعد از So + قید، فعل کمکی جلوی فاعل می‌آید.',
+    examples: [
+      'So loud was the noise that nobody could sleep.',
+      'Such was his talent that he was signed at sixteen.',
+      'So rapidly did the company grow that it needed a new office.',
+    ],
+  },
+  'en-b22-it-cleft': {
+    title: 'It-cleft: It was … that / who …',
+    rule: 'برای برجسته کردن یک بخش جمله، آن را بعد از It is / It was می‌گذاریم و بقیه را با that (یا who برای آدم) می‌آوریم. برای زمان و مکان هم that می‌آید. It wasn’t until … that … یعنی «تازه وقتی … که …».',
+    examples: [
+      'It was my brother who broke the window.',
+      'It was in Berlin that we first met.',
+      'It wasn’t until Friday that she replied.',
+    ],
+  },
+  'en-b22-wh-cleft': {
+    title: 'Wh-cleft: What I need is …',
+    rule: 'جمله‌ی شکافته‌ی What: What + فاعل + فعل + is/was + بخش برجسته. شکل‌های مشابه: All I want is …، The thing that / The reason why … is …. بعد از All I did / All she wanted معمولاً was + فعل ساده یا to + فعل می‌آید.',
+    examples: [
+      'What I need is a long holiday.',
+      'All I want is some peace and quiet.',
+      'The reason why I called is that I need your help.',
+    ],
+  },
+  'en-b22-fronting': {
+    title: 'جلو آوردن برای تأکید: Tired as she was …',
+    rule: 'صفت + as + فاعل + فعل یعنی «هرچند» (Tired as she was, she kept working). Much as I like it … هم همین معنی را دارد. برای تأکید روی فعل از do/did استفاده می‌کنیم (I did tell you) و برای دعوت مؤدبانه Do + فعل ساده (Do let me know).',
+    examples: [
+      'Tired as she was, she kept working.',
+      'Much as I’d like to help, I haven’t got the time.',
+      'I did tell you about the meeting!',
+    ],
+  },
+  'en-b22-hedging': {
+    title: 'احتیاط در بیان: seem، appear، tend to، arguably',
+    rule: 'برای ادعای نرم‌تر از seem / appear (to)، tend to، be likely to، may / might / could، suggest / indicate و قیدهایی مثل arguably، presumably، somewhat، partly، to some extent استفاده کن. seem و appear فعل حالتی‌اند و استمراری نمی‌شوند؛ فاعل جمع فعل جمع می‌گیرد.',
+    examples: [
+      'The results seem to suggest a link.',
+      'Teenagers tend to spend more time online.',
+      'Arguably, she is the best player of her generation.',
+    ],
+  },
+  'en-b22-discourse-markers': {
+    title: 'نشانه‌های گفتمان: having said that، by contrast',
+    rule: 'نشانه‌های گفتمان بحث را سازمان می‌دهند: تضاد (having said that، nevertheless، by contrast، on the other hand)، نتیجه (as a result، therefore)، دیدگاه (as far as I’m concerned، in my view)، موضوع (with regard to، as for)، خلاصه (in a nutshell، on balance). اغلب اول جمله می‌آیند و بعدشان ویرگول.',
+    examples: [
+      'I agree it is expensive. Having said that, it is worth it.',
+      'As far as I’m concerned, the project should go ahead.',
+      'With regard to your question, the answer is yes.',
+    ],
+  },
+  'en-b22-nominalisation': {
+    title: 'اسم‌سازی: decide → decision',
+    rule: 'در نوشتار رسمی فعل یا صفت را به اسم تبدیل می‌کنیم تا جمله فشرده‌تر شود: The company expanded quickly → The rapid expansion of the company … . پسوندهای رایج: -tion، -ment، -ence، -ity، -ness، -th. نقش جمله را ببین: بعد از the و صفت‌ها اسم می‌آید.',
+    examples: [
+      'The government decided to act. → The government’s decision to act …',
+      'Prices rose sharply. → There was a sharp rise in prices.',
+      'They implemented the plan. → The implementation of the plan …',
+    ],
+  },
+  'en-b22-formal-register': {
+    title: 'لحن رسمی و عبارت‌های نامه‌نگاری',
+    rule: 'در نوشتار رسمی از واژه‌های رسمی‌تر (commence، inform، obtain)، فعل‌های کامل به‌جای عبارتی و بدون اختصار استفاده کن. عبارت‌های کلیدی: I am writing to enquire / confirm …، Please find attached …، I would be grateful if you could …، Further to …، Yours faithfully (Dear Sir or Madam) و Yours sincerely (Dear Mr Jones).',
+    examples: [
+      'I am writing to enquire about the vacancy.',
+      'Please find attached the signed contract.',
+      'I would be grateful if you could confirm receipt.',
+    ],
+  },
+  'en-b22-relative-advanced': {
+    title: 'جمله‌واره‌ی وصفی پیشرفته: to whom، some of which، whose',
+    rule: 'حرف اضافه + whom (آدم) یا which (چیز) در نوشتار رسمی: the man to whom I spoke، the house in which we live. بعد از حرف اضافه that نمی‌آید. some / many / most / both of + whom / which مقدار را اضافه می‌کند. whose مالکیت را نشان می‌دهد و which بعد از ویرگول می‌تواند به کل جمله‌ی قبل اشاره کند.',
+    examples: [
+      'The colleague to whom I sent the report has not replied.',
+      'She has two brothers, both of whom are doctors.',
+      'He passed the exam, which surprised everyone.',
+    ],
+  },
+  'en-b22-noun-clauses': {
+    title: 'جمله‌واره‌ی اسمی: what، whether، that، whatever',
+    rule: 'جمله‌واره‌ی اسمی نقش فاعل یا مفعول دارد: that (اینکه)، what (آنچه)، whether / if (آیا)، how / where / why (پرسشی) و whatever / whoever (هر … که). بعد از حرف اضافه فقط whether می‌آید. ترتیب بعد از کلمه‌ی پرسشی عادی است، نه سؤالی.',
+    examples: [
+      'What she said surprised everyone.',
+      'The decision depends on whether we can raise the money.',
+      'Whatever you decide is fine with me.',
+    ],
+  },
+  'en-b22-ellipsis-substitution': {
+    title: 'حذف و جایگزینی: one/ones، so/not، do so',
+    rule: 'برای پرهیز از تکرار: one / ones جای اسم قابل‌شمارش (the red ones)، so / not جای جمله‌واره بعد از think، hope، believe، be afraid (I hope so / I hope not)، do (so) جای فعل، و to به‌تنهایی جای مصدر (if you want to). If so / If not یعنی «اگر این‌طور است / اگر نه».',
+    examples: [
+      'I need a new phone. This one is too slow.',
+      'Will it rain? — I hope not.',
+      'You can come with us if you want to.',
+    ],
+  },
+  'en-b22-idioms': {
+    title: 'اصطلاح‌ها و عبارت‌های ثابت',
+    rule: 'اصطلاح یعنی گروهی از کلمه‌ها که معنی‌اش از معنی تک‌تک کلمه‌ها نمی‌آید (the tip of the iceberg). بیشترشان ثابت‌اند: کلمه‌ای را عوض نکن. فقط زمان فعل و ضمیر فاعل معمولاً عوض می‌شود (She cut corners. / They’ve cut corners). مناسب بودن لحن را هم در نظر بگیر.',
+    examples: [
+      'These complaints are just the tip of the iceberg.',
+      'We need to think outside the box.',
+      'It’s a storm in a teacup.',
+    ],
+  },
+  'en-b22-advanced-collocations': {
+    title: 'هم‌نشینی‌های پیشرفته: قید + صفت و فعل + اسم',
+    rule: 'قیدها فقط با صفت‌های مشخص هم‌نشین‌اند: bitterly disappointed، deeply concerned، fiercely competitive، highly recommended، absolutely delighted. فعل‌ها هم با اسم‌های مشخص می‌آیند: reach a consensus، draw a conclusion، pose a threat، bring about change، meet a deadline. ترکیب را با هم یاد بگیر.',
+    examples: [
+      'She was bitterly disappointed by the result.',
+      'The two sides finally reached a consensus.',
+      'Rising sea levels pose a threat to coastal towns.',
+    ],
+  },
+  'en-b22-prefixes-suffixes': {
+    title: 'پیشوند و پسوند',
+    rule: 'پیشوندهای منفی: un- (unfair)، in- که قبل از l، m، r به il-، im-، ir- تبدیل می‌شود (illegal، impossible، irregular)، dis- (disagree)، mis- (misunderstand). پیشوندهای دیگر: over-، under-، re-، out-. پسوند فعل‌ساز: -en (widen)، -ise / -ize (standardise)، -ify (simplify).',
+    examples: [
+      'illegal, impossible, irresponsible',
+      'misinterpret, overestimate, outnumber',
+      'widen, standardise, simplify',
+    ],
+  },
+  'en-b22-word-families': {
+    title: 'خانواده‌ی واژه: اسم، فعل، صفت، قید',
+    rule: 'از یک ریشه چند واژه با نقش‌های مختلف می‌سازیم: decide (فعل)، decision (اسم)، decisive (صفت)، decisively (قید). نقش جای خالی را از اطراف آن تشخیص بده: بعد از the / a اسم، قبل از اسم صفت، بعد از to فعل، کنار فعل قید. تکیه‌ی واژه هم گاهی عوض می‌شود.',
+    examples: [
+      'a decision, a decisive leader, to decide, decisively',
+      'success, successful, succeed, successfully',
+      'construction, constructive, construct',
+    ],
+  },
+  'en-b22-confusable-words': {
+    title: 'واژه‌های گیج‌کننده: affect/effect و …',
+    rule: 'affect فعل است (تأثیر گذاشتن) و effect اسم (اثر). economic مربوط به اقتصاد است و economical صرفه‌جو. historic تاریخ‌ساز است و historical مربوط به گذشته. principal مدیر یا اصلی است و principle اصل. lose یعنی گم کردن و loose یعنی شل. sensible معقول است و sensitive حساس.',
+    examples: [
+      'The law will affect many businesses.',
+      'The effects of the drug were obvious.',
+      'This car is very economical.',
+    ],
+  },
+  'en-b22-mandative-subjunctive': {
+    title: 'ساختار رسمی: suggest that he be …',
+    rule: 'بعد از فعل‌هایی مثل suggest، recommend، insist، demand، propose، request، ask و عبارت‌هایی مثل It is essential / vital / important that، شکل ساده‌ی فعل (بدون s، بدون زمان) می‌آید: She insisted that he apologise. منفی: that he not … . در انگلیسی بریتانیایی should + فعل ساده هم می‌آید.',
+    examples: [
+      'I suggest that she take a break.',
+      'It is essential that everyone be present.',
+      'The board demanded that the report be revised.',
+    ],
+  },
+  'en-b22-formal-conditionals': {
+    title: 'شرط رسمی: Were … to، Should you، Had I known',
+    rule: 'در متن رسمی if را برمی‌داریم و فعل کمکی را جلوی فاعل می‌آوریم: Should you need help (آینده)، Were it not for … (حال)، Had I known (گذشته). If … were to برای حالت خیالی درباره‌ی آینده است. provided / providing (that)، as long as، unless و but for هم شرط می‌سازند.',
+    examples: [
+      'Should you need any further information, please contact me.',
+      'Had I known about the delay, I would have left earlier.',
+      'If the company were to go bankrupt, thousands would lose their jobs.',
+    ],
+  },
+  'en-b22-as-if': {
+    title: 'as if و as though',
+    rule: 'as if / as though دو حالت دارد: حالت خیالی یا ناراست با گذشته (He talks as if he were the boss) و با had + اسم مفعول برای گذشته (as though she had seen a ghost)؛ و حالت واقعی‌شدنی با حال (It looks as if it is going to rain). as if to + فعل ساده هم می‌آید. Suppose / Imagine + گذشته هم برای فرض خیالی است.',
+    examples: [
+      'He talks as if he were the boss.',
+      'She looked at me as though she had seen a ghost.',
+      'It looks as if it is going to rain.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',
