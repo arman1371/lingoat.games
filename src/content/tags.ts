@@ -855,6 +855,86 @@ export const TAGS = {
     label: 'It stands to reason, It remains to be seen, Suffice it to say',
     group: 'grammar',
     emoji: '🏛️',
+  // grammar points – English C1.2 (a course for Persian speakers)
+  'en-c12-reference-chains': {
+    label: 'the former / the latter, such + noun, shell nouns',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-c12-textual-ellipsis': {
+    label: 'Gapping, to-ellipsis, VP ellipsis, not so much X as Y',
+    group: 'grammar',
+    emoji: '✂️',
+  },
+  'en-c12-locative-inversion': {
+    label: 'Here comes…, Out rushed…, On the hill stood…',
+    group: 'grammar',
+    emoji: '🧭',
+  },
+  'en-c12-comparative-inversion': {
+    label: 'as did…, than were…, so does…, neither did…',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c12-passive-patterns': {
+    label: 'have/get + O + -ing/pp, need + -ing, be to be done',
+    group: 'grammar',
+    emoji: '🛠️',
+  },
+  'en-c12-ergative-verbs': {
+    label: 'Ergative verbs: The door opened, Sales increased',
+    group: 'grammar',
+    emoji: '🔄',
+  },
+  'en-c12-conditional-alternatives': {
+    label: 'but for, without, supposing, on condition that, were it not for',
+    group: 'grammar',
+    emoji: '🔀',
+  },
+  'en-c12-conditional-nuance': {
+    label: 'if + will/would, if + should, whether or not, even if vs only if',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c12-preparatory-it': {
+    label: 'find/make/consider it + adj + to/that, take it for granted',
+    group: 'grammar',
+    emoji: '📌',
+  },
+  'en-c12-existential-there': {
+    label: 'There appears to be, There is no point -ing, There being…',
+    group: 'grammar',
+    emoji: '📍',
+  },
+  'en-c12-postpositive-adjectives': {
+    label: 'the people involved, the only solution available, matters concerned',
+    group: 'grammar',
+    emoji: '🏷️',
+  },
+  'en-c12-compound-modifiers': {
+    label: 'well-documented, far-reaching, state-of-the-art',
+    group: 'grammar',
+    emoji: '🧱',
+  },
+  'en-c12-complex-prepositions': {
+    label: 'in light of, in lieu of, with a view to -ing, by virtue of',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-c12-adj-noun-preps': {
+    label: 'averse to, conducive to, tantamount to, discrepancy between',
+    group: 'grammar',
+    emoji: '📎',
+  },
+  'en-c12-evaluative-language': {
+    label: 'tellingly, ironically, ostensibly, purportedly, evaluative framing',
+    group: 'grammar',
+    emoji: '🔍',
+  },
+  'en-c12-diplomatic-softening': {
+    label: 'I was wondering if…, It might be worth -ing, With respect…',
+    group: 'grammar',
+    emoji: '🪶',
   },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },

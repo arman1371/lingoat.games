@@ -2587,6 +2587,148 @@ export const LESSONS = {
       'It stands to reason that higher tariffs will raise retail prices.',
       'It remains to be seen whether the agreement will hold.',
       'Suffice it to say, the negotiations did not go smoothly.',
+  'en-c12-reference-chains': {
+    title: 'زنجیره‌ی ارجاع: the former / the latter و اسم‌های پوسته',
+    rule: 'برای اشاره به دو مورد قبلی، the former اولی و the latter دومی است. برای پرهیز از تکرار، از such + اسم (such measures) و اسم‌های پوسته‌ای مثل this trend، this phenomenon، these findings استفاده می‌کنیم تا کل جمله‌ی قبل را در یک عبارت اسمی جمع کنیم.',
+    examples: [
+      'We discussed funding and staffing; the former is secure, but the latter remains uncertain.',
+      'Enrolment fell sharply, and this trend alarmed the faculty.',
+      'Such measures rarely solve the root problem.',
+    ],
+  },
+  'en-c12-textual-ellipsis': {
+    title: 'حذف متنی: gapping، حذف بعد از to و not so much X as Y',
+    rule: 'برای کوتاه و روان کردن متن، بخش تکراری را حذف می‌کنیم: حذف فعل در جمله‌ی دوم (Sara chose history, and Amir physics)، نگه داشتن to به‌تنهایی (I’d love to)، حذف گروه فعلی بعد از فعل کمکی (She passed, and he did too) و الگوی not so much X as Y برای دقیق‌تر کردن توصیف.',
+    examples: [
+      'Mina reviewed the data, and Reza the bibliography.',
+      'I meant to attend the lecture, though I didn’t manage to.',
+      'It is not so much a flaw as an oversight.',
+    ],
+  },
+  'en-c12-locative-inversion': {
+    title: 'وارونگی مکانی و حرکتی: On the hill stood… و Here comes…',
+    rule: 'وقتی عبارت مکان یا جهت اول جمله می‌آید، فعل حرکتی یا حالتی می‌تواند پیش از فاعل اسمی بیاید: On the hill stood a tower، Out rushed the crowd، Here comes the train، Attached is the file. نکته: اگر فاعل ضمیر باشد وارونه نمی‌شود: Here he comes (نه Here comes he).',
+    examples: [
+      'At the edge of the forest stood an abandoned cottage.',
+      'Out burst the audience before the curtain fell.',
+      'Here she comes with the manuscript.',
+    ],
+  },
+  'en-c12-comparative-inversion': {
+    title: 'وارونگی مقایسه‌ای و سبکی: as did…، than were…، so does…',
+    rule: 'در نثر رسمی و ادبی، بعد از as و than می‌توان فعل کمکی را پیش از فاعل اسمی آورد: as did her predecessor، more copies than were expected. بعد از so و neither هم وارونگی می‌آید (so does، neither did) و Little + فعل کمکی + فاعل برای تأکید ادبی به کار می‌رود.',
+    examples: [
+      'The novel won wide praise, as did its sequel.',
+      'Fewer manuscripts survived than were listed in the catalogue.',
+      'The first edition was rare, and so was the second.',
+    ],
+  },
+  'en-c12-passive-patterns': {
+    title: 'الگوهای پیشرفته‌ی مجهول: have/get، need + -ing و be to be',
+    rule: 'have/get + مفعول + اسم مفعول برای تجربه یا اتفاق ناخواسته (She had her car stolen) و با -ing برای به حرکت درآوردن یا تحمل وضعیت (get the system running). need + -ing معنی مجهول دارد (The lock needs fixing). be + to be + اسم مفعول برای دستور یا برنامه‌ی رسمی می‌آید.',
+    examples: [
+      'The witness had his phone confiscated by the officers.',
+      'Several clauses in the contract need revising.',
+      'All evidence is to be submitted before noon.',
+    ],
+  },
+  'en-c12-ergative-verbs': {
+    title: 'فعل‌های ارگاتیو: The door opened و Sales increased',
+    rule: 'فعل‌های ارگاتیو هم متعدی به کار می‌روند و هم بدون مجهول و بدون ذکر عامل، به‌شکل لازم: The police broke up the protest → The protest broke up. فعل‌هایی مثل open، close، shatter، increase، develop، melt و dissolve وقتی تغییر خودبه‌خودی است مجهول نمی‌شوند.',
+    examples: [
+      'The glass shattered when the gavel struck the bench.',
+      'Crime rates dropped sharply over the decade.',
+      'The hearing resumed after a brief recess.',
+    ],
+  },
+  'en-c12-conditional-alternatives': {
+    title: 'جایگزین‌های if: but for، supposing، on condition that',
+    rule: 'به‌جای if می‌توان از but for / without + اسم (اگر … نبود)، supposing / assuming (فرض کنیم)، on condition that (به‌شرط اینکه)، in the event of + اسم (در صورت وقوع) و ساختارهای رسمی were it not for (حال) و had it not been for (گذشته) استفاده کرد.',
+    examples: [
+      'But for the treaty, emissions would be far higher.',
+      'Were it not for coastal wetlands, storms would cause worse damage.',
+      'We will fund the scheme on condition that targets are met.',
+    ],
+  },
+  'en-c12-conditional-nuance': {
+    title: 'ظرافت‌های شرطی: if + will/would، if + should، even if',
+    rule: 'بعد از if معمولاً will نمی‌آید، اما برای درخواست مؤدبانه یا میل/امتناع می‌آید: If you will wait here / If you would sign. if + should احتمال کم را نشان می‌دهد. whether or not یعنی چه بشود چه نشود؛ even if یعنی حتی اگر، و only if شرط انحصاری است.',
+    examples: [
+      'If you would kindly review the draft, we can proceed.',
+      'If temperatures should exceed that limit, crops will fail.',
+      'Even if rainfall returns, aquifers will recover slowly.',
+    ],
+  },
+  'en-c12-preparatory-it': {
+    title: 'ساختار مقدماتی it: find it + صفت + to/that',
+    rule: 'وقتی مفعول یک مصدر (to …) یا بند that است، بعد از فعل‌هایی مثل find، make، consider، deem و owe یک it مقدماتی می‌گذاریم: I find it vital to sleep well. عبارت‌های ثابت take it for granted that (مسلم فرض کردن) و see to it that (مطمئن شدن از) هم همین الگو را دارند.',
+    examples: [
+      'Clinicians find it essential to monitor iron levels.',
+      'Many people take it for granted that supplements are harmless.',
+      'Please see to it that the samples are chilled.',
+    ],
+  },
+  'en-c12-existential-there': {
+    title: 'ساختارهای وجودی there: There appears to be و There being…',
+    rule: 'there علاوه بر be با فعل‌هایی مثل appear/seem/happen to be می‌آید و فعل با اسمِ بعدش مطابقت می‌کند. با There is no point / use + -ing بی‌فایده بودن را می‌گوییم. There comes a time when و بند وصفی رسمی There being no alternative… نیز کاربرد سطح بالا دارند.',
+    examples: [
+      'There appear to be several side effects.',
+      'There is no point taking vitamins without a diagnosis.',
+      'There being no clear cure, doctors focused on relief.',
+    ],
+  },
+  'en-c12-postpositive-adjectives': {
+    title: 'صفت‌های پس‌اسمی: the people involved و matters concerned',
+    rule: 'برخی صفت‌ها پس از اسم می‌آیند و گاهی معنای متفاوتی می‌گیرند: the people involved (افراد درگیر)، the only solution available، matters concerned (موضوعات مربوطه، در برابر concerned parents)، the president elect و بعد از ضمیرهای something/nothing (something worth noting).',
+    examples: [
+      'All residents involved were invited to the consultation.',
+      'That is the only green corridor available in the district.',
+      'The mayor elect pledged to expand tram lines.',
+    ],
+  },
+  'en-c12-compound-modifiers': {
+    title: 'صفت‌های مرکب و خط تیره: well-documented و far-reaching',
+    rule: 'وقتی دو یا چند کلمه با هم پیش از اسم صفت می‌سازند، معمولاً خط تیره می‌گیرند: well-documented، far-reaching، thought-provoking، ill-equipped، state-of-the-art، self-defeating. بعد از فعل (مسندی) معمولاً خط تیره برداشته می‌شود، و قیدهای ختم به -ly (widely known) خط تیره ندارند.',
+    examples: [
+      'The council approved a far-reaching transit plan.',
+      'Their state-of-the-art depot runs entirely on solar power.',
+      'The findings are well documented across Europe.',
+    ],
+  },
+  'en-c12-complex-prepositions': {
+    title: 'حروف اضافه‌ی مرکب: in light of، in lieu of، with a view to',
+    rule: 'در متن رسمی و مالی حروف اضافه‌ی چندکلمه‌ای جای پیوندهای ساده را می‌گیرند: in light of (با توجه به)، in lieu of (به‌جای)، on behalf of (از طرف)، by virtue of (به‌موجب)، at the expense of (به بهای)، irrespective of (صرف‌نظر از) و with a view to + -ing (به قصدِ).',
+    examples: [
+      'In light of rising inflation, the bank paused rate cuts.',
+      'She accepted shares in lieu of an annual bonus.',
+      'They audited the accounts with a view to cutting waste.',
+    ],
+  },
+  'en-c12-adj-noun-preps': {
+    title: 'حروف اضافه‌ی ثابت پس از صفت و اسم: averse to و discrepancy between',
+    rule: 'در سطح پیشرفته هر صفت و اسم حرف اضافه‌ی ثابت خود را دارد: averse to، conducive to، tantamount to، oblivious to (+ اسم یا -ing)، penchant for، implications for و discrepancy between. اشتباه رایج این است که بعد از to فعل ساده بگذاریم، در حالی که اینجا to حرف اضافه است.',
+    examples: [
+      'Conservative lenders are averse to taking high risks.',
+      'A sudden default would be tantamount to bankruptcy.',
+      'Auditors spotted a discrepancy between the two ledgers.',
+    ],
+  },
+  'en-c12-evaluative-language': {
+    title: 'زبان نقد و قیدهای ارزیابی: tellingly، ironically، ostensibly',
+    rule: 'قیدهای نظر (comment adverbs) در آغاز یا میان جمله داوری نویسنده را منتقل می‌کنند: tellingly (به‌طرزی گویا)، ironically (از قضا)، ostensibly (در ظاهر)، purportedly (بنابر ادعا)، remarkably (به‌طرزی چشمگیر). بعد از این قیدها در آغاز جمله ویرگول می‌آید و لحن نقد را دقیق می‌کنند.',
+    examples: [
+      'Tellingly, the director omitted the final chapter from the script.',
+      'Ostensibly a thriller, the film is actually a quiet family drama.',
+      'Purportedly based on diaries, the screenplay invents most scenes.',
+    ],
+  },
+  'en-c12-diplomatic-softening': {
+    title: 'نرم‌سازی دیپلماتیک: I was wondering if… و With respect…',
+    rule: 'برای نقد محترمانه یا مخالفت حرفه‌ای، حکم مستقیم را نرم می‌کنیم: I was wondering if…، It might be worth + -ing، I’m not entirely convinced that…، With respect, I’d beg to differ و قیدهای نرم‌کننده مثل slightly، somewhat و rather. این ساختارها نقد را دقیق و مؤدبانه نگه می‌دارند.',
+    examples: [
+      'I was wondering if we might trim the opening montage.',
+      'It might be worth reconsidering the pacing in act two.',
+      'With respect, I’d beg to differ on the soundtrack.',
     ],
   },
   'fr-tu-vous': {

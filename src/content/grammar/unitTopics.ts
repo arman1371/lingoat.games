@@ -639,6 +639,29 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-c1-1-reporting': [
     { topic: 'en-c11-reporting-verbs-c1' },
     { topic: 'en-c11-impersonal-stance' },
+  // ---- English C1.2 (for Persian speakers) ----------------------------------------------------
+  'en-c1-2-cohesion': [{ topic: 'en-c12-reference-chains' }, { topic: 'en-c12-textual-ellipsis' }],
+  'en-c1-2-inversion': [
+    { topic: 'en-c12-locative-inversion' },
+    { topic: 'en-c12-comparative-inversion' },
+  ],
+  'en-c1-2-passive': [{ topic: 'en-c12-passive-patterns' }, { topic: 'en-c12-ergative-verbs' }],
+  'en-c1-2-conditionals': [
+    { topic: 'en-c12-conditional-alternatives' },
+    { topic: 'en-c12-conditional-nuance' },
+  ],
+  'en-c1-2-it-there': [{ topic: 'en-c12-preparatory-it' }, { topic: 'en-c12-existential-there' }],
+  'en-c1-2-adjectives': [
+    { topic: 'en-c12-postpositive-adjectives' },
+    { topic: 'en-c12-compound-modifiers' },
+  ],
+  'en-c1-2-prepositions': [
+    { topic: 'en-c12-complex-prepositions' },
+    { topic: 'en-c12-adj-noun-preps' },
+  ],
+  'en-c1-2-critique': [
+    { topic: 'en-c12-evaluative-language' },
+    { topic: 'en-c12-diplomatic-softening' },
   ],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
