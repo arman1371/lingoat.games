@@ -1816,6 +1816,120 @@ export const LESSONS = {
     rule: 'بعد از enjoy، like، love، hate و mind فعل با -ing می‌آید. بعد از enjoy و mind، to نمی‌آید. hope و want با to می‌آیند.',
     examples: ['I enjoy cooking.', 'She likes swimming.', 'I hope to go.'],
   },
+  // English B1.1 – written in Persian for Persian speakers
+  'en-b11-pp-vs-past': {
+    title: 'گذشته‌ی ساده یا حال کامل؟',
+    rule: 'اگر زمان مشخصِ تمام‌شده را می‌گویی (yesterday، last year، in 2019، ago) گذشته‌ی ساده بگو. اگر زمان مهم نیست و نتیجه یا تجربه تا حالا مهم است (ever، never، so far، just)، حال کامل (have + اسم مفعول) بگو.',
+    examples: [
+      'I saw him yesterday.',
+      'I have seen him today.',
+      'When did you move? / Have you ever moved?',
+    ],
+  },
+  'en-b11-for-since': {
+    title: 'for، since، already، yet، just',
+    rule: 'for + مدت (for two years)، since + نقطه‌ی شروع (since 2020). just یعنی همین الان، already یعنی «قبلاً / زودتر از انتظار» (جمله‌ی مثبت)، yet در منفی و سؤال، آخر جمله.',
+    examples: [
+      'I have lived here for ten years.',
+      'She has just left.',
+      'Have you eaten yet? Not yet.',
+    ],
+  },
+  'en-b11-pp-continuous': {
+    title: 'حال کامل استمراری',
+    rule: 'have / has been + فعل-ing برای کاری که از گذشته شروع شده و تا حالا ادامه دارد (یا تازه تمام شده و اثرش پیداست). با How long … و for / since می‌آید. فعل‌های حالت (know، like) استمراری نمی‌شوند.',
+    examples: [
+      'I have been waiting for an hour.',
+      'She has been working since nine.',
+      'It has been raining. The street is wet.',
+    ],
+  },
+  'en-b11-used-to': {
+    title: 'used to و would',
+    rule: 'used to + فعل ساده برای عادت یا وضعیتی در گذشته که دیگر وجود ندارد. منفی: didn’t use to. would فقط برای عادت‌های تکراری (نه وضعیت) می‌آید. be used to + -ing یعنی «عادت داشتن».',
+    examples: [
+      'I used to play football every day.',
+      'We would visit my grandma on Sundays.',
+      'She didn’t use to like tea.',
+    ],
+  },
+  'en-b11-past-perfect': {
+    title: 'گذشته‌ی کامل (had + اسم مفعول)',
+    rule: 'had + اسم مفعول برای کاری که پیش از یک کار دیگر در گذشته تمام شده بود. برای همه‌ی ضمیرها had است. منفی: hadn’t. سؤال: Had you …؟',
+    examples: [
+      'When I arrived, the film had started.',
+      'She hadn’t eaten, so she was hungry.',
+      'Had you met him before?',
+    ],
+  },
+  'en-b11-story-linkers': {
+    title: 'کلمه‌های ربط در داستان',
+    rule: 'ترتیب رویدادها را با at first، then، after that، meanwhile، in the end می‌گوییم. as soon as، by the time و until دو رویداد را به هم وصل می‌کنند. با by the time معمولاً کار اول را با had + اسم مفعول می‌گوییم.',
+    examples: [
+      'At first I was afraid, but in the end it was fun.',
+      'As soon as we arrived, it started to rain.',
+      'By the time I got there, he had left.',
+    ],
+  },
+  'en-b11-passive': {
+    title: 'مجهول (passive)',
+    rule: 'am / is / are / was / were + اسم مفعول. زمانی که انجام‌دهنده مهم نیست یا معلوم نیست. اگر لازم بود با by می‌آید. حال: Cars are made here. گذشته: The bridge was built in 1900.',
+    examples: [
+      'English is spoken in many countries.',
+      'The castle was built in 1250.',
+      'Were the letters sent yesterday?',
+    ],
+  },
+  'en-b11-quantifiers': {
+    title: 'few / little، plenty of، none',
+    rule: 'a few و few با شمردنی جمع، a little و little با نشمردنی. a few / a little یعنی «چند تا / کمی» (مثبت) و few / little یعنی «تقریباً هیچ» (منفی). plenty of یعنی «کلی». none جمله را کامل می‌کند، no قبل از اسم می‌آید.',
+    examples: [
+      'I have a few friends here.',
+      'We have little time.',
+      'There is plenty of milk. / There is no milk.',
+    ],
+  },
+  'en-b11-articles': {
+    title: 'a، the یا بدون حرف تعریف',
+    rule: 'a / an برای اولین بار و معمولاً یکی از چند تا. the وقتی شنونده می‌داند کدام (یا فقط یکی وجود دارد). برای حرف کلی با اسم جمع یا نشمردنی هیچ حرف تعریفی نمی‌آید: I love music. I like cats.',
+    examples: [
+      'I bought a jacket. The jacket is blue.',
+      'The sun is hot.',
+      'Prices are high. (کلی)',
+    ],
+  },
+  'en-b11-obligation': {
+    title: 'had to، be allowed to، be able to',
+    rule: 'گذشته‌ی must و have to می‌شود had to. need to یعنی «لازم است»، needn’t یعنی «لازم نیست». be allowed to یعنی «اجازه دارد» و be able to یعنی «توانستن» (برای یک بار در گذشته: was able to).',
+    examples: [
+      'I had to wait for an hour.',
+      'You aren’t allowed to park here.',
+      'She wasn’t able to come.',
+    ],
+  },
+  'en-b11-deduction': {
+    title: 'must be، might be، can’t be',
+    rule: 'برای حدس: must be (تقریباً مطمئنم که هست)، might / may / could be (شاید)، can’t be (مطمئنم نیست). با کار در جریان: must be -ing. برای گذشته: must have + اسم مفعول.',
+    examples: ['She must be tired.', 'He might be at home.', 'That can’t be true.'],
+  },
+  'en-b11-second-conditional': {
+    title: 'شرطی نوع دوم: if + گذشته، would',
+    rule: 'برای موقعیت خیالی یا غیرممکن حال: if + گذشته‌ی ساده، would + فعل ساده. بعد از if در این ساختار معمولاً were برای همه‌ی ضمیرها می‌آید: If I were you, I would wait.',
+    examples: [
+      'If I won the lottery, I would travel.',
+      'If she had more time, she would help.',
+      'If I were you, I would call him.',
+    ],
+  },
+  'en-b11-wish': {
+    title: 'I wish + گذشته',
+    rule: 'برای آرزوی چیزی که الان واقعی نیست: wish + گذشته‌ی ساده (I wish I had a car). با be معمولاً were: I wish I were taller. برای آرزو درباره‌ی کار دیگران: I wish you would …',
+    examples: [
+      'I wish I had more time.',
+      'She wishes she lived by the sea.',
+      'I wish it were summer.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

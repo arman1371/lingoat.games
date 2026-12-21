@@ -73,12 +73,13 @@ describe('English (for Persian speakers)', () => {
     expect(availableLanguages('en')).toEqual(['de', 'fr']);
   });
 
-  it('has A1 and A2 in the catalogue, all four playable', () => {
+  it('has A1, A2 and B1.1 in the catalogue, all five playable', () => {
     expect(levelsOf('en').map((l) => [l.id, l.status])).toEqual([
       ['en-a1-1', 'available'],
       ['en-a1-2', 'available'],
       ['en-a2-1', 'available'],
       ['en-a2-2', 'available'],
+      ['en-b1-1', 'available'],
     ]);
   });
 });

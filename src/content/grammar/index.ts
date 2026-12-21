@@ -14,6 +14,7 @@ import { EN11_TOPICS } from './en-a1-1';
 import { EN12_TOPICS } from './en-a1-2';
 import { EN21_TOPICS } from './en-a2-1';
 import { EN22_TOPICS } from './en-a2-2';
+import { ENB11_TOPICS } from './en-b1-1';
 import { FR11_TOPICS } from './fr-a1-1';
 import { FR11_TOPICS_B } from './fr-a1-1-b';
 import { FR22B_TOPICS } from './fr-b2-2';
@@ -72,6 +73,7 @@ export const GRAMMAR_TOPICS: readonly GrammarTopic[] = [
   ...EN12_TOPICS,
   ...EN21_TOPICS,
   ...EN22_TOPICS,
+  ...ENB11_TOPICS,
 ];
 
 /** Lookup helpers over a set of topics; the Persian overlay builds a second set from translated copies. */

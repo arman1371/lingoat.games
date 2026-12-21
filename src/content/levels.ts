@@ -133,7 +133,7 @@ const FRENCH_LEVELS: LevelMeta[] = (
   ] satisfies LevelMeta[]
 ).sort((a, b) => FRENCH_ORDER.indexOf(a.id) - FRENCH_ORDER.indexOf(b.id));
 
-/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 and A2 for now. */
+/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1, A2 and B1.1 for now. */
 const ENGLISH_LEVELS: LevelMeta[] = [
   {
     language: 'en',
@@ -166,6 +166,14 @@ const ENGLISH_LEVELS: LevelMeta[] = [
     subtitle: 'کار، تلفن، سلامت، مقایسه، شخصیت و برنامه‌ی آینده',
     status: 'available',
     load: () => import('./en-a2-2'),
+  },
+  {
+    language: 'en',
+    id: 'en-b1-1',
+    title: 'B1.1',
+    subtitle: 'خبر و تجربه، کودکی، قصه‌گویی، مجهول، خرید و شکایت، قانون و حدس، رؤیا و توصیه',
+    status: 'available',
+    load: () => import('./en-b1-1'),
   },
 ];
 

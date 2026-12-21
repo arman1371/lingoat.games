@@ -539,6 +539,15 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-a2-2-best': [{ topic: 'en-superlatives' }],
   'en-a2-2-people': [{ topic: 'en-relative-clauses' }, { topic: 'en-adverbs-manner' }],
   'en-a2-2-future': [{ topic: 'en-first-conditional' }, { topic: 'en-verb-ing' }],
+  // ---- English B1.1 (for Persian speakers) ----------------------------------------------------
+  'en-b1-1-news': [{ topic: 'en-b11-pp-vs-past' }, { topic: 'en-b11-for-since' }],
+  'en-b1-1-lately': [{ topic: 'en-b11-pp-continuous' }],
+  'en-b1-1-childhood': [{ topic: 'en-b11-used-to' }],
+  'en-b1-1-story': [{ topic: 'en-b11-past-perfect' }, { topic: 'en-b11-story-linkers' }],
+  'en-b1-1-made': [{ topic: 'en-b11-passive' }],
+  'en-b1-1-shop': [{ topic: 'en-b11-quantifiers' }, { topic: 'en-b11-articles' }],
+  'en-b1-1-travel': [{ topic: 'en-b11-obligation' }, { topic: 'en-b11-deduction' }],
+  'en-b1-1-dreams': [{ topic: 'en-b11-second-conditional' }, { topic: 'en-b11-wish' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [
