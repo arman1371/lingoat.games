@@ -1930,6 +1930,148 @@ export const LESSONS = {
       'I wish it were summer.',
     ],
   },
+  // English B1.2 – written in Persian for Persian speakers
+  'en-b12-third-conditional': {
+    title: 'شرطی نوع سوم (If I had known …)',
+    rule: 'برای گذشته‌ی خیالی (کاری که انجام نشد): If + had + اسم مفعول، would have + اسم مفعول. بعد از if هرگز would نمی‌آید. کوتاه‌شده‌ها: had → ’d، would have → would’ve.',
+    examples: [
+      'If I had studied, I would have passed.',
+      'She wouldn’t have missed the train if she had left earlier.',
+      'If they had known, they would have helped.',
+    ],
+  },
+  'en-b12-should-have': {
+    title: 'should have و shouldn’t have',
+    rule: 'should have + اسم مفعول یعنی «باید می‌کردی (ولی نکردی)»؛ shouldn’t have + اسم مفعول یعنی «نباید می‌کردی (ولی کردی)». برای پشیمانی و انتقاد از گذشته. در گفتار should’ve، نه should of. I wish / If only + had + اسم مفعول هم پشیمانی گذشته را نشان می‌دهد.',
+    examples: [
+      'You should have told me.',
+      'I shouldn’t have shouted at him.',
+      'If only I had listened!',
+    ],
+  },
+  'en-b12-reported-statements': {
+    title: 'نقل‌قول غیرمستقیم: یک قدم به عقب',
+    rule: 'وقتی فعل گزارش گذشته است (said، told me)، زمان فعل یک قدم به عقب می‌رود: am/is → was، do → did، will → would، can → could، حال کامل و گذشته‌ی ساده → had + اسم مفعول. ضمیرها هم عوض می‌شوند (I → she).',
+    examples: [
+      '“I am tired.” → She said (that) she was tired.',
+      '“I will call you.” → He said he would call me.',
+      '“We have finished.” → They said they had finished.',
+    ],
+  },
+  'en-b12-say-tell': {
+    title: 'say یا tell؟ و تغییر قیدهای زمان',
+    rule: 'tell همیشه مفعول شخصی می‌گیرد (told me)، say نه (said that …؛ said to me). در نقل غیرمستقیم قیدها عوض می‌شوند: today → that day، yesterday → the day before، tomorrow → the next day، now → then، here → there.',
+    examples: [
+      'She told me that she was busy.',
+      'He said that he would be late.',
+      '“I’ll come tomorrow.” → She said she would come the next day.',
+    ],
+  },
+  'en-b12-reported-questions': {
+    title: 'سؤال نقل‌شده و سؤال غیرمستقیم',
+    rule: 'در سؤال نقل‌شده و سؤال مؤدبانه ترتیب جمله خبری است (بدون do / did و بدون جابه‌جایی فاعل). سؤال بله / نه با if یا whether می‌آید. زمان فعل مثل نقل‌قول یک قدم به عقب می‌رود. علامت سؤال فقط وقتی کل جمله سؤال است می‌آید.',
+    examples: [
+      'She asked me where I lived.',
+      'He asked if I was ready.',
+      'Could you tell me where the station is?',
+    ],
+  },
+  'en-b12-reported-commands': {
+    title: 'دستور و درخواست نقل‌شده',
+    rule: 'tell / ask / order / remind / warn / beg + مفعول + to + فعل ساده. منفی: not to + فعل. بعد از مفعول -ing نمی‌آید. «Don’t be late» → He told me not to be late.',
+    examples: [
+      'The doctor told me to drink more water.',
+      'She asked him not to play the music so loud.',
+      'He reminded me to send the report.',
+    ],
+  },
+  'en-b12-question-tags': {
+    title: 'Question tag',
+    rule: 'تگ سؤالی آخر جمله می‌آید تا تأیید بگیری. جمله‌ی مثبت → تگ منفی؛ جمله‌ی منفی → تگ مثبت. تگ با همان فعل کمکی ساخته می‌شود (be، have، can) و اگر فعل کمکی نبود، با do. استثناها: I’m → aren’t I؟ Let’s → shall we؟ دستور → will you؟',
+    examples: ['It’s cold, isn’t it?', 'You don’t smoke, do you?', 'Let’s go, shall we?'],
+  },
+  'en-b12-so-neither': {
+    title: 'So do I و Neither do I',
+    rule: 'برای موافقت با جمله‌ی مثبت: So + فعل کمکی + فاعل (So do I). برای موافقت با جمله‌ی منفی: Neither + فعل کمکی + فاعل (Neither can I). فعل کمکی همان فعل جمله‌ی اول است (be، have، can یا do). برای مخالفت پاسخ کوتاه می‌دهیم: I don’t.',
+    examples: [
+      'A: I love jazz. B: So do I.',
+      'A: She can’t swim. B: Neither can I.',
+      'A: I like sushi. B: I don’t.',
+    ],
+  },
+  'en-b12-gerund-infinitive': {
+    title: 'فعل + -ing یا to + فعل ساده',
+    rule: 'بعضی فعل‌ها -ing می‌گیرند (enjoy، avoid، finish، mind، suggest، keep، consider)، بعضی to + فعل ساده (decide، want، hope، plan، manage، afford، promise، refuse). بعد از حرف اضافه (look forward to) -ing می‌آید. want / tell / advise / allow + مفعول + to؛ make / let + مفعول + فعل ساده.',
+    examples: ['I enjoy swimming.', 'She decided to leave.', 'The teacher made us read the text.'],
+  },
+  'en-b12-stop-remember': {
+    title: 'stop، remember و try',
+    rule: 'بعضی فعل‌ها با -ing و با to معنی متفاوت دارند. stop + -ing یعنی دست کشیدن؛ stop + to یعنی ایستادن برای انجام کاری. remember + to یعنی «یادت باشد انجام بدهی»؛ remember + -ing یعنی خاطره‌ی کاری که کردی (forget مثل آن). try + to یعنی تلاش کردن؛ try + -ing یعنی امتحان کردن.',
+    examples: ['I stopped smoking.', 'We stopped to have a coffee.', 'Remember to lock the door.'],
+  },
+  'en-b12-relative-defining': {
+    title: 'جمله‌ی موصولی محدودکننده',
+    rule: 'who / that برای آدم‌ها، which / that برای چیزها، whose برای مالکیت، where برای مکان، when برای زمان. بدون ویرگول نوشته می‌شود و برای تشخیص اسم لازم است. اگر ضمیر موصولی مفعول جمله‌ی موصولی باشد می‌توان حذفش کرد؛ اگر فاعل باشد نه.',
+    examples: [
+      'The man who lives next door is an architect.',
+      'This is the village where I grew up.',
+      'The book (which) I bought is great.',
+    ],
+  },
+  'en-b12-relative-nondefining': {
+    title: 'جمله‌ی موصولی توضیحی (با ویرگول)',
+    rule: 'اطلاعات اضافی را بین دو ویرگول می‌گذاریم. فقط who، which، whose و where؛ that و حذف ضمیر ممکن نیست. which می‌تواند کل جمله‌ی قبل را توضیح بدهد: He passed, which surprised everyone.',
+    examples: [
+      'My brother, who lives in Berlin, is a teacher.',
+      'The tower, which is in Paris, is famous.',
+      'We visited Rome, where we saw the Colosseum.',
+    ],
+  },
+  'en-b12-future-forms': {
+    title: 'will، going to و حال استمراری برای آینده',
+    rule: 'will: تصمیم لحظه‌ای، قول و پیش‌بینی نظر شخصی. be going to: قصد از پیش و پیش‌بینی بر پایه‌ی نشانه‌ی فعلی. حال استمراری: قرار قطعی با زمان و مکان معین. حال ساده برای برنامه‌ی ثابت مثل ساعت قطار.',
+    examples: [
+      'I’ll open the window.',
+      'Look at those clouds! It’s going to rain.',
+      'I’m meeting Sara at six tomorrow.',
+    ],
+  },
+  'en-b12-future-continuous': {
+    title: 'آینده‌ی استمراری و آینده‌ی کامل',
+    rule: 'will be + فعل-ing: کاری که در لحظه‌ای معین از آینده در جریان است. will have + اسم مفعول: کاری که تا زمان معینی در آینده تمام شده است (با by + زمان). منفی: won’t be doing / won’t have done.',
+    examples: [
+      'This time tomorrow I’ll be lying on a beach.',
+      'By June she will have finished her degree.',
+      'Don’t call at eight. I’ll be having dinner.',
+    ],
+  },
+  'en-b12-time-clauses': {
+    title: 'جمله‌ی زمانی آینده',
+    rule: 'بعد از when، as soon as، until، before، after، while و if برای آینده حال ساده می‌آید، نه will. will فقط در جمله‌ی اصلی می‌آید. برای کاری که قبل از زمان دیگری تمام می‌شود می‌توان حال کامل هم گفت: I’ll call you when I have arrived.',
+    examples: [
+      'I’ll call you as soon as I get home.',
+      'We won’t start until everyone arrives.',
+      'If it rains, we’ll stay at home.',
+    ],
+  },
+  'en-b12-passive-modals': {
+    title: 'مجهول با فعل‌های کمکی و مجهول استمراری',
+    rule: 'فعل کمکی + be + اسم مفعول: The screen must be repaired. گذشته: modal + have been + اسم مفعول: The invoice should have been sent. استمراری: am / is / are being + اسم مفعول (در حال انجام): My car is being repaired.',
+    examples: [
+      'The leak has to be stopped.',
+      'This jacket can’t be mended.',
+      'Your order is being prepared.',
+    ],
+  },
+  'en-b12-have-something-done': {
+    title: 'have / get something done',
+    rule: 'have (یا get) + مفعول + اسم مفعول یعنی کاری را کس دیگری برای ما انجام می‌دهد: I’m having my car repaired. همان ساختار گاهی تجربه‌ی بد را می‌گوید: She had her phone stolen. فاعل را با by نشان نمی‌دهیم مگر لازم باشد.',
+    examples: [
+      'I had my hair cut yesterday.',
+      'We’re getting the roof repaired.',
+      'He has his suit dry-cleaned every month.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

@@ -548,6 +548,22 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-b1-1-shop': [{ topic: 'en-b11-quantifiers' }, { topic: 'en-b11-articles' }],
   'en-b1-1-travel': [{ topic: 'en-b11-obligation' }, { topic: 'en-b11-deduction' }],
   'en-b1-1-dreams': [{ topic: 'en-b11-second-conditional' }, { topic: 'en-b11-wish' }],
+  // ---- English B1.2 (for Persian speakers) ----------------------------------------------------
+  'en-b1-2-regrets': [{ topic: 'en-b12-third-conditional' }, { topic: 'en-b12-should-have' }],
+  'en-b1-2-gossip': [{ topic: 'en-b12-reported-statements' }, { topic: 'en-b12-say-tell' }],
+  'en-b1-2-asking': [{ topic: 'en-b12-reported-questions' }, { topic: 'en-b12-reported-commands' }],
+  'en-b1-2-chat': [{ topic: 'en-b12-question-tags' }, { topic: 'en-b12-so-neither' }],
+  'en-b1-2-habits': [{ topic: 'en-b12-gerund-infinitive' }, { topic: 'en-b12-stop-remember' }],
+  'en-b1-2-places': [
+    { topic: 'en-b12-relative-defining' },
+    { topic: 'en-b12-relative-nondefining' },
+  ],
+  'en-b1-2-plans': [
+    { topic: 'en-b12-future-forms' },
+    { topic: 'en-b12-future-continuous' },
+    { topic: 'en-b12-time-clauses' },
+  ],
+  'en-b1-2-repairs': [{ topic: 'en-b12-passive-modals' }, { topic: 'en-b12-have-something-done' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

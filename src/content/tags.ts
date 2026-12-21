@@ -533,6 +533,64 @@ export const TAGS = {
   'en-b11-deduction': { label: 'must be, might be, can’t be', group: 'grammar', emoji: '🕵️' },
   'en-b11-second-conditional': { label: 'If + past, would', group: 'grammar', emoji: '🌠' },
   'en-b11-wish': { label: 'I wish + past', group: 'grammar', emoji: '🪄' },
+  // grammar points – English B1.2 (a course for Persian speakers)
+  'en-b12-third-conditional': {
+    label: 'If + had + pp, would have + pp',
+    group: 'grammar',
+    emoji: '🕰️',
+  },
+  'en-b12-should-have': { label: 'should have / shouldn’t have', group: 'grammar', emoji: '🙇' },
+  'en-b12-reported-statements': {
+    label: 'Reported statements (backshift)',
+    group: 'grammar',
+    emoji: '📰',
+  },
+  'en-b12-say-tell': { label: 'say or tell? Time words in reports', group: 'grammar', emoji: '🗣️' },
+  'en-b12-reported-questions': {
+    label: 'Reported and indirect questions',
+    group: 'grammar',
+    emoji: '❓',
+  },
+  'en-b12-reported-commands': { label: 'told / asked + to', group: 'grammar', emoji: '📣' },
+  'en-b12-question-tags': { label: 'Question tags (isn’t it?)', group: 'grammar', emoji: '🏷️' },
+  'en-b12-so-neither': { label: 'So do I / Neither do I', group: 'grammar', emoji: '🤝' },
+  'en-b12-gerund-infinitive': { label: 'Verb + -ing or to + verb', group: 'grammar', emoji: '🔀' },
+  'en-b12-stop-remember': {
+    label: 'stop / remember / try + -ing or to',
+    group: 'grammar',
+    emoji: '🛑',
+  },
+  'en-b12-relative-defining': {
+    label: 'who, which, whose, where (defining)',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-b12-relative-nondefining': {
+    label: 'Relative clauses with commas',
+    group: 'grammar',
+    emoji: '✂️',
+  },
+  'en-b12-future-forms': {
+    label: 'will, going to, present continuous',
+    group: 'grammar',
+    emoji: '🔮',
+  },
+  'en-b12-future-continuous': {
+    label: 'will be doing, will have done',
+    group: 'grammar',
+    emoji: '🗓️',
+  },
+  'en-b12-time-clauses': { label: 'when / as soon as + present', group: 'grammar', emoji: '⏰' },
+  'en-b12-passive-modals': {
+    label: 'Passive with modals, is being done',
+    group: 'grammar',
+    emoji: '🛠️',
+  },
+  'en-b12-have-something-done': {
+    label: 'have / get something done',
+    group: 'grammar',
+    emoji: '💇',
+  },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },
