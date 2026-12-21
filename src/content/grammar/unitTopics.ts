@@ -590,6 +590,35 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
     { topic: 'en-b21-articles-advanced' },
   ],
   'en-b2-1-workplace': [{ topic: 'en-b21-phrasal-verbs' }, { topic: 'en-b21-collocations' }],
+  // ---- English B2.2 (for Persian speakers) ----------------------------------------------------
+  'en-b2-2-inversion': [
+    { topic: 'en-b22-negative-inversion' },
+    { topic: 'en-b22-only-not-until' },
+    { topic: 'en-b22-so-such-inversion' },
+  ],
+  'en-b2-2-emphasis': [
+    { topic: 'en-b22-it-cleft' },
+    { topic: 'en-b22-wh-cleft' },
+    { topic: 'en-b22-fronting' },
+  ],
+  'en-b2-2-hedging': [{ topic: 'en-b22-hedging' }, { topic: 'en-b22-discourse-markers' }],
+  'en-b2-2-formal': [{ topic: 'en-b22-nominalisation' }, { topic: 'en-b22-formal-register' }],
+  'en-b2-2-clauses': [
+    { topic: 'en-b22-relative-advanced' },
+    { topic: 'en-b22-noun-clauses' },
+    { topic: 'en-b22-ellipsis-substitution' },
+  ],
+  'en-b2-2-idioms': [{ topic: 'en-b22-idioms' }, { topic: 'en-b22-advanced-collocations' }],
+  'en-b2-2-wordbuilding': [
+    { topic: 'en-b22-prefixes-suffixes' },
+    { topic: 'en-b22-word-families' },
+    { topic: 'en-b22-confusable-words' },
+  ],
+  'en-b2-2-subjunctive': [
+    { topic: 'en-b22-mandative-subjunctive' },
+    { topic: 'en-b22-formal-conditionals' },
+    { topic: 'en-b22-as-if' },
+  ],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

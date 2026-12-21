@@ -133,7 +133,7 @@ const FRENCH_LEVELS: LevelMeta[] = (
   ] satisfies LevelMeta[]
 ).sort((a, b) => FRENCH_ORDER.indexOf(a.id) - FRENCH_ORDER.indexOf(b.id));
 
-/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1, A2, B1 and B2.1 for now. */
+/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 to B2 (A1.1 to B2.2). */
 const ENGLISH_LEVELS: LevelMeta[] = [
   {
     language: 'en',
@@ -192,6 +192,15 @@ const ENGLISH_LEVELS: LevelMeta[] = [
       'زبان فرضی، حدس درباره‌ی گذشته، مجهول گزارشی، آینده و پیش‌بینی، پیوندها، جمله‌ی وصفی، تعیین‌کننده‌ها، افعال عبارتی',
     status: 'available',
     load: () => import('./en-b2-1'),
+  },
+  {
+    language: 'en',
+    id: 'en-b2-2',
+    title: 'B2.2',
+    subtitle:
+      'وارونگی، جمله‌ی شکافته، احتیاط در بیان، اسم‌سازی و لحن رسمی، جمله‌واره‌ها و حذف، اصطلاح‌ها، ساخت واژه، ساختارهای رسمی',
+    status: 'available',
+    load: () => import('./en-b2-2'),
   },
 ];
 

@@ -681,6 +681,100 @@ export const TAGS = {
     emoji: '🔌',
   },
   'en-b21-collocations': { label: 'make, do, take, get + noun', group: 'grammar', emoji: '🧩' },
+  // grammar points – English B2.2 (a course for Persian speakers)
+  'en-b22-negative-inversion': {
+    label: 'Never have I, Hardly … when, No sooner … than',
+    group: 'grammar',
+    emoji: '🔄',
+  },
+  'en-b22-only-not-until': {
+    label: 'Only after, Not until, Not only, Under no circumstances',
+    group: 'grammar',
+    emoji: '🚫',
+  },
+  'en-b22-so-such-inversion': {
+    label: 'So tired was he that …, Such was …',
+    group: 'grammar',
+    emoji: '🔝',
+  },
+  'en-b22-it-cleft': { label: 'It was … that / who …', group: 'grammar', emoji: '👆' },
+  'en-b22-wh-cleft': { label: 'What I need is …, All I want is …', group: 'grammar', emoji: '❓' },
+  'en-b22-fronting': {
+    label: 'Tired as she was, Much as I like …, do / did',
+    group: 'grammar',
+    emoji: '⏩',
+  },
+  'en-b22-hedging': {
+    label: 'seem, appear, tend to, arguably, somewhat',
+    group: 'grammar',
+    emoji: '🪶',
+  },
+  'en-b22-discourse-markers': {
+    label: 'having said that, by contrast, with regard to',
+    group: 'grammar',
+    emoji: '🧭',
+  },
+  'en-b22-nominalisation': {
+    label: 'decide → decision, grow → growth',
+    group: 'grammar',
+    emoji: '🏷️',
+  },
+  'en-b22-formal-register': {
+    label: 'Please find attached, I would be grateful if …',
+    group: 'grammar',
+    emoji: '👔',
+  },
+  'en-b22-relative-advanced': {
+    label: 'to whom, some of which, whose, in which',
+    group: 'grammar',
+    emoji: '🧵',
+  },
+  'en-b22-noun-clauses': {
+    label: 'what, whether, that, whatever + clause',
+    group: 'grammar',
+    emoji: '🧱',
+  },
+  'en-b22-ellipsis-substitution': {
+    label: 'one / ones, so / not, do so, if so',
+    group: 'grammar',
+    emoji: '✂️',
+  },
+  'en-b22-idioms': {
+    label: 'think outside the box, the tip of the iceberg',
+    group: 'grammar',
+    emoji: '🧊',
+  },
+  'en-b22-advanced-collocations': {
+    label: 'bitterly disappointed, reach a consensus, pose a threat',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-b22-prefixes-suffixes': {
+    label: 'il-, ir-, mis-, over-, -en, -ise',
+    group: 'grammar',
+    emoji: '🧬',
+  },
+  'en-b22-word-families': {
+    label: 'decide, decision, decisive, decisively',
+    group: 'grammar',
+    emoji: '🌳',
+  },
+  'en-b22-confusable-words': {
+    label: 'affect / effect, economic / economical',
+    group: 'grammar',
+    emoji: '🔍',
+  },
+  'en-b22-mandative-subjunctive': {
+    label: 'suggest that he be, It is essential that …',
+    group: 'grammar',
+    emoji: '🎩',
+  },
+  'en-b22-formal-conditionals': {
+    label: 'Were I to, Should you, Had I known, provided that',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-b22-as-if': { label: 'as if / as though + were / had', group: 'grammar', emoji: '🎭' },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },

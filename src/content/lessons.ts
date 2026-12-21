@@ -2254,6 +2254,196 @@ export const LESSONS = {
     rule: 'فعل‌ها با اسم‌های خاص هم‌نشین‌اند: make a decision / a mistake / a profit / progress؛ do research / homework / damage؛ take a break / responsibility / a risk؛ get the hang of / a promotion. مثل meet a deadline و draw a conclusion، همراه با اسم یاد بگیر.',
     examples: ['make a decision', 'do research', 'take a break'],
   },
+  // English B2.2 – written in Persian for Persian speakers
+  'en-b22-negative-inversion': {
+    title: 'وارونگی بعد از قید منفی: Never have I …',
+    rule: 'وقتی Never، Rarely، Seldom، Little، Hardly، Scarcely یا No sooner اول جمله می‌آید، فعل کمکی جلوی فاعل می‌آید (ترتیب سؤالی). اگر فعل کمکی نباشد do/does/did اضافه می‌شود. Hardly / Scarcely با when و No sooner با than می‌آید و هر دو با had + اسم مفعول.',
+    examples: [
+      'Never have I seen such a crowd.',
+      'Hardly had we arrived when it started to rain.',
+      'No sooner had she left than the phone rang.',
+    ],
+  },
+  'en-b22-only-not-until': {
+    title: 'Only after، Not until، Not only و Under no circumstances',
+    rule: 'بعد از Only + (after / when / then / by …)، Not until، Not only و عبارت‌های منفی مثل Under no circumstances، On no account و At no time بخش اصلی جمله وارونه می‌شود: فعل کمکی + فاعل + فعل. در Not only … but also، وارونگی فقط در بخش اول است.',
+    examples: [
+      'Only after the results came out did they notice the error.',
+      'Not until I got home did I realise I had lost my keys.',
+      'Not only did he arrive late, but he also forgot the documents.',
+    ],
+  },
+  'en-b22-so-such-inversion': {
+    title: 'So … that و Such … that با وارونگی',
+    rule: 'برای تأکید رسمی: So + صفت + be + فاعل + that … (So tired was she that …) و Such + be + اسم + that … (Such was the demand that …). در حالت عادی: so + صفت، such + a/an + صفت + اسم. بعد از So + قید، فعل کمکی جلوی فاعل می‌آید.',
+    examples: [
+      'So loud was the noise that nobody could sleep.',
+      'Such was his talent that he was signed at sixteen.',
+      'So rapidly did the company grow that it needed a new office.',
+    ],
+  },
+  'en-b22-it-cleft': {
+    title: 'It-cleft: It was … that / who …',
+    rule: 'برای برجسته کردن یک بخش جمله، آن را بعد از It is / It was می‌گذاریم و بقیه را با that (یا who برای آدم) می‌آوریم. برای زمان و مکان هم that می‌آید. It wasn’t until … that … یعنی «تازه وقتی … که …».',
+    examples: [
+      'It was my brother who broke the window.',
+      'It was in Berlin that we first met.',
+      'It wasn’t until Friday that she replied.',
+    ],
+  },
+  'en-b22-wh-cleft': {
+    title: 'Wh-cleft: What I need is …',
+    rule: 'جمله‌ی شکافته‌ی What: What + فاعل + فعل + is/was + بخش برجسته. شکل‌های مشابه: All I want is …، The thing that / The reason why … is …. بعد از All I did / All she wanted معمولاً was + فعل ساده یا to + فعل می‌آید.',
+    examples: [
+      'What I need is a long holiday.',
+      'All I want is some peace and quiet.',
+      'The reason why I called is that I need your help.',
+    ],
+  },
+  'en-b22-fronting': {
+    title: 'جلو آوردن برای تأکید: Tired as she was …',
+    rule: 'صفت + as + فاعل + فعل یعنی «هرچند» (Tired as she was, she kept working). Much as I like it … هم همین معنی را دارد. برای تأکید روی فعل از do/did استفاده می‌کنیم (I did tell you) و برای دعوت مؤدبانه Do + فعل ساده (Do let me know).',
+    examples: [
+      'Tired as she was, she kept working.',
+      'Much as I’d like to help, I haven’t got the time.',
+      'I did tell you about the meeting!',
+    ],
+  },
+  'en-b22-hedging': {
+    title: 'احتیاط در بیان: seem، appear، tend to، arguably',
+    rule: 'برای ادعای نرم‌تر از seem / appear (to)، tend to، be likely to، may / might / could، suggest / indicate و قیدهایی مثل arguably، presumably، somewhat، partly، to some extent استفاده کن. seem و appear فعل حالتی‌اند و استمراری نمی‌شوند؛ فاعل جمع فعل جمع می‌گیرد.',
+    examples: [
+      'The results seem to suggest a link.',
+      'Teenagers tend to spend more time online.',
+      'Arguably, she is the best player of her generation.',
+    ],
+  },
+  'en-b22-discourse-markers': {
+    title: 'نشانه‌های گفتمان: having said that، by contrast',
+    rule: 'نشانه‌های گفتمان بحث را سازمان می‌دهند: تضاد (having said that، nevertheless، by contrast، on the other hand)، نتیجه (as a result، therefore)، دیدگاه (as far as I’m concerned، in my view)، موضوع (with regard to، as for)، خلاصه (in a nutshell، on balance). اغلب اول جمله می‌آیند و بعدشان ویرگول.',
+    examples: [
+      'I agree it is expensive. Having said that, it is worth it.',
+      'As far as I’m concerned, the project should go ahead.',
+      'With regard to your question, the answer is yes.',
+    ],
+  },
+  'en-b22-nominalisation': {
+    title: 'اسم‌سازی: decide → decision',
+    rule: 'در نوشتار رسمی فعل یا صفت را به اسم تبدیل می‌کنیم تا جمله فشرده‌تر شود: The company expanded quickly → The rapid expansion of the company … . پسوندهای رایج: -tion، -ment، -ence، -ity، -ness، -th. نقش جمله را ببین: بعد از the و صفت‌ها اسم می‌آید.',
+    examples: [
+      'The government decided to act. → The government’s decision to act …',
+      'Prices rose sharply. → There was a sharp rise in prices.',
+      'They implemented the plan. → The implementation of the plan …',
+    ],
+  },
+  'en-b22-formal-register': {
+    title: 'لحن رسمی و عبارت‌های نامه‌نگاری',
+    rule: 'در نوشتار رسمی از واژه‌های رسمی‌تر (commence، inform، obtain)، فعل‌های کامل به‌جای عبارتی و بدون اختصار استفاده کن. عبارت‌های کلیدی: I am writing to enquire / confirm …، Please find attached …، I would be grateful if you could …، Further to …، Yours faithfully (Dear Sir or Madam) و Yours sincerely (Dear Mr Jones).',
+    examples: [
+      'I am writing to enquire about the vacancy.',
+      'Please find attached the signed contract.',
+      'I would be grateful if you could confirm receipt.',
+    ],
+  },
+  'en-b22-relative-advanced': {
+    title: 'جمله‌واره‌ی وصفی پیشرفته: to whom، some of which، whose',
+    rule: 'حرف اضافه + whom (آدم) یا which (چیز) در نوشتار رسمی: the man to whom I spoke، the house in which we live. بعد از حرف اضافه that نمی‌آید. some / many / most / both of + whom / which مقدار را اضافه می‌کند. whose مالکیت را نشان می‌دهد و which بعد از ویرگول می‌تواند به کل جمله‌ی قبل اشاره کند.',
+    examples: [
+      'The colleague to whom I sent the report has not replied.',
+      'She has two brothers, both of whom are doctors.',
+      'He passed the exam, which surprised everyone.',
+    ],
+  },
+  'en-b22-noun-clauses': {
+    title: 'جمله‌واره‌ی اسمی: what، whether، that، whatever',
+    rule: 'جمله‌واره‌ی اسمی نقش فاعل یا مفعول دارد: that (اینکه)، what (آنچه)، whether / if (آیا)، how / where / why (پرسشی) و whatever / whoever (هر … که). بعد از حرف اضافه فقط whether می‌آید. ترتیب بعد از کلمه‌ی پرسشی عادی است، نه سؤالی.',
+    examples: [
+      'What she said surprised everyone.',
+      'The decision depends on whether we can raise the money.',
+      'Whatever you decide is fine with me.',
+    ],
+  },
+  'en-b22-ellipsis-substitution': {
+    title: 'حذف و جایگزینی: one/ones، so/not، do so',
+    rule: 'برای پرهیز از تکرار: one / ones جای اسم قابل‌شمارش (the red ones)، so / not جای جمله‌واره بعد از think، hope، believe، be afraid (I hope so / I hope not)، do (so) جای فعل، و to به‌تنهایی جای مصدر (if you want to). If so / If not یعنی «اگر این‌طور است / اگر نه».',
+    examples: [
+      'I need a new phone. This one is too slow.',
+      'Will it rain? — I hope not.',
+      'You can come with us if you want to.',
+    ],
+  },
+  'en-b22-idioms': {
+    title: 'اصطلاح‌ها و عبارت‌های ثابت',
+    rule: 'اصطلاح یعنی گروهی از کلمه‌ها که معنی‌اش از معنی تک‌تک کلمه‌ها نمی‌آید (the tip of the iceberg). بیشترشان ثابت‌اند: کلمه‌ای را عوض نکن. فقط زمان فعل و ضمیر فاعل معمولاً عوض می‌شود (She cut corners. / They’ve cut corners). مناسب بودن لحن را هم در نظر بگیر.',
+    examples: [
+      'These complaints are just the tip of the iceberg.',
+      'We need to think outside the box.',
+      'It’s a storm in a teacup.',
+    ],
+  },
+  'en-b22-advanced-collocations': {
+    title: 'هم‌نشینی‌های پیشرفته: قید + صفت و فعل + اسم',
+    rule: 'قیدها فقط با صفت‌های مشخص هم‌نشین‌اند: bitterly disappointed، deeply concerned، fiercely competitive، highly recommended، absolutely delighted. فعل‌ها هم با اسم‌های مشخص می‌آیند: reach a consensus، draw a conclusion، pose a threat، bring about change، meet a deadline. ترکیب را با هم یاد بگیر.',
+    examples: [
+      'She was bitterly disappointed by the result.',
+      'The two sides finally reached a consensus.',
+      'Rising sea levels pose a threat to coastal towns.',
+    ],
+  },
+  'en-b22-prefixes-suffixes': {
+    title: 'پیشوند و پسوند',
+    rule: 'پیشوندهای منفی: un- (unfair)، in- که قبل از l، m، r به il-، im-، ir- تبدیل می‌شود (illegal، impossible، irregular)، dis- (disagree)، mis- (misunderstand). پیشوندهای دیگر: over-، under-، re-، out-. پسوند فعل‌ساز: -en (widen)، -ise / -ize (standardise)، -ify (simplify).',
+    examples: [
+      'illegal, impossible, irresponsible',
+      'misinterpret, overestimate, outnumber',
+      'widen, standardise, simplify',
+    ],
+  },
+  'en-b22-word-families': {
+    title: 'خانواده‌ی واژه: اسم، فعل، صفت، قید',
+    rule: 'از یک ریشه چند واژه با نقش‌های مختلف می‌سازیم: decide (فعل)، decision (اسم)، decisive (صفت)، decisively (قید). نقش جای خالی را از اطراف آن تشخیص بده: بعد از the / a اسم، قبل از اسم صفت، بعد از to فعل، کنار فعل قید. تکیه‌ی واژه هم گاهی عوض می‌شود.',
+    examples: [
+      'a decision, a decisive leader, to decide, decisively',
+      'success, successful, succeed, successfully',
+      'construction, constructive, construct',
+    ],
+  },
+  'en-b22-confusable-words': {
+    title: 'واژه‌های گیج‌کننده: affect/effect و …',
+    rule: 'affect فعل است (تأثیر گذاشتن) و effect اسم (اثر). economic مربوط به اقتصاد است و economical صرفه‌جو. historic تاریخ‌ساز است و historical مربوط به گذشته. principal مدیر یا اصلی است و principle اصل. lose یعنی گم کردن و loose یعنی شل. sensible معقول است و sensitive حساس.',
+    examples: [
+      'The law will affect many businesses.',
+      'The effects of the drug were obvious.',
+      'This car is very economical.',
+    ],
+  },
+  'en-b22-mandative-subjunctive': {
+    title: 'ساختار رسمی: suggest that he be …',
+    rule: 'بعد از فعل‌هایی مثل suggest، recommend، insist، demand، propose، request، ask و عبارت‌هایی مثل It is essential / vital / important that، شکل ساده‌ی فعل (بدون s، بدون زمان) می‌آید: She insisted that he apologise. منفی: that he not … . در انگلیسی بریتانیایی should + فعل ساده هم می‌آید.',
+    examples: [
+      'I suggest that she take a break.',
+      'It is essential that everyone be present.',
+      'The board demanded that the report be revised.',
+    ],
+  },
+  'en-b22-formal-conditionals': {
+    title: 'شرط رسمی: Were … to، Should you، Had I known',
+    rule: 'در متن رسمی if را برمی‌داریم و فعل کمکی را جلوی فاعل می‌آوریم: Should you need help (آینده)، Were it not for … (حال)، Had I known (گذشته). If … were to برای حالت خیالی درباره‌ی آینده است. provided / providing (that)، as long as، unless و but for هم شرط می‌سازند.',
+    examples: [
+      'Should you need any further information, please contact me.',
+      'Had I known about the delay, I would have left earlier.',
+      'If the company were to go bankrupt, thousands would lose their jobs.',
+    ],
+  },
+  'en-b22-as-if': {
+    title: 'as if و as though',
+    rule: 'as if / as though دو حالت دارد: حالت خیالی یا ناراست با گذشته (He talks as if he were the boss) و با had + اسم مفعول برای گذشته (as though she had seen a ghost)؛ و حالت واقعی‌شدنی با حال (It looks as if it is going to rain). as if to + فعل ساده هم می‌آید. Suppose / Imagine + گذشته هم برای فرض خیالی است.',
+    examples: [
+      'He talks as if he were the boss.',
+      'She looked at me as though she had seen a ghost.',
+      'It looks as if it is going to rain.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',
