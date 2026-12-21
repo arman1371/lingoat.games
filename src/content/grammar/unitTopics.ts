@@ -662,6 +662,26 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
   'en-c1-2-critique': [
     { topic: 'en-c12-evaluative-language' },
     { topic: 'en-c12-diplomatic-softening' },
+  // ---- English C2.1 (for Persian speakers) ----------------------------------------------------
+  'en-c2-1-register': [{ topic: 'en-c21-register-shift' }, { topic: 'en-c21-understatement' }],
+  'en-c2-1-rhetoric': [{ topic: 'en-c21-parallelism' }, { topic: 'en-c21-rhetorical-devices' }],
+  'en-c2-1-metaphor': [{ topic: 'en-c21-metaphor-families' }, { topic: 'en-c21-fixed-binomials' }],
+  'en-c2-1-syntax': [
+    { topic: 'en-c21-absolute-clauses' },
+    { topic: 'en-c21-extraposition-weight' },
+  ],
+  'en-c2-1-pragmatics': [
+    { topic: 'en-c21-irony-implicature' },
+    { topic: 'en-c21-vague-distancing' },
+  ],
+  'en-c2-1-modality': [
+    { topic: 'en-c21-formulaic-subjunctive' },
+    { topic: 'en-c21-modal-subtlety' },
+  ],
+  'en-c2-1-media': [{ topic: 'en-c21-headlinese' }, { topic: 'en-c21-framing-bias' }],
+  'en-c2-1-morphology': [
+    { topic: 'en-c21-neologisms-blends' },
+    { topic: 'en-c21-subtle-synonyms' },
   ],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],

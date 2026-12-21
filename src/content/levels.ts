@@ -133,7 +133,7 @@ const FRENCH_LEVELS: LevelMeta[] = (
   ] satisfies LevelMeta[]
 ).sort((a, b) => FRENCH_ORDER.indexOf(a.id) - FRENCH_ORDER.indexOf(b.id));
 
-/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 to C1 (A1.1 to C1.2). */
+/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 to C2.1. */
 const ENGLISH_LEVELS: LevelMeta[] = [
   {
     language: 'en',
@@ -219,6 +219,15 @@ const ENGLISH_LEVELS: LevelMeta[] = [
       'انسجام متن، وارونگی مکانی و سبکی، مجهول پیشرفته، شرطی فراتر از if، ساختارهای مقدماتی it و there، صفت‌های مرکب، حروف اضافه‌ی پیچیده و زبان نقد',
     status: 'available',
     load: () => import('./en-c1-2'),
+  },
+  {
+    language: 'en',
+    id: 'en-c2-1',
+    title: 'C2.1',
+    subtitle:
+      'تسلط بر سطوح زبان، بلاغت و اقناع، استعاره‌های مفهومی، معماری نحو، کنایه و معناشناسی ضمنی، وجه التزامی ثابت، زبان تیترها و ظرافت واژگانی',
+    status: 'available',
+    load: () => import('./en-c2-1'),
   },
 ];
 

@@ -2729,6 +2729,149 @@ export const LESSONS = {
       'I was wondering if we might trim the opening montage.',
       'It might be worth reconsidering the pacing in act two.',
       'With respect, I’d beg to differ on the soundtrack.',
+  // English C2.1 – written in Persian for Persian speakers
+  'en-c21-register-shift': {
+    title: 'تغییر سطح زبان: ask / question / interrogate و قیدهای رسمی',
+    rule: 'در انگلیسی سه‌گانه‌های ریشه‌ای لحن را عوض می‌کنند: واژه‌ی آنگلوساکسون روزمره است (ask، end)، واژه‌ی فرانسوی خنثی‌تر (question، finish)، و واژه‌ی لاتینی رسمی و دقیق (interrogate، terminate). قیدهای رسمی مثل whereby (که از طریق آن)، hitherto (تاکنون) و thereafter (پس از آن) در متون حقوقی و علمی می‌آیند.',
+    examples: [
+      'ask (روزمره) · question (خنثی) · interrogate (رسمی)',
+      'A scheme whereby residents share solar power.',
+      'Hitherto unknown manuscripts surfaced in the archive.',
+    ],
+  },
+  'en-c21-understatement': {
+    title: 'کم‌گویی و نفیِ ضد: not unimpressive، hardly ideal',
+    rule: 'در انگلیسیِ مودبانه و طنزآمیز، به‌جای صفت تند از نفیِ ضد (litotes: not unimpressive، no small feat) یا کم‌گویی (meiosis: hardly ideal، rather unfortunate، a touch ambitious) استفاده می‌کنند. معنی واقعی معمولاً بسیار قوی‌تر از ظاهر جمله است.',
+    examples: [
+      'Her debut novel is not unimpressive.',
+      'Losing the main server before launch is hardly ideal.',
+      'Finishing the project on time was no small feat.',
+    ],
+  },
+  'en-c21-parallelism': {
+    title: 'توازن نحوی: سه‌گانه، تضاد و تقارن معکوس',
+    rule: 'در نثر فاخر و سخنرانی، بخش‌های هم‌تراز شکل دستوری یکسان می‌گیرند: سه‌گانه (tricolon) سه بخش هم‌وزن می‌سازد، تضاد (antithesis) دو مفهوم روبه‌رو را کنار هم می‌گذارد، و تقارن معکوس (chiasmus) ترتیب را برمی‌گرداند (A–B / B–A). برهم‌زدن شکل دستوری ریتم جمله را می‌شکند.',
+    examples: [
+      'We came to listen, to learn, and to act.',
+      'Patience builds trust; haste destroys it.',
+      'Ask not what the plan promises, but what you promise the plan.',
+    ],
+  },
+  'en-c21-rhetorical-devices': {
+    title: 'پرسش بلاغی و امتیازدهی رسمی',
+    rule: 'پرسش بلاغی برای اقناع است نه جواب گرفتن. برای پذیرشِ مؤدبانه‌ی بخشی از حرف مقابل و ردِ نتیجه‌اش از عبارت‌های ثابت می‌آورند: Be that as it may، Far be it from me to + فعل ساده، Tempting though it is، و Much though one might wish.',
+    examples: [
+      'Be that as it may, the budget still falls short.',
+      'Far be it from me to question the committee’s motives.',
+      'Tempting though it is to delay, we must vote today.',
+    ],
+  },
+  'en-c21-metaphor-families': {
+    title: 'خانواده‌های استعاره در اقتصاد و گفتمان عمومی',
+    rule: 'گفتمان اقتصادی و خبری بر استعاره‌های منظم تکیه دارد: دریا و آب (weather the storm، watershed، ripple effect)، معماری (bolster، erode، cornerstone)، مسیر (bottleneck، roadmap) و نبرد (spearhead، fend off). در یک جمله، استعاره‌های ناهماهنگ را با هم قاطی نکن.',
+    examples: [
+      'Small exporters struggled to weather the storm.',
+      'Chronic inflation can erode public confidence.',
+      'A single port strike caused a ripple effect across Europe.',
+    ],
+  },
+  'en-c21-fixed-binomials': {
+    title: 'جفت‌واژه‌های ثابت: by and large، null and void',
+    rule: 'جفت‌واژه‌های ثابت (binomials) دو واژه‌اند که با and یا or با ترتیب تغییرناپذیر کنار هم می‌آیند: by and large (به‌طور کلی)، null and void (باطل)، pros and cons، wear and tear، trial and error، far and wide، part and parcel، safe and sound. جای دو کلمه عوض نمی‌شود.',
+    examples: [
+      'By and large, the reforms met expectations.',
+      'The unsigned clause was declared null and void.',
+      'Occasional setbacks are part and parcel of research.',
+    ],
+  },
+  'en-c21-absolute-clauses': {
+    title: 'جمله‌واره‌ی مطلق: Weather permitting، That said',
+    rule: 'جمله‌واره‌ی مطلق (nominative absolute) فاعلِ جداگانه‌ی خودش را همراه با صفت فاعلی/مفعولی یا صفت می‌آورد، بدون فعلِ صرف‌شده: Weather permitting، All things considered، The deal having been signed، Eyes fixed on the screen، That said. برای فشرده‌سازی رسمی به کار می‌رود.',
+    examples: [
+      'Weather permitting, the ceremony will take place outdoors.',
+      'The contract having been signed, work began immediately.',
+      'All things considered, the merger proved remarkably smooth.',
+    ],
+  },
+  'en-c21-extraposition-weight': {
+    title: 'وزنِ پایان جمله و برون‌نهادن (Extraposition)',
+    rule: 'در انگلیسیِ طبیعی، بخش طولانی و سنگین به آخر جمله می‌رود (end-weight). به‌جای فاعلِ سنگینِ That-clause، از It ساختگی استفاده می‌کنیم: It surprised us that he resigned. البته در متنِ بسیار رسمی، That + بند در جایگاه فاعل هم ممکن است و فعلش مفرد است.',
+    examples: [
+      'It remains unclear whether the algorithm scales safely.',
+      'We find it remarkable that the model passed every audit.',
+      'That the dataset was incomplete soon became evident.',
+    ],
+  },
+  'en-c21-irony-implicature': {
+    title: 'کنایه و معنای ضمنی: As if…، Tell me about it',
+    rule: 'در کاربست‌شناسی، گوینده اغلب معنای اصلی را غیرمستقیم می‌رساند. عبارت‌هایی مثل As if … (اصلاً محال است!)، Don’t tell me … (نگو که دوباره …)، Not that I’m complaining (کنایه‌آمیز) و Tell me about it (دقیقاً می‌فهمم، خودم کشیده‌ام!) لحن طنز یا شکایت ظریف می‌سازند.',
+    examples: [
+      'As if anyone actually reads a forty-page policy memo.',
+      'Don’t tell me the printer jammed five minutes before the pitch.',
+      'The commute was brutal today. — Tell me about it!',
+    ],
+  },
+  'en-c21-vague-distancing': {
+    title: 'فاصله‌گذاری و بیان غیرقطعی: so to speak، as it were',
+    rule: 'برای فاصله گرفتن از دقتِ لفظیِ یک تعبیر یا نقل غیرمستقیم، از نشانه‌های فاصله‌گذاری استفاده می‌کنیم: so to speak و as it were (به‌اصطلاح)، in a manner of speaking (به‌نوعی)، loosely speaking (به‌طور کلی)، or words to that effect (یا چیزی به این مضمون)، و supposedly (به‌ظاهر/ادعا می‌شود).',
+    examples: [
+      'He was asked to step down, or words to that effect.',
+      'The new director is, as it were, the architect of the turnaround.',
+      'The update was supposedly tested before release.',
+    ],
+  },
+  'en-c21-formulaic-subjunctive': {
+    title: 'وجه التزامی ثابت: Suffice it to say، Come what may',
+    rule: 'برخی عبارت‌های کهن شکل ساده‌ی التزامی (فعل بدون s و بدون زمان) را حفظ کرده‌اند و تغییرپذیر نیستند: Suffice it to say (همین بس که)، Come what may (هرچه پیش آید)، Be that as it may، Far be it from me، Heaven forbid، Lest we forget (مبادا فراموش کنیم) و So be it.',
+    examples: [
+      'Suffice it to say, the clinical trial exceeded expectations.',
+      'Come what may, patient confidentiality comes first.',
+      'Lest we forget, earlier vaccines took decades to develop.',
+    ],
+  },
+  'en-c21-modal-subtlety': {
+    title: 'ظرافت‌های وجهی: might as well، would rather have، dare / need',
+    rule: 'may/might as well یعنی «حالا که این‌طور شد، بهتر است …». would rather have + اسم مفعول حسرت انتخابی در گذشته است. should happen to احتمال کم در شرط رسمی است. dare و need در جمله‌ی منفی و پرسشیِ رسمی می‌توانند بی‌نیاز از do به‌عنوان نیمه‌وجهی بیایند: Need we ask? / Dare I say…',
+    examples: [
+      'Since the clinic is closed, we might as well call tomorrow.',
+      'I would rather have consulted a specialist earlier.',
+      'Need we repeat the dosage if symptoms subside?',
+    ],
+  },
+  'en-c21-headlinese': {
+    title: 'دستور تیترها: حال ساده برای گذشته و مصدر برای آینده',
+    rule: 'تیترهای خبری برای صرفه‌جویی در فضا قوانین خاص دارند: حال ساده برای رویداد گذشته (Minister quits)، مصدر با to برای آینده (Bank to cut rates)، حذف حروف تعریف و فعل be (Bridge damaged)، و فعل‌های کوتاه و پرانرژی مثل vow (قول دادن)، slam (تاختن به)، spark (برپا کردن)، bid (تلاش)، axe (حذف کردن).',
+    examples: [
+      'Central Bank to Hike Rates Amid Inflation Fears',
+      'Opposition Slams Tax Bill as Talks Stall',
+      'Tech Giant Axes 400 Roles in Cost-Cutting Drive',
+    ],
+  },
+  'en-c21-framing-bias': {
+    title: 'قاب‌بندی خبری و پیش‌فرض: claim در برابر reveal',
+    rule: 'انتخاب فعل گزارشگر جهت‌گیری نویسنده را نشان می‌دهد: reveal و confirm گزارش را حقیقت فرض می‌کنند، claim و allege تردید می‌اندازند، admit و concede پذیرشِ ناخوشایند را القا می‌کنند، و point out / explain خنثی‌ترند. قید allegedly برای اتهام اثبات‌نشده و reportedly برای نقلِ منابع است.',
+    examples: [
+      'Auditors revealed three undisclosed accounts. (قطعی)',
+      'The spokesperson claimed the leak was harmless. (با تردید)',
+      'The firm allegedly ignored safety warnings.',
+    ],
+  },
+  'en-c21-neologisms-blends': {
+    title: 'واژه‌سازی نوین: آمیخته‌ها، تغییر نقش و پیشوندهای زایا',
+    rule: 'انگلیسیِ معاصر با سه روش واژه می‌سازد: آمیخته‌سازی (blends: fintech، netizen، infodemic)، تغییر نقش بدون پسوند (conversion: to spearhead، to greenlight، to benchmark)، و پیشوندهای زایا مثل meta- (فرا)، pseudo- (شبه)، quasi- (نیمه/به‌ظاهر) و hyper- (بیش‌ازحد).',
+    examples: [
+      'The board greenlit the prototype after benchmarking competitors.',
+      'A quasi-autonomous network handles routine alerts.',
+      'Hyper-personalised feeds can trap users in echo chambers.',
+    ],
+  },
+  'en-c21-subtle-synonyms': {
+    title: 'بار معنایی مترادف‌ها: frugal در برابر stingy',
+    rule: 'دو واژه‌ی هم‌معنی از نظر معنای پایه (denotation) اغلب بار احساسیِ متفاوتی (connotation) دارند: frugal (صرفه‌جو، مثبت) در برابر stingy (خسیس، منفی)؛ assertive/pushy؛ renowned/notorious؛ candid/blunt؛ meticulous/pedantic. در سطح C2 انتخاب درستِ بار معنایی حیاتی است.',
+    examples: [
+      'She is frugal with resources, not stingy.',
+      'His candid critique helped, whereas hers felt needlessly blunt.',
+      'A meticulous editor catches errors; a pedantic one stalls progress.',
     ],
   },
   'fr-tu-vous': {

@@ -935,6 +935,86 @@ export const TAGS = {
     label: 'I was wondering if…, It might be worth -ing, With respect…',
     group: 'grammar',
     emoji: '🪶',
+  // grammar points – English C2.1 (a course for Persian speakers)
+  'en-c21-register-shift': {
+    label: 'Register shift: ask / question / interrogate, whereby',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c21-understatement': {
+    label: 'Litotes & meiosis: not unimpressive, hardly ideal',
+    group: 'grammar',
+    emoji: '🫖',
+  },
+  'en-c21-parallelism': {
+    label: 'Tricolon, antithesis, chiasmus & parallel clauses',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c21-rhetorical-devices': {
+    label: 'Rhetorical questions & formal concessions',
+    group: 'grammar',
+    emoji: '🎙️',
+  },
+  'en-c21-metaphor-families': {
+    label: 'Conceptual metaphors: weather the storm, erode, bolster',
+    group: 'grammar',
+    emoji: '🌊',
+  },
+  'en-c21-fixed-binomials': {
+    label: 'Fixed binomials: by and large, null and void',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-c21-absolute-clauses': {
+    label: 'Nominative absolutes: Weather permitting, That said',
+    group: 'grammar',
+    emoji: '🏛️',
+  },
+  'en-c21-extraposition-weight': {
+    label: 'End-weight, extraposition & That-clause subjects',
+    group: 'grammar',
+    emoji: '🏋️',
+  },
+  'en-c21-irony-implicature': {
+    label: 'Irony & implicature: As if…, Tell me about it',
+    group: 'grammar',
+    emoji: '😏',
+  },
+  'en-c21-vague-distancing': {
+    label: 'Distancing: so to speak, as it were, supposedly',
+    group: 'grammar',
+    emoji: '🌫️',
+  },
+  'en-c21-formulaic-subjunctive': {
+    label: 'Formulaic subjunctive: Suffice it to say, Come what may',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-c21-modal-subtlety': {
+    label: 'might as well, would rather have, dare / need',
+    group: 'grammar',
+    emoji: '🎛️',
+  },
+  'en-c21-headlinese': {
+    label: 'Headlinese: present for past, to-inf for future',
+    group: 'grammar',
+    emoji: '🗞️',
+  },
+  'en-c21-framing-bias': {
+    label: 'Framing & reporting verbs: claim vs reveal, allegedly',
+    group: 'grammar',
+    emoji: '🔎',
+  },
+  'en-c21-neologisms-blends': {
+    label: 'Blends, conversion & prefixes (meta-, quasi-, hyper-)',
+    group: 'grammar',
+    emoji: '🧪',
+  },
+  'en-c21-subtle-synonyms': {
+    label: 'Connotation: frugal/stingy, candid/blunt, meticulous/pedantic',
+    group: 'grammar',
+    emoji: '🎨',
   },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
