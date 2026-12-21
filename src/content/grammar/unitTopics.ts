@@ -564,6 +564,32 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
     { topic: 'en-b12-time-clauses' },
   ],
   'en-b1-2-repairs': [{ topic: 'en-b12-passive-modals' }, { topic: 'en-b12-have-something-done' }],
+  // ---- English B2.1 (for Persian speakers) ----------------------------------------------------
+  'en-b2-1-hypothetical': [
+    { topic: 'en-b21-mixed-conditionals' },
+    { topic: 'en-b21-wish-if-only' },
+    { topic: 'en-b21-would-rather' },
+  ],
+  'en-b2-1-detective': [{ topic: 'en-b21-past-deduction' }, { topic: 'en-b21-could-needn-have' }],
+  'en-b2-1-reports': [{ topic: 'en-b21-passive-reporting' }, { topic: 'en-b21-causatives' }],
+  'en-b2-1-forecast': [
+    { topic: 'en-b21-future-perfect-continuous' },
+    { topic: 'en-b21-be-to-about-to' },
+    { topic: 'en-b21-forecast-verbs' },
+  ],
+  'en-b2-1-contrast': [
+    { topic: 'en-b21-concession' },
+    { topic: 'en-b21-cause-result' },
+    { topic: 'en-b21-purpose' },
+  ],
+  'en-b2-1-clauses': [{ topic: 'en-b21-participle-clauses' }, { topic: 'en-b21-reduced-relative' }],
+  'en-b2-1-nouns': [
+    { topic: 'en-b21-both-either-neither' },
+    { topic: 'en-b21-each-every-whole' },
+    { topic: 'en-b21-adjective-order' },
+    { topic: 'en-b21-articles-advanced' },
+  ],
+  'en-b2-1-workplace': [{ topic: 'en-b21-phrasal-verbs' }, { topic: 'en-b21-collocations' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

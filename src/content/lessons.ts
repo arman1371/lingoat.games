@@ -2072,6 +2072,188 @@ export const LESSONS = {
       'He has his suit dry-cleaned every month.',
     ],
   },
+  // English B2.1 – written in Persian for Persian speakers
+  'en-b21-mixed-conditionals': {
+    title: 'شرطی مختلط',
+    rule: 'برای ترکیب گذشته و حال: If + had + اسم مفعول، would + فعل ساده (علتِ گذشته، نتیجه‌ی حال) یا If + گذشته‌ی ساده، would have + اسم مفعول (حالتِ دائمی، نتیجه‌ی گذشته). بعد از if هرگز would نمی‌آید.',
+    examples: [
+      'If I had taken that job, I would be rich now.',
+      'If she were more careful, she wouldn’t have broken it.',
+      'I wouldn’t be here if you hadn’t invited me.',
+    ],
+  },
+  'en-b21-wish-if-only': {
+    title: 'wish و If only: گلایه و آرزو',
+    rule: 'حال و آینده‌ی خیالی: wish / If only + گذشته‌ی ساده (could). گلایه از رفتار دیگران یا آرزوی تغییر: wish + فاعل + would. پشیمانی از گذشته: wish + had + اسم مفعول. بعد از wish حال ساده و will نمی‌آید، و برای کار خودمان I wish I would نمی‌گوییم.',
+    examples: ['I wish I had a car.', 'I wish you would stop talking.', 'If only I had listened!'],
+  },
+  'en-b21-would-rather': {
+    title: 'I’d rather و It’s time',
+    rule: 'وقتی فاعل یکی است: I’d rather + فعل ساده. وقتی فاعل دوم داریم: I’d rather you + گذشته‌ی ساده (معنی حال). It’s time + فاعل + گذشته‌ی ساده (معنی حال) یا It’s time to + فعل ساده. about / high نشانه‌ی انتقاد است.',
+    examples: [
+      'I’d rather walk.',
+      'I’d rather you didn’t smoke.',
+      'It’s about time you tidied your room.',
+    ],
+  },
+  'en-b21-past-deduction': {
+    title: 'حدس درباره‌ی گذشته: must have، can’t have، might have',
+    rule: 'must have + اسم مفعول: تقریباً مطمئنم که شده. can’t / couldn’t have + اسم مفعول: تقریباً مطمئنم که نشده. might / may / could have + اسم مفعول: شاید شده. برای کار در جریان: must have been + -ing. در گفتار must’ve، نه must of.',
+    examples: [
+      'She must have forgotten her keys.',
+      'He can’t have stolen it.',
+      'They might have missed the train.',
+    ],
+  },
+  'en-b21-could-needn-have': {
+    title: 'could have، ought to have و needn’t have',
+    rule: 'could have + اسم مفعول: می‌توانست بشود ولی نشد. ought to have + اسم مفعول: باید می‌شد (مثل should have). needn’t have + اسم مفعول: کردی ولی لازم نبود. didn’t need to + فعل ساده: لازم نبود (و احتمالاً نکردی). بعد از ought همیشه to می‌آید.',
+    examples: [
+      'You could have been killed!',
+      'You ought to have apologised.',
+      'I needn’t have bought a ticket.',
+    ],
+  },
+  'en-b21-passive-reporting': {
+    title: 'مجهولِ گزارشی: It is said that … / He is said to …',
+    rule: 'برای باور و خبر عمومی: It is said / believed / thought / reported / expected that + جمله، یا فاعل + is said / believed … + to + فعل ساده (همزمان)، to be + -ing (در جریان)، to have + اسم مفعول (قبل از آن). بعد از to نباید had بیاید و با that فاعل دوباره نمی‌آید.',
+    examples: [
+      'It is believed that the painting is a fake.',
+      'The minister is reported to have resigned.',
+      'He is said to be very rich.',
+    ],
+  },
+  'en-b21-causatives': {
+    title: 'ساختارهای سببی: make، let، have، get، allow',
+    rule: 'make / let / have + مفعول + فعل ساده (بدون to). get / force / allow / persuade + مفعول + to + فعل. در مجهول: be made to + فعل، be allowed to + فعل (let مجهول ندارد). make معمولاً اجبار، get راضی کردن و have سفارش رسمی کار است.',
+    examples: [
+      'The teacher made us rewrite it.',
+      'My parents never let me stay out late.',
+      'She got her brother to lend her his car.',
+    ],
+  },
+  'en-b21-future-perfect-continuous': {
+    title: 'آینده‌ی کامل استمراری (will have been doing)',
+    rule: 'will have been + فعل-ing مدتِ کاری را نشان می‌دهد که تا زمانی در آینده ادامه داشته (با by و for). برای نتیجه‌ی تمام‌شده will have + اسم مفعول. فعل‌های حالتی استمراری نمی‌شوند: will have known، will have been.',
+    examples: [
+      'By June I will have been working here for ten years.',
+      'By the time you wake up, I will have been driving for three hours.',
+      'By midnight the shop will have closed.',
+    ],
+  },
+  'en-b21-be-to-about-to': {
+    title: 'be to، be about to، be due to، be bound to',
+    rule: 'be to: برنامه‌ی رسمی یا دستور. be about to: چند لحظه‌ی دیگر (با ساعت مشخص نمی‌آید). be due to: طبق جدول و برنامه. be bound / likely / sure to: اطمینان یا احتمال. was to و was about to آینده را از دید گذشته می‌گویند.',
+    examples: [
+      'The film is about to start.',
+      'The train is due to arrive at six.',
+      'She is bound to pass.',
+    ],
+  },
+  'en-b21-forecast-verbs': {
+    title: 'hope، expect، predict، anticipate',
+    rule: 'hope + to / that؛ بعد از hope مفعول + to نمی‌آید. expect + مفعول + to + فعل. predict that + will. anticipate + اسم یا -ing. look forward to + -ing (to حرف اضافه است). جواب کوتاه: I hope so / I hope not.',
+    examples: [
+      'I’m hoping to get a promotion.',
+      'We expect her to arrive tomorrow.',
+      'I’m looking forward to seeing you.',
+    ],
+  },
+  'en-b21-concession': {
+    title: 'تضاد: although، despite، whereas، however',
+    rule: 'although / even though + جمله (و بدون but). despite / in spite of + اسم یا -ing. despite the fact that + جمله. whereas / while برای مقایسه‌ی دو چیز متضاد. however / nevertheless / nonetheless جمله‌ی جدید را شروع می‌کنند و بعدشان ویرگول می‌آید. However + صفت یعنی «هر قدر هم».',
+    examples: [
+      'Although it was raining, we went out.',
+      'Despite the rain, we went out.',
+      'The tickets were expensive. Nevertheless, we went.',
+    ],
+  },
+  'en-b21-cause-result': {
+    title: 'علت و نتیجه: because of، so … that، as a result',
+    rule: 'because / since / as + جمله. because of / due to / owing to + اسم. so + صفت + that. such + a + صفت + اسم + that. در ابتدای جمله‌ی جدید: as a result، therefore، consequently. قبل از صفت تنها so می‌آید و قبل از a + صفت + اسم such.',
+    examples: [
+      'The match was cancelled because of the snow.',
+      'The soup was so hot that I couldn’t eat it.',
+      'It was such a good film that we watched it twice.',
+    ],
+  },
+  'en-b21-purpose': {
+    title: 'هدف: in order to، so that، so as not to',
+    rule: 'وقتی فاعل یکی است: to / in order to / so as to + فعل ساده (منفی: in order not to، so as not to). وقتی فاعل فرق دارد: so that + فاعل + can / could / will / would + فعل. کاربرد شیء: for + -ing. محض احتیاط: in case + جمله.',
+    examples: [
+      'I’m learning English to get a better job.',
+      'Speak slowly so that everyone can understand.',
+      'Take an umbrella in case it rains.',
+    ],
+  },
+  'en-b21-participle-clauses': {
+    title: 'جمله‌ی وصفی: Walking …, Having done …, Built in …',
+    rule: 'دو کار با یک فاعل را کوتاه می‌کند. -ing: کار همزمان یا علت. Having + اسم مفعول: کار قبلی. اسم مفعول: معنی مجهول. منفی: Not + -ing. فاعل جمله‌ی وصفی همان فاعل جمله‌ی اصلی است. بعد از while، after، before می‌توان -ing آورد.',
+    examples: [
+      'Walking along the beach, I found a shell.',
+      'Having finished the exam, she left.',
+      'Built in 1880, the hotel is now a museum.',
+    ],
+  },
+  'en-b21-reduced-relative': {
+    title: 'جمله‌ی موصولی کوتاه‌شده',
+    rule: 'who / which + فعل معلوم → -ing (the man sitting there). who / which + مجهول → اسم مفعول (the cars made in Germany). بعد از the first / last / only و something / nothing می‌توان to + فعل ساده گذاشت (the first woman to win).',
+    examples: [
+      'The man sitting next to the window is my uncle.',
+      'Most of the cars made in Germany are exported.',
+      'She was the first woman to win the prize.',
+    ],
+  },
+  'en-b21-both-either-neither': {
+    title: 'both، either، neither',
+    rule: 'برای دو چیز: both (هر دو، فعل جمع)، either (هر کدام از دو، مفرد)، neither (هیچ‌کدام، مفرد). both … and، either … or، neither … nor. neither خودش منفی است. در جمله‌ی منفی I don’t like either of them. برای بیش از دو: all، any، none.',
+    examples: [
+      'Both of my parents are teachers.',
+      'Neither of the answers is correct.',
+      'I don’t like either of the films.',
+    ],
+  },
+  'en-b21-each-every-whole': {
+    title: 'each، every، all، whole، none',
+    rule: 'every + اسم مفرد؛ each (of) یک‌به‌یک؛ all + اسم جمع یا ناشمارا؛ the whole + اسم مفرد (the whole day)؛ none of + جمع. فاصله‌ی منظم: every two hours. نمی‌گوییم the all day و every of.',
+    examples: [
+      'Every room has a sea view.',
+      'I spent the whole day cleaning.',
+      'All the guests enjoyed the party.',
+    ],
+  },
+  'en-b21-adjective-order': {
+    title: 'ترتیب صفت‌ها و گروه اسمی',
+    rule: 'ترتیب صفت‌ها: نظر، اندازه، سن، شکل، رنگ، منشأ، جنس، کاربرد، بعد اسم. اسمی که صفت می‌شود مفرد است: a twelve-hour flight، a winter coat. بین صفت‌های هم‌رده می‌توان ویرگول گذاشت.',
+    examples: [
+      'a lovely old Italian leather bag',
+      'a big white wooden house',
+      'a twelve-hour flight',
+    ],
+  },
+  'en-b21-articles-advanced': {
+    title: 'حرف تعریف: موارد پیشرفته',
+    rule: 'the + صفت برای گروه آدم‌ها (the rich). the با کشورهای جمع و مجموعه‌ها (the Netherlands، the Alps). a / an به صدا بستگی دارد (an hour، a university). تعجب: What a lovely surprise! نیم: half an hour. ساختار The more …, the better … با the.',
+    examples: [
+      'The rich should pay more tax.',
+      'We’re flying to the Netherlands.',
+      'What a lovely surprise!',
+    ],
+  },
+  'en-b21-phrasal-verbs': {
+    title: 'افعال عبارتی: جداشدنی و جدانشدنی',
+    rule: 'فعل + ذره. جداشدنی: مفعول اسم می‌تواند وسط یا آخر بیاید، ولی ضمیر باید وسط باشد (turn it off). جدانشدنی: ذره بعد از فعل می‌ماند (look after her). سه‌قسمتی‌ها جدانشدنی‌اند (put up with، run out of، look forward to). معنی را معمولاً باید حفظ کرد.',
+    examples: [
+      'Please back them up.',
+      'She looks after her grandmother.',
+      'We’ve run out of paper.',
+    ],
+  },
+  'en-b21-collocations': {
+    title: 'هم‌نشینی‌ها: make، do، take، get',
+    rule: 'فعل‌ها با اسم‌های خاص هم‌نشین‌اند: make a decision / a mistake / a profit / progress؛ do research / homework / damage؛ take a break / responsibility / a risk؛ get the hang of / a promotion. مثل meet a deadline و draw a conclusion، همراه با اسم یاد بگیر.',
+    examples: ['make a decision', 'do research', 'take a break'],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

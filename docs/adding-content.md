@@ -80,7 +80,7 @@ two shared test harnesses (`content.test.ts`, `playability.test.tsx`), plus Fren
 
 ## A new language level (English, for Persian speakers)
 
-`src/content/en-a1-1/` is the worked example (A1.1; A1.2 follows the same layout in `src/content/en-a1-2/`; `src/content/en-a2-1/` reuses its helpers; A2.2 in `src/content/en-a2-2/`, B1.1 in `src/content/en-b1-1/` and B1.2 in `src/content/en-b1-2/` do too). It follows
+`src/content/en-a1-1/` is the worked example (A1.1; A1.2 follows the same layout in `src/content/en-a1-2/`; `src/content/en-a2-1/` reuses its helpers; A2.2 in `src/content/en-a2-2/`, B1.1 in `src/content/en-b1-1/`, B1.2 in `src/content/en-b1-2/` and B2.1 in `src/content/en-b2-1/` do too). It follows
 the French layout (`index.ts`, `helpers.ts`, one file per unit, the two shared test harnesses) with these differences:
 
 - The course is for Persian speakers, so **everything the learner reads is Persian**: vocabulary meanings (the `en` field),

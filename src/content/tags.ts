@@ -591,6 +591,96 @@ export const TAGS = {
     group: 'grammar',
     emoji: '💇',
   },
+  // grammar points – English B2.1 (a course for Persian speakers)
+  'en-b21-mixed-conditionals': {
+    label: 'If + had + pp, would + verb',
+    group: 'grammar',
+    emoji: '🌀',
+  },
+  'en-b21-wish-if-only': {
+    label: 'wish / If only + past, would, had',
+    group: 'grammar',
+    emoji: '🪄',
+  },
+  'en-b21-would-rather': { label: 'I’d rather, It’s time + past', group: 'grammar', emoji: '⚖️' },
+  'en-b21-past-deduction': {
+    label: 'must / can’t / might + have + pp',
+    group: 'grammar',
+    emoji: '🕵️',
+  },
+  'en-b21-could-needn-have': {
+    label: 'could have, ought to have, needn’t have',
+    group: 'grammar',
+    emoji: '🔙',
+  },
+  'en-b21-passive-reporting': {
+    label: 'It is said that, He is said to',
+    group: 'grammar',
+    emoji: '🗞️',
+  },
+  'en-b21-causatives': {
+    label: 'make, let, have, get, allow + object',
+    group: 'grammar',
+    emoji: '🎛️',
+  },
+  'en-b21-future-perfect-continuous': {
+    label: 'will have been doing',
+    group: 'grammar',
+    emoji: '⏳',
+  },
+  'en-b21-be-to-about-to': {
+    label: 'be to, be about to, be due to, be bound to',
+    group: 'grammar',
+    emoji: '🚉',
+  },
+  'en-b21-forecast-verbs': {
+    label: 'hope, expect, predict, anticipate',
+    group: 'grammar',
+    emoji: '🔭',
+  },
+  'en-b21-concession': {
+    label: 'although, despite, whereas, however',
+    group: 'grammar',
+    emoji: '↔️',
+  },
+  'en-b21-cause-result': {
+    label: 'because of, so … that, as a result',
+    group: 'grammar',
+    emoji: '➡️',
+  },
+  'en-b21-purpose': { label: 'in order to, so that, so as not to', group: 'grammar', emoji: '🎯' },
+  'en-b21-participle-clauses': {
+    label: 'Walking …, Having done …, Built …',
+    group: 'grammar',
+    emoji: '🚶',
+  },
+  'en-b21-reduced-relative': {
+    label: 'the man sitting …, cars made …, the first to …',
+    group: 'grammar',
+    emoji: '✂️',
+  },
+  'en-b21-both-either-neither': { label: 'both, either, neither', group: 'grammar', emoji: '✌️' },
+  'en-b21-each-every-whole': {
+    label: 'each, every, all, whole, none',
+    group: 'grammar',
+    emoji: '🧮',
+  },
+  'en-b21-adjective-order': {
+    label: 'a lovely old Italian leather bag',
+    group: 'grammar',
+    emoji: '🎨',
+  },
+  'en-b21-articles-advanced': {
+    label: 'the rich, the Netherlands, half an hour',
+    group: 'grammar',
+    emoji: '📰',
+  },
+  'en-b21-phrasal-verbs': {
+    label: 'turn it off, look after her, put up with it',
+    group: 'grammar',
+    emoji: '🔌',
+  },
+  'en-b21-collocations': { label: 'make, do, take, get + noun', group: 'grammar', emoji: '🧩' },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },
