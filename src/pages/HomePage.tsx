@@ -4,7 +4,7 @@ import { DailyGoalCard } from '@/components/DailyGoalCard';
 import { LanguageSwitcher } from '@/components/LanguageSwitcher';
 import { Mascot } from '@/components/ui/Mascot';
 import { Tag } from '@/components/ui/Chip';
-import { DEFAULT_LANGUAGE, LANGUAGES } from '@/content/languages';
+import { DEFAULT_LANGUAGE } from '@/content/languages';
 import { Card } from '@/components/ui/Card';
 import { GameTile } from '@/components/ui/GameTile';
 import { StatCard } from '@/components/ui/StatCard';
@@ -15,6 +15,7 @@ import { levelsOf } from '@/content/levels';
 import { nextActivity, playUrl, queueAfter } from '@/app/path';
 import { dayNumber } from '@/lib/srs';
 import { t } from '@/i18n';
+import { levelSubtitle } from '@/lib/localize';
 import { dailyXp, visibleStreak } from '@/store/progressStore';
 import { useSettingsStore } from '@/store/settingsStore';
 
@@ -33,7 +34,7 @@ export function HomePage() {
   const unit = next ? content.unitById.get(next.unitId) : undefined;
   const hasStarted = Object.keys(progress).length > 0;
 
-  const { name: languageName } = LANGUAGES[language];
+  const languageName = t(`languages.${language}`);
   const hasGames = content.activities.length > 0;
 
   return (
@@ -92,9 +93,7 @@ export function HomePage() {
           </div>
         ) : (
           <p className="mt-3 text-lg">
-            {hasGames
-              ? 'You finished every game – replay your favourites from the library!'
-              : t('home.noGames', { language: languageName })}
+            {hasGames ? t('home.allFinished') : t('home.noGames', { language: languageName })}
           </p>
         )}
       </section>
@@ -110,7 +109,7 @@ export function HomePage() {
         />
         <StatCard icon="zap" tone="xp" value={xp} label={t('home.xp', { n: xp })} />
         <Link to="/review" className="block">
-          <StatCard icon="book" tone="info" value={mistakes} label="Mistake box" />
+          <StatCard icon="book" tone="info" value={mistakes} label={t('review.title')} />
         </Link>
       </section>
 
@@ -156,16 +155,16 @@ export function HomePage() {
                     </span>
                   ) : null}
                 </div>
-                <p className="text-muted">{level.subtitle}</p>
+                <p className="text-muted">{levelSubtitle(level)}</p>
                 {available ? (
                   <div className="mt-auto pt-2">
                     <ProgressBar
                       value={activities.length ? done / activities.length : 0}
-                      label={`${level.title} progress`}
+                      label={t('level.progress', { level: level.title })}
                       tone="success"
                     />
                     <p className="mt-1 text-sm font-bold text-muted">
-                      {done} / {activities.length} games
+                      {t('level.gamesCount', { done, total: activities.length })}
                     </p>
                   </div>
                 ) : null}

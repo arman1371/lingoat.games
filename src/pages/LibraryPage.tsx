@@ -12,8 +12,9 @@ import { TextField } from '@/components/ui/TextField';
 import { useContent } from '@/content/ContentProvider';
 import { GAME_TYPES } from '@/content/gameTypes';
 import { LEVELS } from '@/content/levels';
-import { GROUP_LABELS, TAGS, tagsInGroup, type TagId } from '@/content/tags';
+import { TAGS, tagsInGroup, type TagId } from '@/content/tags';
 import { playUrl } from '@/app/path';
+import { tagLabel } from '@/lib/localize';
 import {
   GAME_TYPE_EMOJI,
   activeFilterCount,
@@ -65,7 +66,7 @@ function GameLibrary() {
   const tagFacet = (group: 'skill' | 'topic' | 'grammar', key: 'skills' | 'topics' | 'grammar') => (
     <fieldset className="flex flex-col gap-2">
       <legend className="mb-1 font-display text-sm font-extrabold uppercase tracking-[0.06em] text-muted">
-        {GROUP_LABELS[group]}
+        {t(`library.groups.${group}`)}
       </legend>
       <div className="flex flex-wrap gap-2">
         {tagsInGroup(group)
@@ -76,7 +77,7 @@ function GameLibrary() {
               selected={filters[key].includes(id)}
               onToggle={() => update({ [key]: toggle<TagId>(filters[key], id) })}
             >
-              {TAGS[id].emoji} {TAGS[id].label}
+              {TAGS[id].emoji} {tagLabel(id)}
             </Chip>
           ))}
       </div>

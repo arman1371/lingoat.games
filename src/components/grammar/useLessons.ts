@@ -12,7 +12,7 @@ export function useLessons(): (id: LessonId) => Lesson {
   useEffect(() => {
     if (!fa) return;
     let live = true;
-    persian ??= import('@/content/fa').then((m) => m.LESSON_DICT()).then((m) => m.default);
+    persian ??= import('@/content/fa').then((m) => m.loadPersianLessons());
     void persian.then((d) => live && setDict(d));
     return () => {
       live = false;

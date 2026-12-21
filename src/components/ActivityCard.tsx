@@ -2,6 +2,7 @@ import { Link } from 'react-router';
 import type { Activity } from '@/content/schema';
 import { TAGS } from '@/content/tags';
 import { t } from '@/i18n';
+import { tagLabel } from '@/lib/localize';
 import { GameTile } from './ui/GameTile';
 import { Stars } from './ui/Stars';
 import { Tag } from './ui/Chip';
@@ -47,7 +48,7 @@ export function ActivityCard({ activity, to, stars, unitTitle, badge }: Props) {
         <Tag>{t('common.minutes', { n: activity.estMinutes })}</Tag>
         {activity.tags.slice(0, 2).map((tag) => (
           <Tag key={tag}>
-            {TAGS[tag].emoji} {TAGS[tag].label}
+            {TAGS[tag].emoji} {tagLabel(tag)}
           </Tag>
         ))}
         {unitTitle ? <span className="sr-only">Unit: {unitTitle}</span> : null}

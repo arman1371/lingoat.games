@@ -41,6 +41,19 @@ export const fa: DeepStrings<Strings> = {
     reviewCard: '{n} مورد در جعبه اشتباهاتت منتظر است',
     noGames: 'اولین بازی‌های {language} به‌زودی می‌آیند.',
     levelNotStarted: 'شروع نشده',
+    allFinished:
+      'همهٔ بازی‌ها را تمام کردی – بازی‌های مورد علاقه‌ات را از کتابخانه دوباره بازی کن!',
+  },
+  languages: {
+    de: 'آلمانی',
+    fr: 'فرانسوی',
+    en: 'انگلیسی',
+  },
+  level: {
+    progress: 'پیشرفت {level}',
+    gamesCount: '{done} از {total} بازی',
+    units: 'واحدها',
+    unitNumber: 'واحد {n}',
   },
   language: {
     label: 'زبان یادگیری',
@@ -60,6 +73,7 @@ export const fa: DeepStrings<Strings> = {
     locked: 'برای باز شدن، مرحله قبل را تمام کن',
     goals: 'چیزهایی که یاد می‌گیری',
     grammar: 'دستور زبان',
+    upNext: 'بعدی',
   },
   grammar: {
     title: 'دستور زبان',
@@ -95,6 +109,11 @@ export const fa: DeepStrings<Strings> = {
     unit: 'واحد',
     gameType: 'نوع بازی',
     difficultyLength: 'سطح دشواری و مدت',
+    groups: {
+      skill: 'مهارت‌ها',
+      topic: 'موضوع‌ها',
+      grammar: 'دستور زبان',
+    },
   },
   review: {
     title: 'جعبه اشتباهات',
@@ -191,7 +210,17 @@ export const fa: DeepStrings<Strings> = {
     title: 'تنظیمات',
     uiLanguage: 'زبان برنامه',
     theme: 'ظاهر',
+    themeOptions: {
+      system: 'سیستم',
+      light: 'روشن',
+      dark: 'تیره',
+    },
     motion: 'انیمیشن‌ها',
+    motionOptions: {
+      system: 'سیستم',
+      full: 'کامل',
+      reduced: 'کم',
+    },
     sounds: 'جلوه‌های صوتی',
     autoSpeak: 'خواندن خودکار با صدا',
     autoSpeakHint: 'هنگام بازی، {language} را با صدا بشنو.',

@@ -59,7 +59,7 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
         </span>
         <h2 className="text-3xl font-extrabold text-ink">{t('game.blitz.ready')}</h2>
         <p className="text-muted">
-          {t('game.blitz.intro', { language: language.name, n: config.seconds })}
+          {t('game.blitz.intro', { language: t(`languages.${language.id}`), n: config.seconds })}
         </p>
         <label className="flex min-h-11 items-center gap-3 font-bold text-ink">
           <input

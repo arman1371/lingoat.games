@@ -4,6 +4,8 @@ import { Icon } from '@/components/ui/Icon';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { useContent } from '@/content/ContentProvider';
 import { getLevelMeta } from '@/content/levels';
+import { t } from '@/i18n';
+import { levelSubtitle } from '@/lib/localize';
 import { NotFoundPage } from './NotFoundPage';
 
 type NodeState = 'done' | 'current' | 'open';
@@ -43,23 +45,23 @@ export function LevelPage() {
         className="inline-flex items-center gap-1 self-start text-sm font-bold text-primary"
       >
         <Icon name="chevron-left" size={16} />
-        Learn
+        {t('nav.home')}
       </Link>
       <header className="rounded-(--radius-card) bg-primary p-5 text-on-primary shadow-[0_4px_0_var(--primary-edge)]">
         <h1 className="text-3xl font-bold">{level.title}</h1>
-        <p className="mt-1 opacity-90">{level.subtitle}</p>
+        <p className="mt-1 opacity-90">{levelSubtitle(level)}</p>
         <div className="mt-4">
           <ProgressBar
             value={totalGames ? totalDone / totalGames : 0}
-            label={`${level.title} progress`}
+            label={t('level.progress', { level: level.title })}
             tone="xp"
           />
           <p className="mt-1 text-sm font-bold">
-            {totalDone} / {totalGames} games
+            {t('level.gamesCount', { done: totalDone, total: totalGames })}
           </p>
         </div>
       </header>
-      <ol aria-label="Units" className="flex flex-col items-center gap-8 py-2">
+      <ol aria-label={t('level.units')} className="flex flex-col items-center gap-8 py-2">
         {counts.map(({ unit, total, done }, i) => {
           const state: NodeState =
             done >= total ? 'done' : unit.id === currentId ? 'current' : 'open';
@@ -88,12 +90,12 @@ export function LevelPage() {
                 </span>
                 <div>
                   <span className="block text-xs font-bold uppercase tracking-wide text-muted">
-                    Unit {unit.order}
+                    {t('level.unitNumber', { n: unit.order })}
                   </span>
                   <h2 className="text-lg font-bold leading-tight text-ink">{unit.title}</h2>
                   <span className="block text-sm text-muted">{unit.subtitle}</span>
                   <span className="mt-1 block text-sm font-bold text-muted">
-                    {done} / {total} games
+                    {t('level.gamesCount', { done, total })}
                   </span>
                 </div>
               </Link>

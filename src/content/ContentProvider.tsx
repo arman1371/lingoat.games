@@ -3,12 +3,13 @@ import { buildIndex, type ContentIndex } from './index';
 import { LEVELS } from './levels';
 import type { LevelContent, LevelMeta } from './schema';
 import { loadPersianLevel, translateDeep } from './fa';
+import { setPersianTagLabels } from '@/lib/localize';
 import { useSettingsStore } from '@/store/settingsStore';
 
-/** The German course explains in Persian when the app language is Persian (packs that exist; the rest stays English). */
+/** German and French courses explain in Persian when the app language is Persian (English is already Persian). */
 async function loadLevel(level: LevelMeta, uiLang: string): Promise<LevelContent> {
   const { default: content } = await level.load!();
-  if (uiLang !== 'fa' || level.language !== 'de') return content;
+  if (uiLang !== 'fa' || (level.language !== 'de' && level.language !== 'fr')) return content;
   const dict = await loadPersianLevel(level.id);
   return dict ? translateDeep(content, dict) : content;
 }
@@ -36,10 +37,15 @@ export function ContentProvider({ children, content, levels = LEVELS }: Props) {
   useEffect(() => {
     if (content) return;
     let cancelled = false;
-    Promise.all(
-      levels.filter((l) => l.status === 'available' && l.load).map((l) => loadLevel(l, uiLang)),
-    )
-      .then((loaded) => {
+    const tagPack =
+      uiLang === 'fa'
+        ? import('./fa/tags-fr').then((m) => setPersianTagLabels(m.default))
+        : Promise.resolve();
+    Promise.all([
+      tagPack,
+      ...levels.filter((l) => l.status === 'available' && l.load).map((l) => loadLevel(l, uiLang)),
+    ])
+      .then(([, ...loaded]) => {
         if (!cancelled) setState({ status: 'ready', index: buildIndex(loaded) });
       })
       .catch((e: unknown) => {

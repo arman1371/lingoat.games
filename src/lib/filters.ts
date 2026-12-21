@@ -2,6 +2,7 @@ import { t } from '@/i18n';
 import { GAME_TYPES, type GameType } from '@/content/gameTypes';
 import type { Activity, Unit } from '@/content/schema';
 import { TAGS, isTagId, tagsInGroup, type TagId } from '@/content/tags';
+import { tagLabel } from '@/lib/localize';
 
 export type DurationBucket = 'quick' | 'medium' | 'long';
 
@@ -66,7 +67,7 @@ export function matchesFilters(
       activity.title,
       activity.description,
       unitTitle ?? '',
-      ...activity.tags.map((t) => TAGS[t].label),
+      ...activity.tags.flatMap((t) => [TAGS[t].label, tagLabel(t)]),
       t(`gameTypes.${activity.gameType}`),
     ]
       .join(' ')

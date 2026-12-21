@@ -6,6 +6,7 @@ import { Card } from '@/components/ui/Card';
 import { Icon } from '@/components/ui/Icon';
 import { TabPanel, Tabs } from '@/components/ui/Tabs';
 import { useContent } from '@/content/ContentProvider';
+import { getLevelMeta } from '@/content/levels';
 import { pathStates, playUrl } from '@/app/path';
 import { t } from '@/i18n';
 import { NotFoundPage } from './NotFoundPage';
@@ -33,7 +34,7 @@ export function UnitPage() {
           className="inline-flex items-center gap-1 self-start text-sm font-bold text-primary"
         >
           <Icon name="chevron-left" size={16} />
-          {levelId.toUpperCase().replace('-', '.')}
+          {getLevelMeta(levelId)?.title ?? levelId.toUpperCase().replace('-', '.')}
         </Link>
         <div className="flex items-center gap-3">
           <span
@@ -98,7 +99,7 @@ export function UnitPage() {
                       activity={activity}
                       to={playUrl(activity.id, ids.slice(i + 1))}
                       stars={stars}
-                      badge={state === 'current' ? 'Up next' : undefined}
+                      badge={state === 'current' ? t('unit.upNext') : undefined}
                     />
                   </div>
                 </li>

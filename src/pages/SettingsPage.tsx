@@ -79,6 +79,7 @@ export function SettingsPage() {
   const s = useSettingsStore();
   const language = useLanguage();
   const languageMeta = LANGUAGES[language];
+  const languageName = t(`languages.${language}`);
   const reset = useProgress((p) => p.reset);
   const [confirming, setConfirming] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
@@ -151,9 +152,9 @@ export function SettingsPage() {
           value={s.theme}
           onChange={(theme) => s.set({ theme })}
           options={[
-            { value: 'system', label: 'System' },
-            { value: 'light', label: 'Light' },
-            { value: 'dark', label: 'Dark' },
+            { value: 'system', label: t('settings.themeOptions.system') },
+            { value: 'light', label: t('settings.themeOptions.light') },
+            { value: 'dark', label: t('settings.themeOptions.dark') },
           ]}
         />
         <Segment<MotionSetting>
@@ -161,9 +162,9 @@ export function SettingsPage() {
           value={s.motion}
           onChange={(motion) => s.set({ motion })}
           options={[
-            { value: 'system', label: 'System' },
-            { value: 'full', label: 'Full' },
-            { value: 'reduced', label: 'Reduced' },
+            { value: 'system', label: t('settings.motionOptions.system') },
+            { value: 'full', label: t('settings.motionOptions.full') },
+            { value: 'reduced', label: t('settings.motionOptions.reduced') },
           ]}
         />
         <Toggle
@@ -173,7 +174,7 @@ export function SettingsPage() {
         />
         <Toggle
           label={t('settings.autoSpeak')}
-          hint={t('settings.autoSpeakHint', { language: languageMeta.name })}
+          hint={t('settings.autoSpeakHint', { language: languageName })}
           checked={s.autoSpeak}
           onChange={(autoSpeak) => s.set({ autoSpeak })}
         />
@@ -247,7 +248,7 @@ export function SettingsPage() {
           }}
         />
         <Button variant="danger" onClick={() => setConfirming(true)}>
-          {t('settings.reset', { language: languageMeta.name })}
+          {t('settings.reset', { language: languageName })}
         </Button>
       </Card>
       <a href={GITHUB_REPO_URL} target="_blank" rel="noopener noreferrer" className="block">
@@ -263,9 +264,9 @@ export function SettingsPage() {
       </a>
       <ConfirmDialog
         open={confirming}
-        title={t('settings.resetTitle', { language: languageMeta.name })}
-        body={t('settings.resetConfirm', { language: languageMeta.name })}
-        confirmLabel={t('settings.reset', { language: languageMeta.name })}
+        title={t('settings.resetTitle', { language: languageName })}
+        body={t('settings.resetConfirm', { language: languageName })}
+        confirmLabel={t('settings.reset', { language: languageName })}
         cancelLabel={t('settings.cancel')}
         tone="danger"
         onCancel={() => setConfirming(false)}
@@ -308,7 +309,7 @@ export function SettingsPage() {
               {summarize(pending).languages.map((l) => (
                 <li key={l.language}>
                   {t('data.languageLine', {
-                    language: LANGUAGES[l.language].name,
+                    language: t(`languages.${l.language}`),
                     xp: l.xp.toLocaleString(uiLocale()),
                     games: l.games,
                   })}

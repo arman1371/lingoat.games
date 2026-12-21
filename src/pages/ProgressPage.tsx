@@ -80,11 +80,11 @@ export function ProgressPage() {
                       </div>
                       <ProgressBar
                         value={all.length ? done.length / all.length : 0}
-                        label={`${level.title} progress`}
+                        label={t('level.progress', { level: level.title })}
                         tone="success"
                       />
                       <p className="text-sm font-bold text-muted">
-                        {done.length} / {all.length} games
+                        {t('level.gamesCount', { done: done.length, total: all.length })}
                       </p>
                     </Card>
                   </Link>

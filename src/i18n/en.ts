@@ -39,6 +39,18 @@ export const en = {
     reviewCard: '{n} items waiting in your mistake box',
     noGames: 'The first {language} games are coming soon.',
     levelNotStarted: 'Not started',
+    allFinished: 'You finished every game – replay your favourites from the library!',
+  },
+  languages: {
+    de: 'German',
+    fr: 'French',
+    en: 'English',
+  },
+  level: {
+    progress: '{level} progress',
+    gamesCount: '{done} / {total} games',
+    units: 'Units',
+    unitNumber: 'Unit {n}',
   },
   language: {
     label: 'Learning language',
@@ -58,6 +70,7 @@ export const en = {
     locked: 'Finish the previous step to unlock',
     goals: 'You will learn',
     grammar: 'Grammar',
+    upNext: 'Up next',
   },
   grammar: {
     title: 'Grammar',
@@ -93,6 +106,11 @@ export const en = {
     unit: 'Unit',
     gameType: 'Game type',
     difficultyLength: 'Difficulty & length',
+    groups: {
+      skill: 'Skills',
+      topic: 'Topics',
+      grammar: 'Grammar',
+    },
   },
   review: {
     title: 'Mistake box',
@@ -186,7 +204,17 @@ export const en = {
     title: 'Settings',
     uiLanguage: 'App language',
     theme: 'Theme',
+    themeOptions: {
+      system: 'System',
+      light: 'Light',
+      dark: 'Dark',
+    },
     motion: 'Animations',
+    motionOptions: {
+      system: 'System',
+      full: 'Full',
+      reduced: 'Reduced',
+    },
     sounds: 'Sound effects',
     autoSpeak: 'Read aloud automatically',
     autoSpeakHint: 'Hear {language} spoken as you play.',

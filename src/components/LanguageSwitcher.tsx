@@ -32,6 +32,12 @@ interface SheetProps {
   onClose: () => void;
 }
 
+function languageTitle(id: LanguageId, uiLang: string): string {
+  const localized = t(`languages.${id}`);
+  if (uiLang === 'fa') return `${localized} (${LANGUAGES[id].nativeName})`;
+  return localized;
+}
+
 /**
  * Bottom sheet on a phone, a popover above the sidebar chip on a desktop. Native `<dialog>`: focus is
  * trapped, Escape closes it and focus returns to the control that opened it.
@@ -73,7 +79,7 @@ export function LanguageSheet({ open, onClose }: SheetProps) {
               value: id,
               title: (
                 <>
-                  <span aria-hidden="true">{LANGUAGES[id].flag}</span> {LANGUAGES[id].name}
+                  <span aria-hidden="true">{LANGUAGES[id].flag}</span> {languageTitle(id, uiLang)}
                 </>
               ),
               description: <LanguageStatus language={id} />,
@@ -101,7 +107,9 @@ const TRIGGER: Record<Variant, string> = {
 /** The control that shows the language being studied and opens the language sheet. */
 export function LanguageSwitcher({ variant }: { variant: Variant }) {
   const [open, setOpen] = useState(false);
-  const language = LANGUAGES[useLanguage()];
+  const languageId = useLanguage();
+  const language = LANGUAGES[languageId];
+  const displayName = t(`languages.${languageId}`);
   return (
     <>
       <button
@@ -115,10 +123,10 @@ export function LanguageSwitcher({ variant }: { variant: Variant }) {
         {variant === 'row' ? (
           <span className="flex min-w-0 flex-1 flex-col text-start">
             <span className="text-sm font-bold text-muted">{t('language.label')}</span>
-            <span>{language.name}</span>
+            <span>{displayName}</span>
           </span>
         ) : (
-          <span className={variant === 'sidebar' ? 'flex-1 text-start' : ''}>{language.name}</span>
+          <span className={variant === 'sidebar' ? 'flex-1 text-start' : ''}>{displayName}</span>
         )}
         <span className="sr-only">{t('language.change')}</span>
         <Icon name="chevron-down" size={16} aria-hidden="true" />

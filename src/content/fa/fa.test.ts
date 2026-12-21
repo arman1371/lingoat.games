@@ -7,6 +7,7 @@ import { LESSONS } from '../lessons';
 import { GRAMMAR_TOPICS, UNIT_TOPICS } from '../grammar';
 import {
   COMMON_DICT,
+  FRENCH_LESSON_DICT,
   GRAMMAR_DICTS,
   LESSON_DICT,
   PERSIAN_LEVEL_IDS,
@@ -66,10 +67,10 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
     expect(stale).toEqual([]);
   });
 
-  it('never rewrites German text', async () => {
+  it('never rewrites target-language text', async () => {
     const { level, own: dict } = await load();
-    const german = new Set(level.vocab.flatMap((v) => [v.de, label(v)]));
-    const clashes = Object.keys(dict).filter((k) => german.has(k) && dict[k] !== k);
+    const target = new Set(level.vocab.flatMap((v) => [v.de, label(v)]));
+    const clashes = Object.keys(dict).filter((k) => target.has(k) && dict[k] !== k);
     expect(clashes).toEqual([]);
   });
 
@@ -88,10 +89,11 @@ describe.each(PERSIAN_LEVEL_IDS)('Persian pack %s', (levelId) => {
 });
 
 describe('Persian mini lessons', () => {
-  // French and English mini lessons are not translated: French falls back to English, English is already Persian
+  // English mini lessons are already written in Persian
   const german = Object.entries(LESSONS).filter(
     ([id]) => !id.startsWith('fr-') && !id.startsWith('en-'),
   );
+  const french = Object.entries(LESSONS).filter(([id]) => id.startsWith('fr-'));
 
   it('translate every German mini lesson (title and rule)', async () => {
     const { default: dict } = await LESSON_DICT();
@@ -101,9 +103,23 @@ describe('Persian mini lessons', () => {
     expect(missing).toEqual([]);
   });
 
-  it('have no stale entries', async () => {
+  it('have no stale German entries', async () => {
     const { default: dict } = await LESSON_DICT();
     const present = new Set<string>(german.flatMap(([, l]) => [l.title, l.rule]));
+    expect(Object.keys(dict).filter((k) => !present.has(k))).toEqual([]);
+  });
+
+  it('translate every French mini lesson (title and rule)', async () => {
+    const { default: dict } = await FRENCH_LESSON_DICT();
+    const missing = french
+      .flatMap(([, l]) => [l.title, l.rule])
+      .filter((s) => dict[s] === undefined);
+    expect(missing).toEqual([]);
+  });
+
+  it('have no stale French entries', async () => {
+    const { default: dict } = await FRENCH_LESSON_DICT();
+    const present = new Set<string>(french.flatMap(([, l]) => [l.title, l.rule]));
     expect(Object.keys(dict).filter((k) => !present.has(k))).toEqual([]);
   });
 });
