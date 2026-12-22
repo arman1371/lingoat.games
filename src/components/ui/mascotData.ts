@@ -158,3 +158,27 @@ export const MASCOT_MOODS = {
 } as const;
 
 export type MascotMood = keyof typeof MASCOT_MOODS;
+
+/** Shapes that move on their own; the class is `goaty-<part>` (animations live in src/index.css). */
+export const MASCOT_PARTS: Partial<Record<number, 'eye' | 'spark' | 'bubble' | 'tear' | 'zzz'>> = {
+  12: 'eye',
+  13: 'eye',
+  14: 'eye',
+  15: 'eye',
+  28: 'eye',
+  29: 'eye',
+  38: 'eye',
+  39: 'eye',
+  40: 'eye',
+  41: 'eye',
+  19: 'spark',
+  20: 'spark',
+  21: 'spark',
+  22: 'spark',
+  23: 'spark',
+  32: 'bubble',
+  33: 'bubble',
+  37: 'tear',
+  48: 'zzz',
+  49: 'zzz',
+};

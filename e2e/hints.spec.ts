@@ -34,7 +34,13 @@ test.describe('grammar hints after a mistake', () => {
       await expect(page.getByTestId('mini-lesson')).toContainText('Adjective endings');
 
       await page.evaluate(() =>
-        Promise.allSettled(document.getAnimations().map((anim) => anim.finished)),
+        Promise.allSettled(
+          document
+            .getAnimations()
+            // looping idle motion (Goaty) never finishes
+            .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+            .map((anim) => anim.finished),
+        ),
       );
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])

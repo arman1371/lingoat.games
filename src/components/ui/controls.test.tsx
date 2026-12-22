@@ -207,6 +207,15 @@ describe('StatePanel, Mascot, Skeleton', () => {
     render(<Mascot title="Goaty" />);
     expect(screen.getByRole('img', { name: 'Goaty' })).toBeInTheDocument();
   });
+  it('Mascot tags its moving parts unless animation is off', () => {
+    const { container, rerender } = render(<Mascot mood="celebrate" />);
+    expect(container.querySelector('g.goaty')).not.toBeNull();
+    expect(container.querySelectorAll('.goaty-spark')).toHaveLength(5);
+    rerender(<Mascot mood="happy" />);
+    expect(container.querySelectorAll('.goaty-eye')).toHaveLength(4);
+    rerender(<Mascot mood="happy" animated={false} />);
+    expect(container.querySelector('.goaty, [class^="goaty-"]')).toBeNull();
+  });
   it('Skeleton is hidden from assistive technology', () => {
     render(<Skeleton className="h-4" />);
     expect(screen.getByTestId('skeleton')).toHaveAttribute('aria-hidden', 'true');

@@ -399,6 +399,159 @@ textarea {
   animation: rise 380ms cubic-bezier(0.22, 1, 0.36, 1) 700ms backwards;
 }
 
+/* Goaty idle motion: the body loop depends on the mood; parts are tagged in mascotData (MASCOT_PARTS). */
+.goaty,
+.goaty [class^='goaty-'] {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.goaty [class^='goaty-'] {
+  transform-origin: center;
+}
+[data-mood='happy'] .goaty {
+  animation: goaty-bob 2.4s ease-in-out infinite;
+}
+[data-mood='celebrate'] .goaty {
+  animation: goaty-hop 1.2s var(--ease-spring) infinite;
+}
+[data-mood='thinking'] .goaty {
+  animation: goaty-tilt 3.2s ease-in-out infinite;
+}
+[data-mood='sad'] .goaty {
+  animation: goaty-droop 3.6s ease-in-out infinite;
+}
+[data-mood='surprised'] .goaty {
+  animation: goaty-jolt 2.8s var(--ease-spring) infinite;
+}
+[data-mood='sleeping'] .goaty {
+  animation: goaty-breathe 4s ease-in-out infinite;
+}
+.goaty-eye {
+  animation: goaty-blink 4.2s ease-in-out infinite;
+}
+.goaty-spark {
+  animation: goaty-twinkle 1.2s ease-in-out infinite;
+}
+.goaty-spark:nth-child(odd) {
+  animation-delay: 0.4s;
+}
+.goaty-bubble {
+  animation: goaty-float 2.4s ease-in-out infinite;
+}
+.goaty-tear {
+  animation: goaty-drip 2.4s ease-in infinite;
+}
+.goaty-zzz {
+  animation: goaty-float 3s ease-in-out infinite;
+}
+.goaty-zzz:last-child {
+  animation-delay: 0.8s;
+}
+@keyframes goaty-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3%);
+  }
+}
+@keyframes goaty-hop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  15% {
+    transform: translateY(0) scale(1.04, 0.95);
+  }
+  45% {
+    transform: translateY(-8%) scale(0.98, 1.03);
+  }
+  70% {
+    transform: translateY(0) scale(1, 1);
+  }
+}
+@keyframes goaty-tilt {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(-4deg);
+  }
+}
+@keyframes goaty-droop {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0);
+  }
+  50% {
+    transform: translateY(2%) rotate(2deg);
+  }
+}
+@keyframes goaty-jolt {
+  0%,
+  70%,
+  100% {
+    transform: scale(1);
+  }
+  78% {
+    transform: scale(1.06);
+  }
+}
+@keyframes goaty-breathe {
+  0%,
+  100% {
+    transform: scale(1, 1);
+  }
+  50% {
+    transform: scale(1.02, 0.98);
+  }
+}
+@keyframes goaty-blink {
+  0%,
+  92%,
+  100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes goaty-twinkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(0.6) rotate(20deg);
+    opacity: 0.6;
+  }
+}
+@keyframes goaty-float {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-30%);
+    opacity: 0.5;
+  }
+}
+@keyframes goaty-drip {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  80%,
+  100% {
+    transform: translateY(60%);
+    opacity: 0;
+  }
+}
+
 @keyframes confetti-fall {
   0% {
     transform: translateY(-10vh) rotate(0deg);

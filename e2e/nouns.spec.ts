@@ -63,7 +63,13 @@ test.describe('noun article in the answer feedback', () => {
         .click();
       await expect(page.getByTestId('noun-article')).toBeVisible();
       await page.evaluate(() =>
-        Promise.allSettled(document.getAnimations().map((anim) => anim.finished)),
+        Promise.allSettled(
+          document
+            .getAnimations()
+            // looping idle motion (Goaty) never finishes
+            .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+            .map((anim) => anim.finished),
+        ),
       );
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
@@ -109,7 +115,13 @@ test.describe('noun articles up front in a case drill', () => {
       await page.getByTestId('start').click();
       await expect(page.getByTestId('sentence-nouns')).toBeVisible();
       await page.evaluate(() =>
-        Promise.allSettled(document.getAnimations().map((anim) => anim.finished)),
+        Promise.allSettled(
+          document
+            .getAnimations()
+            // looping idle motion (Goaty) never finishes
+            .filter((a) => a.effect?.getComputedTiming().iterations !== Infinity)
+            .map((anim) => anim.finished),
+        ),
       );
       const results = await new AxeBuilder({ page })
         .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
