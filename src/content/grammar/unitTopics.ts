@@ -619,6 +619,93 @@ export const UNIT_TOPICS: Record<string, UnitTopicRef[]> = {
     { topic: 'en-b22-formal-conditionals' },
     { topic: 'en-b22-as-if' },
   ],
+  // ---- English C1.1 (for Persian speakers) ----------------------------------------------------
+  'en-c1-1-tenses': [{ topic: 'en-c11-aspect-nuance' }, { topic: 'en-c11-future-in-past' }],
+  'en-c1-1-modals': [{ topic: 'en-c11-epistemic-modals' }, { topic: 'en-c11-modal-expressions' }],
+  'en-c1-1-phrasals': [{ topic: 'en-c11-three-part-phrasals' }, { topic: 'en-c11-phrasal-nouns' }],
+  'en-c1-1-clauses': [
+    { topic: 'en-c11-nonfinite-clauses' },
+    { topic: 'en-c11-sentential-relatives' },
+  ],
+  'en-c1-1-argument': [{ topic: 'en-c11-concessive-c1' }, { topic: 'en-c11-cause-consequence-c1' }],
+  'en-c1-1-verbs': [
+    { topic: 'en-c11-perfect-infinitive' },
+    { topic: 'en-c11-verb-preposition-ing' },
+  ],
+  'en-c1-1-comparison': [
+    { topic: 'en-c11-advanced-comparison' },
+    { topic: 'en-c11-gradable-ungradable' },
+  ],
+  'en-c1-1-reporting': [
+    { topic: 'en-c11-reporting-verbs-c1' },
+    { topic: 'en-c11-impersonal-stance' },
+  ],
+  // ---- English C1.2 (for Persian speakers) ----------------------------------------------------
+  'en-c1-2-cohesion': [{ topic: 'en-c12-reference-chains' }, { topic: 'en-c12-textual-ellipsis' }],
+  'en-c1-2-inversion': [
+    { topic: 'en-c12-locative-inversion' },
+    { topic: 'en-c12-comparative-inversion' },
+  ],
+  'en-c1-2-passive': [{ topic: 'en-c12-passive-patterns' }, { topic: 'en-c12-ergative-verbs' }],
+  'en-c1-2-conditionals': [
+    { topic: 'en-c12-conditional-alternatives' },
+    { topic: 'en-c12-conditional-nuance' },
+  ],
+  'en-c1-2-it-there': [{ topic: 'en-c12-preparatory-it' }, { topic: 'en-c12-existential-there' }],
+  'en-c1-2-adjectives': [
+    { topic: 'en-c12-postpositive-adjectives' },
+    { topic: 'en-c12-compound-modifiers' },
+  ],
+  'en-c1-2-prepositions': [
+    { topic: 'en-c12-complex-prepositions' },
+    { topic: 'en-c12-adj-noun-preps' },
+  ],
+  'en-c1-2-critique': [
+    { topic: 'en-c12-evaluative-language' },
+    { topic: 'en-c12-diplomatic-softening' },
+  ],
+  // ---- English C2.1 (for Persian speakers) ----------------------------------------------------
+  'en-c2-1-register': [{ topic: 'en-c21-register-shift' }, { topic: 'en-c21-understatement' }],
+  'en-c2-1-rhetoric': [{ topic: 'en-c21-parallelism' }, { topic: 'en-c21-rhetorical-devices' }],
+  'en-c2-1-metaphor': [{ topic: 'en-c21-metaphor-families' }, { topic: 'en-c21-fixed-binomials' }],
+  'en-c2-1-syntax': [
+    { topic: 'en-c21-absolute-clauses' },
+    { topic: 'en-c21-extraposition-weight' },
+  ],
+  'en-c2-1-pragmatics': [
+    { topic: 'en-c21-irony-implicature' },
+    { topic: 'en-c21-vague-distancing' },
+  ],
+  'en-c2-1-modality': [
+    { topic: 'en-c21-formulaic-subjunctive' },
+    { topic: 'en-c21-modal-subtlety' },
+  ],
+  'en-c2-1-media': [{ topic: 'en-c21-headlinese' }, { topic: 'en-c21-framing-bias' }],
+  'en-c2-1-morphology': [
+    { topic: 'en-c21-neologisms-blends' },
+    { topic: 'en-c21-subtle-synonyms' },
+  ],
+  // ---- English C2.2 (for Persian speakers) ----------------------------------------------------
+  'en-c2-2-literature': [
+    { topic: 'en-c22-literary-syntax' },
+    { topic: 'en-c22-figurative-devices' },
+  ],
+  'en-c2-2-law': [{ topic: 'en-c22-legal-structures' }, { topic: 'en-c22-nominal-density' }],
+  'en-c2-2-varieties': [{ topic: 'en-c22-uk-us-grammar' }, { topic: 'en-c22-uk-us-lexis' }],
+  'en-c2-2-proverbs': [{ topic: 'en-c22-proverb-grammar' }, { topic: 'en-c22-cultural-allusions' }],
+  'en-c2-2-ethics': [
+    { topic: 'en-c22-logical-connectors' },
+    { topic: 'en-c22-counterfactual-chains' },
+  ],
+  'en-c2-2-art': [
+    { topic: 'en-c22-sensory-modifiers' },
+    { topic: 'en-c22-participle-adjectives-c2' },
+  ],
+  'en-c2-2-climate': [
+    { topic: 'en-c22-complex-clauses-c2' },
+    { topic: 'en-c22-precision-quantifiers' },
+  ],
+  'en-c2-2-mastery': [{ topic: 'en-c22-nuance-particles' }, { topic: 'en-c22-c2-synthesis' }],
   // ---- French A1.1 ----------------------------------------------------------------------------
   'fr-a1-1-bonjour': [{ topic: 'fr-tu-vous' }, { topic: 'fr-questions', note: 'Comment vas-tu ?' }],
   'fr-a1-1-presenter': [

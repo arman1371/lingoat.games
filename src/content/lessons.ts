@@ -2444,6 +2444,582 @@ export const LESSONS = {
       'It looks as if it is going to rain.',
     ],
   },
+  // English C1.1 – written in Persian for Persian speakers
+  'en-c11-aspect-nuance': {
+    title: 'کاربرد پویای فعل‌های حالتی و حال تاریخی',
+    rule: 'برخی فعل‌های حالتی در حالت استمراری معنی موقت یا رفتاری می‌گیرند: He’s being difficult (الان لجبازی می‌کند)، I’m thinking of moving (در فکرم)، I’m seeing a specialist (ملاقات می‌کنم)، I’m loving this course (الان حسابی لذت می‌برم). در روایت زنده و تیترها، حال ساده جای گذشته را می‌گیرد (حال تاریخی).',
+    examples: [
+      'He’s usually calm, so I don’t know why he’s being so difficult today.',
+      'We’re thinking of relocating to Lisbon next autumn.',
+      'In 1989 the wall falls and Europe enters a new era.',
+    ],
+  },
+  'en-c11-future-in-past': {
+    title: 'آینده در گذشته: was going to، was to have done، would',
+    rule: 'برای بیان آینده از دید گذشته: was/were going to (قصد قبلی که اغلب انجام نشد)، was/were about to (لحظه‌ای قبل از وقوع)، was/were to + فعل (سرنوشت یا برنامه‌ی رسمی گذشته)، was/were to have + اسم مفعول (برنامه‌ای که لغو شد)، و would + فعل ساده برای نتیجه‌ی بعدی در روایت تاریخی.',
+    examples: [
+      'We were about to board when the gate suddenly changed.',
+      'The treaty was to reshape the entire region.',
+      'The summit was to have taken place in May, but it was postponed.',
+    ],
+  },
+  'en-c11-epistemic-modals': {
+    title: 'درجه‌های اطمینان: will / would، should، may well، could easily',
+    rule: 'will / won’t گاهی حدس قوی درباره‌ی حال یا رفتار همیشگی است (That will be the courier). would رفتار همیشگی گذشته یا حدس محتاطانه است. should / ought to انتظار منطقی را نشان می‌دهد. may well / might well احتمال نسبتاً بالا و could easily / might just احتمال قابل‌توجه یا ضعیف را می‌رساند.',
+    examples: [
+      'That’ll be the courier at the door — I ordered those samples yesterday.',
+      'The results should be ready by Friday afternoon.',
+      'The new trial may well overturn earlier assumptions.',
+    ],
+  },
+  'en-c11-modal-expressions': {
+    title: 'عبارت‌های وجهی: be bound to، be liable to، be apt to، stand to',
+    rule: 'به‌جای فعل‌های وجهی ساده از عبارت‌های دقیق‌تر استفاده می‌کنیم: be bound to (حتمی است)، be liable to (مستعد یا در معرض)، be apt to (معمولاً تمایل دارد)، be supposed to (قرار است / گفته می‌شود)، stand to (در معرض سود یا زیان است)، be unlikely to (بعید است). همه‌ی این‌ها با فعل ساده می‌آیند.',
+    examples: [
+      'Without proper funding, the project is liable to stall.',
+      'Investors stand to lose millions if the merger collapses.',
+      'Early prototypes are apt to overheat under heavy loads.',
+    ],
+  },
+  'en-c11-three-part-phrasals': {
+    title: 'افعال عبارتی سه‌بخشی: put up with، get round to، live up to',
+    rule: 'افعال عبارتی سه‌بخشی (فعل + قید + حرف اضافه) جدانشدنی‌اند؛ مفعول و ضمیر همیشه بعد از حرف اضافه‌ی آخر می‌آیند: put up with it، get round to doing it. بعد از حرف اضافه‌ی آخر، فعل به‌صورت -ing می‌آید: look forward to meeting، get round to replying، come down to choosing.',
+    examples: [
+      'I can’t put up with these constant delays any longer.',
+      'It all comes down to finding a realistic schedule.',
+      'Did the new manager live up to your expectations?',
+    ],
+  },
+  'en-c11-phrasal-nouns': {
+    title: 'اسم‌های ساخته‌شده از افعال عبارتی: breakthrough، setback، backlash',
+    rule: 'بسیاری از افعال عبارتی به اسم تبدیل می‌شوند: یا ذره اول می‌آید (outcome، outcry، downturn، upshot) یا آخر (breakthrough، setback، takeover، backlash). این اسم‌ها قابل‌شمارش‌اند و با حرف تعریف و جمع (-s) می‌آیند؛ تکیه‌ی تلفظ معمولاً روی بخش اول است.',
+    examples: [
+      'The sudden takeover triggered a fierce backlash from staff.',
+      'Despite an early setback, the team achieved a major breakthrough.',
+      'The upshot of the review was a complete restructuring.',
+    ],
+  },
+  'en-c11-nonfinite-clauses': {
+    title: 'جمله‌واره‌های بی‌شخص: With + مفعول + -ing/pp، What with، Given that',
+    rule: 'با With + مفعول + -ing / اسم مفعول / صفت علت یا زمینه‌ی همزمان را فشرده بیان می‌کنیم (With costs rising, …). What with + اسم دلیلِ فشار یا مشکل را می‌گوید. Given (that) یعنی «با توجه به اینکه». در جمله‌واره‌ی وصفیِ آغاز جمله، فاعل باید همان فاعل جمله‌ی اصلی باشد تا وصف معلق نشود.',
+    examples: [
+      'With inflation rising sharply, households are cutting back.',
+      'Given that the data is incomplete, we should remain cautious.',
+      'What with the strike and the storm, barely anyone arrived on time.',
+    ],
+  },
+  'en-c11-sentential-relatives': {
+    title: 'جمله‌واره‌ی موصولی کل جمله: , which …، at which point، whereby',
+    rule: 'ویرگول + which می‌تواند به کل جمله‌ی قبل اشاره کند (نه فقط یک اسم)، و فعلش همیشه مفرد است؛ اینجا that درست نیست. برای پیوند دقیق‌تر: at which point (در آن لحظه)، in which case (در آن صورت)، by which time (تا آن زمان) و whereby (که از طریق آن، در متن رسمی).',
+    examples: [
+      'The editor retracted the story, which damaged the paper’s credibility.',
+      'The vote may end in a tie, in which case the chair decides.',
+      'They launched a scheme whereby freelancers are paid within ten days.',
+    ],
+  },
+  'en-c11-concessive-c1': {
+    title: 'تضاد و پذیرش رسمی: notwithstanding، albeit، much as، even so',
+    rule: 'notwithstanding + اسم (با وجودِ)؛ albeit + صفت/قید/عبارت کوتاه بدون فعل کامل (هرچند)؛ much as + فاعل + فعل (با اینکه خیلی)؛ granted (that) + جمله (قبول است که)؛ even so و all the same در شروع جمله‌ی جدید به معنی «با این حال» می‌آیند.',
+    examples: [
+      'The proposal was approved, albeit with several amendments.',
+      'Notwithstanding these objections, the committee voted in favour.',
+      'Much as I admire her ambition, the timeline is unrealistic.',
+    ],
+  },
+  'en-c11-cause-consequence-c1': {
+    title: 'علت و نتیجه در استدلال رسمی: stem from، give rise to، hence، thereby',
+    rule: 'stem from + علت (ناشی شدن از) و give rise to + نتیجه (باعث ایجاد … شدن). on the grounds that + جمله یعنی «به این دلیل رسمی که». hence + اسم یا عبارت کوتاه (از این رو). thereby + فعل-ing نتیجه‌ی مستقیم عمل قبل را نشان می‌دهد. consequently جمله‌ی جدید را با ویرگول آغاز می‌کند.',
+    examples: [
+      'Most of the confusion stems from unclear guidelines.',
+      'They automated the checks, thereby halving processing times.',
+      'The appeal was rejected on the grounds that the deadline had passed.',
+    ],
+  },
+  'en-c11-perfect-infinitive': {
+    title: 'مصدر کامل: seem to have done، claim to have been، glad to have met',
+    rule: 'to have + اسم مفعول نشان می‌دهد کاری پیش از زمان فعل اصلی انجام شده است: بعد از seem، appear، claim، pretend، happen، و صفت‌هایی مثل glad، relieved، sorry. شکل مجهول آن to have been + اسم مفعول است. would like to have + اسم مفعول حسرت کاری انجام‌نشده در گذشته است.',
+    examples: [
+      'The patient seems to have recovered remarkably quickly.',
+      'Several witnesses claim to have seen the suspect earlier.',
+      'I would like to have attended the lecture, but I was abroad.',
+    ],
+  },
+  'en-c11-verb-preposition-ing': {
+    title: 'فعل + حرف اضافه + -ing: insist on، object to، resent، prevent from',
+    rule: 'وقتی to حرف اضافه است (object to، look forward to، be accustomed to، be committed to)، بعدش -ing یا اسم می‌آید، نه فعل ساده. بعد از insist on، resent، prevent … from هم -ing می‌آید و می‌توان فاعل آن را به‌صورت مفعولی یا ملکی آورد: insist on him / his attending.',
+    examples: [
+      'Many participants objected to being filmed without consent.',
+      'She insisted on reviewing the draft before publication.',
+      'We are not accustomed to working under such tight scrutiny.',
+    ],
+  },
+  'en-c11-advanced-comparison': {
+    title: 'مقایسه‌ی پیشرفته: the more … the more، nowhere near as، all the more',
+    rule: 'The + صفت/قید تفضیلی …، the + تفضیلی … رابطه‌ی مستقیم دو تغییر را می‌گوید. nowhere near as / nothing like as یعنی «اصلاً به اندازه‌ی … نیست». half / twice as … as نسبت دقیق می‌دهد. all the more + صفت/قید یعنی «بیشتر از قبل به این دلیل».',
+    examples: [
+      'The longer negotiations drag on, the harder a deal becomes.',
+      'This quarter’s revenue is nowhere near as strong as forecast.',
+      'The delay made the final breakthrough all the more rewarding.',
+    ],
+  },
+  'en-c11-gradable-ungradable': {
+    title: 'قیدهای شدت با صفت‌های درجه‌پذیر و مطلق: utterly، virtually، marginally',
+    rule: 'صفت‌های مطلق/شدید (exhausted، absurd، impossible، identical) با very نمی‌آیند؛ با utterly، virtually، downright، completely می‌آیند. برای مقایسه از infinitely، vastly، considerably، marginally استفاده می‌کنیم (infinitely better، marginally cheaper).',
+    examples: [
+      'The revised budget is marginally lower than last year’s.',
+      'Such an assumption is downright misleading.',
+      'The two economic models are virtually identical.',
+    ],
+  },
+  'en-c11-reporting-verbs-c1': {
+    title: 'افعال گزارشی دقیق: allege، concede، refute، urge، boast، vow',
+    rule: 'هر فعل گزارشی الگوی خودش را دارد: allege / concede / hint + that؛ refute + اسم/ادعا؛ urge + مفعول + to + فعل؛ vow + to + فعل یا that؛ boast about/of + -ing یا boast that؛ accuse + مفعول + of + -ing. الگوی فعل را همراه خودش حفظ کن.',
+    examples: [
+      'The spokesperson conceded that the rollout had been rushed.',
+      'Regulators urged the bank to disclose its exposure immediately.',
+      'The report refutes the claim that exports have stalled.',
+    ],
+  },
+  'en-c11-impersonal-stance': {
+    title: 'موضع‌گیری غیرشخصی و آکادمیک: It stands to reason، Suffice it to say',
+    rule: 'در نوشتار آکادمیک و تجاری به‌جای I think از ساختارهای غیرشخصی استفاده می‌کنیم: It stands to reason that (منطقی است که)، There is little doubt that (تردید کمی هست که)، It remains to be seen whether (باید دید آیا)، Suffice it to say (that) (همین بس که).',
+    examples: [
+      'It stands to reason that higher tariffs will raise retail prices.',
+      'It remains to be seen whether the agreement will hold.',
+      'Suffice it to say, the negotiations did not go smoothly.',
+    ],
+  },
+  // English C1.2 – written in Persian for Persian speakers
+  'en-c12-reference-chains': {
+    title: 'زنجیره‌ی ارجاع: the former / the latter و اسم‌های پوسته',
+    rule: 'برای اشاره به دو مورد قبلی، the former اولی و the latter دومی است. برای پرهیز از تکرار، از such + اسم (such measures) و اسم‌های پوسته‌ای مثل this trend، this phenomenon، these findings استفاده می‌کنیم تا کل جمله‌ی قبل را در یک عبارت اسمی جمع کنیم.',
+    examples: [
+      'We discussed funding and staffing; the former is secure, but the latter remains uncertain.',
+      'Enrolment fell sharply, and this trend alarmed the faculty.',
+      'Such measures rarely solve the root problem.',
+    ],
+  },
+  'en-c12-textual-ellipsis': {
+    title: 'حذف متنی: gapping، حذف بعد از to و not so much X as Y',
+    rule: 'برای کوتاه و روان کردن متن، بخش تکراری را حذف می‌کنیم: حذف فعل در جمله‌ی دوم (Sara chose history, and Amir physics)، نگه داشتن to به‌تنهایی (I’d love to)، حذف گروه فعلی بعد از فعل کمکی (She passed, and he did too) و الگوی not so much X as Y برای دقیق‌تر کردن توصیف.',
+    examples: [
+      'Mina reviewed the data, and Reza the bibliography.',
+      'I meant to attend the lecture, though I didn’t manage to.',
+      'It is not so much a flaw as an oversight.',
+    ],
+  },
+  'en-c12-locative-inversion': {
+    title: 'وارونگی مکانی و حرکتی: On the hill stood… و Here comes…',
+    rule: 'وقتی عبارت مکان یا جهت اول جمله می‌آید، فعل حرکتی یا حالتی می‌تواند پیش از فاعل اسمی بیاید: On the hill stood a tower، Out rushed the crowd، Here comes the train، Attached is the file. نکته: اگر فاعل ضمیر باشد وارونه نمی‌شود: Here he comes (نه Here comes he).',
+    examples: [
+      'At the edge of the forest stood an abandoned cottage.',
+      'Out burst the audience before the curtain fell.',
+      'Here she comes with the manuscript.',
+    ],
+  },
+  'en-c12-comparative-inversion': {
+    title: 'وارونگی مقایسه‌ای و سبکی: as did…، than were…، so does…',
+    rule: 'در نثر رسمی و ادبی، بعد از as و than می‌توان فعل کمکی را پیش از فاعل اسمی آورد: as did her predecessor، more copies than were expected. بعد از so و neither هم وارونگی می‌آید (so does، neither did) و Little + فعل کمکی + فاعل برای تأکید ادبی به کار می‌رود.',
+    examples: [
+      'The novel won wide praise, as did its sequel.',
+      'Fewer manuscripts survived than were listed in the catalogue.',
+      'The first edition was rare, and so was the second.',
+    ],
+  },
+  'en-c12-passive-patterns': {
+    title: 'الگوهای پیشرفته‌ی مجهول: have/get، need + -ing و be to be',
+    rule: 'have/get + مفعول + اسم مفعول برای تجربه یا اتفاق ناخواسته (She had her car stolen) و با -ing برای به حرکت درآوردن یا تحمل وضعیت (get the system running). need + -ing معنی مجهول دارد (The lock needs fixing). be + to be + اسم مفعول برای دستور یا برنامه‌ی رسمی می‌آید.',
+    examples: [
+      'The witness had his phone confiscated by the officers.',
+      'Several clauses in the contract need revising.',
+      'All evidence is to be submitted before noon.',
+    ],
+  },
+  'en-c12-ergative-verbs': {
+    title: 'فعل‌های ارگاتیو: The door opened و Sales increased',
+    rule: 'فعل‌های ارگاتیو هم متعدی به کار می‌روند و هم بدون مجهول و بدون ذکر عامل، به‌شکل لازم: The police broke up the protest → The protest broke up. فعل‌هایی مثل open، close، shatter، increase، develop، melt و dissolve وقتی تغییر خودبه‌خودی است مجهول نمی‌شوند.',
+    examples: [
+      'The glass shattered when the gavel struck the bench.',
+      'Crime rates dropped sharply over the decade.',
+      'The hearing resumed after a brief recess.',
+    ],
+  },
+  'en-c12-conditional-alternatives': {
+    title: 'جایگزین‌های if: but for، supposing، on condition that',
+    rule: 'به‌جای if می‌توان از but for / without + اسم (اگر … نبود)، supposing / assuming (فرض کنیم)، on condition that (به‌شرط اینکه)، in the event of + اسم (در صورت وقوع) و ساختارهای رسمی were it not for (حال) و had it not been for (گذشته) استفاده کرد.',
+    examples: [
+      'But for the treaty, emissions would be far higher.',
+      'Were it not for coastal wetlands, storms would cause worse damage.',
+      'We will fund the scheme on condition that targets are met.',
+    ],
+  },
+  'en-c12-conditional-nuance': {
+    title: 'ظرافت‌های شرطی: if + will/would، if + should، even if',
+    rule: 'بعد از if معمولاً will نمی‌آید، اما برای درخواست مؤدبانه یا میل/امتناع می‌آید: If you will wait here / If you would sign. if + should احتمال کم را نشان می‌دهد. whether or not یعنی چه بشود چه نشود؛ even if یعنی حتی اگر، و only if شرط انحصاری است.',
+    examples: [
+      'If you would kindly review the draft, we can proceed.',
+      'If temperatures should exceed that limit, crops will fail.',
+      'Even if rainfall returns, aquifers will recover slowly.',
+    ],
+  },
+  'en-c12-preparatory-it': {
+    title: 'ساختار مقدماتی it: find it + صفت + to/that',
+    rule: 'وقتی مفعول یک مصدر (to …) یا بند that است، بعد از فعل‌هایی مثل find، make، consider، deem و owe یک it مقدماتی می‌گذاریم: I find it vital to sleep well. عبارت‌های ثابت take it for granted that (مسلم فرض کردن) و see to it that (مطمئن شدن از) هم همین الگو را دارند.',
+    examples: [
+      'Clinicians find it essential to monitor iron levels.',
+      'Many people take it for granted that supplements are harmless.',
+      'Please see to it that the samples are chilled.',
+    ],
+  },
+  'en-c12-existential-there': {
+    title: 'ساختارهای وجودی there: There appears to be و There being…',
+    rule: 'there علاوه بر be با فعل‌هایی مثل appear/seem/happen to be می‌آید و فعل با اسمِ بعدش مطابقت می‌کند. با There is no point / use + -ing بی‌فایده بودن را می‌گوییم. There comes a time when و بند وصفی رسمی There being no alternative… نیز کاربرد سطح بالا دارند.',
+    examples: [
+      'There appear to be several side effects.',
+      'There is no point taking vitamins without a diagnosis.',
+      'There being no clear cure, doctors focused on relief.',
+    ],
+  },
+  'en-c12-postpositive-adjectives': {
+    title: 'صفت‌های پس‌اسمی: the people involved و matters concerned',
+    rule: 'برخی صفت‌ها پس از اسم می‌آیند و گاهی معنای متفاوتی می‌گیرند: the people involved (افراد درگیر)، the only solution available، matters concerned (موضوعات مربوطه، در برابر concerned parents)، the president elect و بعد از ضمیرهای something/nothing (something worth noting).',
+    examples: [
+      'All residents involved were invited to the consultation.',
+      'That is the only green corridor available in the district.',
+      'The mayor elect pledged to expand tram lines.',
+    ],
+  },
+  'en-c12-compound-modifiers': {
+    title: 'صفت‌های مرکب و خط تیره: well-documented و far-reaching',
+    rule: 'وقتی دو یا چند کلمه با هم پیش از اسم صفت می‌سازند، معمولاً خط تیره می‌گیرند: well-documented، far-reaching، thought-provoking، ill-equipped، state-of-the-art، self-defeating. بعد از فعل (مسندی) معمولاً خط تیره برداشته می‌شود، و قیدهای ختم به -ly (widely known) خط تیره ندارند.',
+    examples: [
+      'The council approved a far-reaching transit plan.',
+      'Their state-of-the-art depot runs entirely on solar power.',
+      'The findings are well documented across Europe.',
+    ],
+  },
+  'en-c12-complex-prepositions': {
+    title: 'حروف اضافه‌ی مرکب: in light of، in lieu of، with a view to',
+    rule: 'در متن رسمی و مالی حروف اضافه‌ی چندکلمه‌ای جای پیوندهای ساده را می‌گیرند: in light of (با توجه به)، in lieu of (به‌جای)، on behalf of (از طرف)، by virtue of (به‌موجب)، at the expense of (به بهای)، irrespective of (صرف‌نظر از) و with a view to + -ing (به قصدِ).',
+    examples: [
+      'In light of rising inflation, the bank paused rate cuts.',
+      'She accepted shares in lieu of an annual bonus.',
+      'They audited the accounts with a view to cutting waste.',
+    ],
+  },
+  'en-c12-adj-noun-preps': {
+    title: 'حروف اضافه‌ی ثابت پس از صفت و اسم: averse to و discrepancy between',
+    rule: 'در سطح پیشرفته هر صفت و اسم حرف اضافه‌ی ثابت خود را دارد: averse to، conducive to، tantamount to، oblivious to (+ اسم یا -ing)، penchant for، implications for و discrepancy between. اشتباه رایج این است که بعد از to فعل ساده بگذاریم، در حالی که اینجا to حرف اضافه است.',
+    examples: [
+      'Conservative lenders are averse to taking high risks.',
+      'A sudden default would be tantamount to bankruptcy.',
+      'Auditors spotted a discrepancy between the two ledgers.',
+    ],
+  },
+  'en-c12-evaluative-language': {
+    title: 'زبان نقد و قیدهای ارزیابی: tellingly، ironically، ostensibly',
+    rule: 'قیدهای نظر (comment adverbs) در آغاز یا میان جمله داوری نویسنده را منتقل می‌کنند: tellingly (به‌طرزی گویا)، ironically (از قضا)، ostensibly (در ظاهر)، purportedly (بنابر ادعا)، remarkably (به‌طرزی چشمگیر). بعد از این قیدها در آغاز جمله ویرگول می‌آید و لحن نقد را دقیق می‌کنند.',
+    examples: [
+      'Tellingly, the director omitted the final chapter from the script.',
+      'Ostensibly a thriller, the film is actually a quiet family drama.',
+      'Purportedly based on diaries, the screenplay invents most scenes.',
+    ],
+  },
+  'en-c12-diplomatic-softening': {
+    title: 'نرم‌سازی دیپلماتیک: I was wondering if… و With respect…',
+    rule: 'برای نقد محترمانه یا مخالفت حرفه‌ای، حکم مستقیم را نرم می‌کنیم: I was wondering if…، It might be worth + -ing، I’m not entirely convinced that…، With respect, I’d beg to differ و قیدهای نرم‌کننده مثل slightly، somewhat و rather. این ساختارها نقد را دقیق و مؤدبانه نگه می‌دارند.',
+    examples: [
+      'I was wondering if we might trim the opening montage.',
+      'It might be worth reconsidering the pacing in act two.',
+      'With respect, I’d beg to differ on the soundtrack.',
+    ],
+  },
+  // English C2.1 – written in Persian for Persian speakers
+  'en-c21-register-shift': {
+    title: 'تغییر سطح زبان: ask / question / interrogate و قیدهای رسمی',
+    rule: 'در انگلیسی سه‌گانه‌های ریشه‌ای لحن را عوض می‌کنند: واژه‌ی آنگلوساکسون روزمره است (ask، end)، واژه‌ی فرانسوی خنثی‌تر (question، finish)، و واژه‌ی لاتینی رسمی و دقیق (interrogate، terminate). قیدهای رسمی مثل whereby (که از طریق آن)، hitherto (تاکنون) و thereafter (پس از آن) در متون حقوقی و علمی می‌آیند.',
+    examples: [
+      'ask (روزمره) · question (خنثی) · interrogate (رسمی)',
+      'A scheme whereby residents share solar power.',
+      'Hitherto unknown manuscripts surfaced in the archive.',
+    ],
+  },
+  'en-c21-understatement': {
+    title: 'کم‌گویی و نفیِ ضد: not unimpressive، hardly ideal',
+    rule: 'در انگلیسیِ مودبانه و طنزآمیز، به‌جای صفت تند از نفیِ ضد (litotes: not unimpressive، no small feat) یا کم‌گویی (meiosis: hardly ideal، rather unfortunate، a touch ambitious) استفاده می‌کنند. معنی واقعی معمولاً بسیار قوی‌تر از ظاهر جمله است.',
+    examples: [
+      'Her debut novel is not unimpressive.',
+      'Losing the main server before launch is hardly ideal.',
+      'Finishing the project on time was no small feat.',
+    ],
+  },
+  'en-c21-parallelism': {
+    title: 'توازن نحوی: سه‌گانه، تضاد و تقارن معکوس',
+    rule: 'در نثر فاخر و سخنرانی، بخش‌های هم‌تراز شکل دستوری یکسان می‌گیرند: سه‌گانه (tricolon) سه بخش هم‌وزن می‌سازد، تضاد (antithesis) دو مفهوم روبه‌رو را کنار هم می‌گذارد، و تقارن معکوس (chiasmus) ترتیب را برمی‌گرداند (A–B / B–A). برهم‌زدن شکل دستوری ریتم جمله را می‌شکند.',
+    examples: [
+      'We came to listen, to learn, and to act.',
+      'Patience builds trust; haste destroys it.',
+      'Ask not what the plan promises, but what you promise the plan.',
+    ],
+  },
+  'en-c21-rhetorical-devices': {
+    title: 'پرسش بلاغی و امتیازدهی رسمی',
+    rule: 'پرسش بلاغی برای اقناع است نه جواب گرفتن. برای پذیرشِ مؤدبانه‌ی بخشی از حرف مقابل و ردِ نتیجه‌اش از عبارت‌های ثابت می‌آورند: Be that as it may، Far be it from me to + فعل ساده، Tempting though it is، و Much though one might wish.',
+    examples: [
+      'Be that as it may, the budget still falls short.',
+      'Far be it from me to question the committee’s motives.',
+      'Tempting though it is to delay, we must vote today.',
+    ],
+  },
+  'en-c21-metaphor-families': {
+    title: 'خانواده‌های استعاره در اقتصاد و گفتمان عمومی',
+    rule: 'گفتمان اقتصادی و خبری بر استعاره‌های منظم تکیه دارد: دریا و آب (weather the storm، watershed، ripple effect)، معماری (bolster، erode، cornerstone)، مسیر (bottleneck، roadmap) و نبرد (spearhead، fend off). در یک جمله، استعاره‌های ناهماهنگ را با هم قاطی نکن.',
+    examples: [
+      'Small exporters struggled to weather the storm.',
+      'Chronic inflation can erode public confidence.',
+      'A single port strike caused a ripple effect across Europe.',
+    ],
+  },
+  'en-c21-fixed-binomials': {
+    title: 'جفت‌واژه‌های ثابت: by and large، null and void',
+    rule: 'جفت‌واژه‌های ثابت (binomials) دو واژه‌اند که با and یا or با ترتیب تغییرناپذیر کنار هم می‌آیند: by and large (به‌طور کلی)، null and void (باطل)، pros and cons، wear and tear، trial and error، far and wide، part and parcel، safe and sound. جای دو کلمه عوض نمی‌شود.',
+    examples: [
+      'By and large, the reforms met expectations.',
+      'The unsigned clause was declared null and void.',
+      'Occasional setbacks are part and parcel of research.',
+    ],
+  },
+  'en-c21-absolute-clauses': {
+    title: 'جمله‌واره‌ی مطلق: Weather permitting، That said',
+    rule: 'جمله‌واره‌ی مطلق (nominative absolute) فاعلِ جداگانه‌ی خودش را همراه با صفت فاعلی/مفعولی یا صفت می‌آورد، بدون فعلِ صرف‌شده: Weather permitting، All things considered، The deal having been signed، Eyes fixed on the screen، That said. برای فشرده‌سازی رسمی به کار می‌رود.',
+    examples: [
+      'Weather permitting, the ceremony will take place outdoors.',
+      'The contract having been signed, work began immediately.',
+      'All things considered, the merger proved remarkably smooth.',
+    ],
+  },
+  'en-c21-extraposition-weight': {
+    title: 'وزنِ پایان جمله و برون‌نهادن (Extraposition)',
+    rule: 'در انگلیسیِ طبیعی، بخش طولانی و سنگین به آخر جمله می‌رود (end-weight). به‌جای فاعلِ سنگینِ That-clause، از It ساختگی استفاده می‌کنیم: It surprised us that he resigned. البته در متنِ بسیار رسمی، That + بند در جایگاه فاعل هم ممکن است و فعلش مفرد است.',
+    examples: [
+      'It remains unclear whether the algorithm scales safely.',
+      'We find it remarkable that the model passed every audit.',
+      'That the dataset was incomplete soon became evident.',
+    ],
+  },
+  'en-c21-irony-implicature': {
+    title: 'کنایه و معنای ضمنی: As if…، Tell me about it',
+    rule: 'در کاربست‌شناسی، گوینده اغلب معنای اصلی را غیرمستقیم می‌رساند. عبارت‌هایی مثل As if … (اصلاً محال است!)، Don’t tell me … (نگو که دوباره …)، Not that I’m complaining (کنایه‌آمیز) و Tell me about it (دقیقاً می‌فهمم، خودم کشیده‌ام!) لحن طنز یا شکایت ظریف می‌سازند.',
+    examples: [
+      'As if anyone actually reads a forty-page policy memo.',
+      'Don’t tell me the printer jammed five minutes before the pitch.',
+      'The commute was brutal today. — Tell me about it!',
+    ],
+  },
+  'en-c21-vague-distancing': {
+    title: 'فاصله‌گذاری و بیان غیرقطعی: so to speak، as it were',
+    rule: 'برای فاصله گرفتن از دقتِ لفظیِ یک تعبیر یا نقل غیرمستقیم، از نشانه‌های فاصله‌گذاری استفاده می‌کنیم: so to speak و as it were (به‌اصطلاح)، in a manner of speaking (به‌نوعی)، loosely speaking (به‌طور کلی)، or words to that effect (یا چیزی به این مضمون)، و supposedly (به‌ظاهر/ادعا می‌شود).',
+    examples: [
+      'He was asked to step down, or words to that effect.',
+      'The new director is, as it were, the architect of the turnaround.',
+      'The update was supposedly tested before release.',
+    ],
+  },
+  'en-c21-formulaic-subjunctive': {
+    title: 'وجه التزامی ثابت: Suffice it to say، Come what may',
+    rule: 'برخی عبارت‌های کهن شکل ساده‌ی التزامی (فعل بدون s و بدون زمان) را حفظ کرده‌اند و تغییرپذیر نیستند: Suffice it to say (همین بس که)، Come what may (هرچه پیش آید)، Be that as it may، Far be it from me، Heaven forbid، Lest we forget (مبادا فراموش کنیم) و So be it.',
+    examples: [
+      'Suffice it to say, the clinical trial exceeded expectations.',
+      'Come what may, patient confidentiality comes first.',
+      'Lest we forget, earlier vaccines took decades to develop.',
+    ],
+  },
+  'en-c21-modal-subtlety': {
+    title: 'ظرافت‌های وجهی: might as well، would rather have، dare / need',
+    rule: 'may/might as well یعنی «حالا که این‌طور شد، بهتر است …». would rather have + اسم مفعول حسرت انتخابی در گذشته است. should happen to احتمال کم در شرط رسمی است. dare و need در جمله‌ی منفی و پرسشیِ رسمی می‌توانند بی‌نیاز از do به‌عنوان نیمه‌وجهی بیایند: Need we ask? / Dare I say…',
+    examples: [
+      'Since the clinic is closed, we might as well call tomorrow.',
+      'I would rather have consulted a specialist earlier.',
+      'Need we repeat the dosage if symptoms subside?',
+    ],
+  },
+  'en-c21-headlinese': {
+    title: 'دستور تیترها: حال ساده برای گذشته و مصدر برای آینده',
+    rule: 'تیترهای خبری برای صرفه‌جویی در فضا قوانین خاص دارند: حال ساده برای رویداد گذشته (Minister quits)، مصدر با to برای آینده (Bank to cut rates)، حذف حروف تعریف و فعل be (Bridge damaged)، و فعل‌های کوتاه و پرانرژی مثل vow (قول دادن)، slam (تاختن به)، spark (برپا کردن)، bid (تلاش)، axe (حذف کردن).',
+    examples: [
+      'Central Bank to Hike Rates Amid Inflation Fears',
+      'Opposition Slams Tax Bill as Talks Stall',
+      'Tech Giant Axes 400 Roles in Cost-Cutting Drive',
+    ],
+  },
+  'en-c21-framing-bias': {
+    title: 'قاب‌بندی خبری و پیش‌فرض: claim در برابر reveal',
+    rule: 'انتخاب فعل گزارشگر جهت‌گیری نویسنده را نشان می‌دهد: reveal و confirm گزارش را حقیقت فرض می‌کنند، claim و allege تردید می‌اندازند، admit و concede پذیرشِ ناخوشایند را القا می‌کنند، و point out / explain خنثی‌ترند. قید allegedly برای اتهام اثبات‌نشده و reportedly برای نقلِ منابع است.',
+    examples: [
+      'Auditors revealed three undisclosed accounts. (قطعی)',
+      'The spokesperson claimed the leak was harmless. (با تردید)',
+      'The firm allegedly ignored safety warnings.',
+    ],
+  },
+  'en-c21-neologisms-blends': {
+    title: 'واژه‌سازی نوین: آمیخته‌ها، تغییر نقش و پیشوندهای زایا',
+    rule: 'انگلیسیِ معاصر با سه روش واژه می‌سازد: آمیخته‌سازی (blends: fintech، netizen، infodemic)، تغییر نقش بدون پسوند (conversion: to spearhead، to greenlight، to benchmark)، و پیشوندهای زایا مثل meta- (فرا)، pseudo- (شبه)، quasi- (نیمه/به‌ظاهر) و hyper- (بیش‌ازحد).',
+    examples: [
+      'The board greenlit the prototype after benchmarking competitors.',
+      'A quasi-autonomous network handles routine alerts.',
+      'Hyper-personalised feeds can trap users in echo chambers.',
+    ],
+  },
+  'en-c21-subtle-synonyms': {
+    title: 'بار معنایی مترادف‌ها: frugal در برابر stingy',
+    rule: 'دو واژه‌ی هم‌معنی از نظر معنای پایه (denotation) اغلب بار احساسیِ متفاوتی (connotation) دارند: frugal (صرفه‌جو، مثبت) در برابر stingy (خسیس، منفی)؛ assertive/pushy؛ renowned/notorious؛ candid/blunt؛ meticulous/pedantic. در سطح C2 انتخاب درستِ بار معنایی حیاتی است.',
+    examples: [
+      'She is frugal with resources, not stingy.',
+      'His candid critique helped, whereas hers felt needlessly blunt.',
+      'A meticulous editor catches errors; a pedantic one stalls progress.',
+    ],
+  },
+  // English C2.2 – written in Persian for Persian speakers
+  'en-c22-literary-syntax': {
+    title: 'نحو ادبی: گفتار غیرمستقیم آزاد، وارونگی و حذف',
+    rule: 'در نثر ادبی، گفتار غیرمستقیم آزاد صدای شخصیت را بدون فعل نقل‌قول در سوم‌شخص می‌آورد. وارونگی شاعرانه قید مکان یا صفت را اول جمله می‌گذارد (Down fell the rain). زنجیره‌ی وجه وصفی و ایجاز (zeugma و ellipsis) نثر را فشرده و آهنگین می‌کنند.',
+    examples: [
+      'Could she really leave before dawn? She would not hesitate again.',
+      'Across the silent valley echoed the distant bells.',
+      'He lost his temper and his keys in the same afternoon.',
+    ],
+  },
+  'en-c22-figurative-devices': {
+    title: 'آرایه‌های ادبی: مجاز، کنایه، پارادوکس و حسن‌تعبیر',
+    rule: 'مجاز مرسل (metonymy) نامی مرتبط را جای مفهوم می‌گذارد (the Crown برای سلطنت) و مجاز جزء به کل (synecdoche) بخش را جای کل می‌آورد (all hands on deck). oxymoron دو مفهوم متضاد کنار هم است، euphemism تعبیر نرم‌تر، hyperbole اغراق و personification جان‌بخشی است.',
+    examples: [
+      'The White House issued a brief statement. (metonymy)',
+      'A deafening silence followed the announcement. (oxymoron)',
+      'The wind whispered through the empty orchard. (personification)',
+    ],
+  },
+  'en-c22-legal-structures': {
+    title: 'ساختارهای حقوقی: shall، whereas، notwithstanding',
+    rule: 'در متن قرارداد و قانون، shall برای الزام حقوقی به کار می‌رود (The tenant shall pay). whereas مقدمه و زمینه را می‌آورد، notwithstanding یعنی «با وجود»، pursuant to یعنی «به موجب»، subject to یعنی «مشروط به» و without prejudice to یعنی «بدون لطمه به».',
+    examples: [
+      'The contractor shall deliver the final report within thirty days.',
+      'Notwithstanding the delay, the agreement remains binding.',
+      'Pursuant to Clause 4, all disputes are subject to arbitration.',
+    ],
+  },
+  'en-c22-nominal-density': {
+    title: 'فشردگی اسمی و عبارت‌های the extent / degree to which',
+    rule: 'نثر حقوقی و رسمی اطلاعات را در گروه‌های اسمی چندلایه با پیش‌وابسته و پس‌وابسته جمع می‌کند. برای سنجش میزان در ساختارهای رسمی از the extent to which و the degree to which استفاده می‌کنیم؛ حرف اضافه to قبل از which می‌آید، نه that.',
+    examples: [
+      'The extent to which the statute applies remains contested.',
+      'A newly enacted municipal housing ordinance took effect today.',
+      'The degree to which courts defer to agencies varies widely.',
+    ],
+  },
+  'en-c22-uk-us-grammar': {
+    title: 'تفاوت‌های دستوری انگلیسی بریتانیایی و آمریکایی',
+    rule: 'در بریتانیا اسم‌های جمع‌نما (team, government) می‌توانند فعل جمع بگیرند (The team are ready)، اما در آمریکا معمولاً مفردند. آمریکا از gotten و گذشته‌ی ساده با just/already/yet استفاده می‌کند؛ بریتانیا got، حال کامل و have you got را ترجیح می‌دهد. different from/to/than هم متفاوت است.',
+    examples: [
+      'UK: The committee have reached a decision. · US: The committee has reached a decision.',
+      'UK: Have you eaten yet? · US: Did you eat yet?',
+      'UK: It has got much colder. · US: It has gotten much colder.',
+    ],
+  },
+  'en-c22-uk-us-lexis': {
+    title: 'واژه‌های دوپهلو در انگلیسی بریتانیایی و آمریکایی',
+    rule: 'بعضی واژه‌ها در بریتانیا و آمریکا معنای متفاوت یا حتی متضاد دارند: table a motion در بریتانیا یعنی «طرح کردن» اما در آمریکا «به تعویق انداختن». homely در بریتانیا «دنج» و در آمریکا «بی‌ظرافت» است؛ momentarily در آمریکا «به‌زودی» و در بریتانیا «برای لحظه‌ای کوتاه».',
+    examples: [
+      'UK: She tabled a proposal for debate. · US: They tabled the bill until autumn.',
+      'UK: quite good (نسبتاً خوب) · US: quite good (خیلی خوب)',
+      'UK: a fortnight (دو هفته) · US: two weeks',
+    ],
+  },
+  'en-c22-proverb-grammar': {
+    title: 'ساختار حذفی در ضرب‌المثل‌های انگلیسی',
+    rule: 'بسیاری از ضرب‌المثل‌های انگلیسی فعل یا فاعل را حذف می‌کنند و بر تقارن تکیه دارند: Out of sight, out of mind؛ Easy come, easy go؛ Better safe than sorry. الگوی The + صفت تفضیلی …، the + صفت تفضیلی و امر کهن Waste not, want not نیز بسیار رایج‌اند.',
+    examples: ['Out of sight, out of mind.', 'The sooner, the better.', 'Waste not, want not.'],
+  },
+  'en-c22-cultural-allusions': {
+    title: 'اشارات فرهنگی و ادبی: Achilles’ heel، catch-22 و …',
+    rule: 'در انگلیسی سطح استادی اشاره‌های اسطوره‌ای، تاریخی و ادبی بار معنایی فشرده دارند: Achilles’ heel (نقطه‌ضعف مهلک)، Pandora’s box (سرچشمه‌ی دردسرهای بی‌پایان)، Pyrrhic victory (پیروزی پرهزینه)، catch-22 (بن‌بست دوگانه) و red herring (انحراف حواس).',
+    examples: [
+      'Poor logistics proved to be the campaign’s Achilles’ heel.',
+      'Winning the lawsuit at bankrupting cost was a Pyrrhic victory.',
+      'You need experience to get a job, and a job to get experience—a classic catch-22.',
+    ],
+  },
+  'en-c22-logical-connectors': {
+    title: 'پیوندهای منطقی و فلسفی: ergo، vis-à-vis، a priori',
+    rule: 'در استدلال فلسفی و دانشگاهی از پیوندهای دقیق و وام‌واژه‌های لاتین و فرانسوی استفاده می‌شود: ergo (بنابراین)، ipso facto (به‌خودی‌خود)، a priori (پیشینی)، vis-à-vis (در قبال/نسبت به)، conversely (برعکس)، by the same token (به همان قیاس) و mutatis mutandis (با اعمال تغییرات لازم).',
+    examples: [
+      'The premise is false; ergo, the conclusion cannot stand.',
+      'Rights entail duties; by the same token, authority entails accountability.',
+      'We must reassess our policy vis-à-vis emerging technologies.',
+    ],
+  },
+  'en-c22-counterfactual-chains': {
+    title: 'زنجیره‌های شرطی خلاف واقع: Even had …، Were it to have …',
+    rule: 'برای بررسی زنجیره‌ای پیامدهای فرضی در فلسفه و اخلاق، شرط‌های وارونه و لایه‌لایه به کار می‌روند: Even had they intervened…، Were the policy to have succeeded…، What if courts were to reject…. زمان هر بند رابطه‌ی گذشته و نتیجه‌ی آن را دقیق مشخص می‌کند.',
+    examples: [
+      'Even had the warning arrived earlier, the outcome might not have changed.',
+      'Were the treaty to have been ratified, emissions would be lower today.',
+      'What if the committee were to overturn its own precedent?',
+    ],
+  },
+  'en-c22-sensory-modifiers': {
+    title: 'توصیف‌گرهای حسی و نقد هنری: قید + صفت',
+    rule: 'در نقد هنر و ادبیات، قیدهای دقیق بار حسی و ارزشی صفت را تیز می‌کنند: painstakingly crafted (با وسواس ساخته)، hauntingly evocative (برانگیزاننده و ماندگار)، starkly minimalist (به‌شدت مینیمال)، deeply resonant (عمیقاً تأثیرگذار) و richly textured (پربافت و غنی).',
+    examples: [
+      'The film offers a hauntingly evocative portrait of exile.',
+      'Her starkly minimalist sculptures command the entire gallery.',
+      'The novel is a richly textured meditation on memory.',
+    ],
+  },
+  'en-c22-participle-adjectives-c2': {
+    title: 'صفت‌های مرکب وصفی: awe-inspiring، much-vaunted، hard-won',
+    rule: 'صفت‌های مرکب با اسم مفعول یا وجه وصفی پیش از اسم خط تیره می‌گیرند: اسم/قید + -ing برای اثر فعال (awe-inspiring, thought-provoking) و قید/صفت + اسم مفعول برای حالت مفعولی (much-vaunted, little-known, hard-won, ill-fated). پس از فعل ربطی معمولاً بدون خط تیره‌اند.',
+    examples: [
+      'The museum unveiled a little-known masterpiece from 1640.',
+      'Their hard-won reforms reshaped public architecture.',
+      'The much-vaunted exhibition drew mixed reviews.',
+    ],
+  },
+  'en-c22-complex-clauses-c2': {
+    title: 'جمله‌واره‌های قیدی و شرطی پیچیده: however، whatever، no matter',
+    rule: 'برای تعمیم یا تقابل در سیاست‌گذاری از کلمات -ever و no matter استفاده می‌کنیم: however + صفت/قید + فاعل + فعل (however daunting it may seem)، whatever + اسم (whatever the cost)، no matter how/what و whoever + فعل. بعد از این بندها ترتیب اصلی جمله حفظ می‌شود.',
+    examples: [
+      'However daunting the transition may seem, delay is costlier.',
+      'Whatever the short-term cost, grid modernisation is essential.',
+      'No matter how ambitious the pledge, enforcement determines results.',
+    ],
+  },
+  'en-c22-precision-quantifiers': {
+    title: 'مقدارنماهای دقیق: a fraction of، upwards of، all but',
+    rule: 'برای بیان دقیق آمار و نسبت‌ها در گزارش و سیاست‌گذاری: a fraction of (کسری کوچک)، the overwhelming majority (اکثریت قاطع)، upwards of (بیش از)، scarcely any (تقریباً هیچ)، virtually none (عملاً هیچ)، all but (تقریباً به‌طور کامل) و anything but (به‌هیچ‌وجه).',
+    examples: [
+      'Only a fraction of the pledged funds reached rural communities.',
+      'The project will cost upwards of two billion dollars.',
+      'The coastal wetlands have been all but erased by erosion.',
+    ],
+  },
+  'en-c22-nuance-particles': {
+    title: 'نشانه‌های ظرافت و موضع‌گیری: mind you، if anything، for all that',
+    rule: 'نشانه‌های موضع‌گیری لحن گوینده را دقیق تنظیم می‌کنند: incidentally (به‌مناسبت/راستی)، frankly (صادقانه)، admittedly (باید پذیرفت)، mind you (البته یادت باشد)، by all means (حتماً)، for all that (با همه‌ی این‌ها) و if anything (اگر قرار باشد چیزی بگویم، حتی بیشتر).',
+    examples: [
+      'The draft is ambitious—mind you, the budget is still uncertain.',
+      'He did not soften his critique; if anything, he sharpened it.',
+      'The talks were tense; for all that, both delegations signed.',
+    ],
+  },
+  'en-c22-c2-synthesis': {
+    title: 'جمع‌بندی ظرایف C2: like/as، fewer/less، lie/lay، imply/infer',
+    rule: 'در سطح استادی تفاوت‌های دقیق تعیین‌کننده‌اند: fewer برای شمارا و less برای ناشمارا؛ lie (دراز کشیدن، لازم: lay/lain) و lay (گذاشتن، متعدی: laid)؛ rise (لازم) و raise (متعدی)؛ imply (اشاره کردن) و infer (برداشت کردن)؛ disinterested (بی‌طرف) و uninterested (بی‌علاقه)؛ کل comprises اجزا.',
+    examples: [
+      'Fewer delegates attended this year, and there was less debate.',
+      'Her tone implied doubt, from which I inferred a refusal.',
+      'The panel comprises five disinterested experts.',
+    ],
+  },
   'fr-tu-vous': {
     title: 'tu or vous?',
     rule: 'Use tu with friends, family, children and people your age you know well. Use vous with strangers, your boss, your teacher and shop staff, and always when you speak to more than one person. Switch to tu only when the other person offers it.',

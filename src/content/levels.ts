@@ -133,7 +133,7 @@ const FRENCH_LEVELS: LevelMeta[] = (
   ] satisfies LevelMeta[]
 ).sort((a, b) => FRENCH_ORDER.indexOf(a.id) - FRENCH_ORDER.indexOf(b.id));
 
-/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 to B2 (A1.1 to B2.2). */
+/** English is only offered to Persian speakers (see `uiLangs` in languages.ts); A1 to C2 (A1.1 to C2.2). */
 const ENGLISH_LEVELS: LevelMeta[] = [
   {
     language: 'en',
@@ -201,6 +201,42 @@ const ENGLISH_LEVELS: LevelMeta[] = [
       'وارونگی، جمله‌ی شکافته، احتیاط در بیان، اسم‌سازی و لحن رسمی، جمله‌واره‌ها و حذف، اصطلاح‌ها، ساخت واژه، ساختارهای رسمی',
     status: 'available',
     load: () => import('./en-b2-2'),
+  },
+  {
+    language: 'en',
+    id: 'en-c1-1',
+    title: 'C1.1',
+    subtitle:
+      'بازبینی ظریف زمان‌ها، افعال عبارتی سه‌بخشی، جمله‌واره‌های پیشرفته، پیوندهای رسمی، الگوهای پیچیده‌ی فعل، مقایسه‌ی دقیق و گزارش آکادمیک',
+    status: 'available',
+    load: () => import('./en-c1-1'),
+  },
+  {
+    language: 'en',
+    id: 'en-c1-2',
+    title: 'C1.2',
+    subtitle:
+      'انسجام متن، وارونگی مکانی و سبکی، مجهول پیشرفته، شرطی فراتر از if، ساختارهای مقدماتی it و there، صفت‌های مرکب، حروف اضافه‌ی پیچیده و زبان نقد',
+    status: 'available',
+    load: () => import('./en-c1-2'),
+  },
+  {
+    language: 'en',
+    id: 'en-c2-1',
+    title: 'C2.1',
+    subtitle:
+      'تسلط بر سطوح زبان، بلاغت و اقناع، استعاره‌های مفهومی، معماری نحو، کنایه و معناشناسی ضمنی، وجه التزامی ثابت، زبان تیترها و ظرافت واژگانی',
+    status: 'available',
+    load: () => import('./en-c2-1'),
+  },
+  {
+    language: 'en',
+    id: 'en-c2-2',
+    title: 'C2.2',
+    subtitle:
+      'سبک ادبی، زبان حقوق و سیاست، گونه‌های جهانی انگلیسی، ضرب‌المثل و اشارات فرهنگی، فلسفه و اخلاق، هنر، سیاست‌گذاری اقلیمی و جمع‌بندی سطح استادی',
+    status: 'available',
+    load: () => import('./en-c2-2'),
   },
 ];
 

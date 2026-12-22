@@ -775,6 +775,330 @@ export const TAGS = {
     emoji: '📜',
   },
   'en-b22-as-if': { label: 'as if / as though + were / had', group: 'grammar', emoji: '🎭' },
+  // grammar points – English C1.1 (a course for Persian speakers)
+  'en-c11-aspect-nuance': {
+    label: 'Dynamic stative verbs & historic present',
+    group: 'grammar',
+    emoji: '🕰️',
+  },
+  'en-c11-future-in-past': {
+    label: 'was going to, was about to, was to have done, would',
+    group: 'grammar',
+    emoji: '⏪',
+  },
+  'en-c11-epistemic-modals': {
+    label: 'will / would, should / ought to, may well, could easily',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c11-modal-expressions': {
+    label: 'be bound to, be liable to, be apt to, stand to',
+    group: 'grammar',
+    emoji: '🎯',
+  },
+  'en-c11-three-part-phrasals': {
+    label: 'put up with, get round to, come down to, live up to',
+    group: 'grammar',
+    emoji: '🧩',
+  },
+  'en-c11-phrasal-nouns': {
+    label: 'breakthrough, setback, outcome, backlash, upshot',
+    group: 'grammar',
+    emoji: '📦',
+  },
+  'en-c11-nonfinite-clauses': {
+    label: 'With + O + -ing/pp, What with …, Given that …',
+    group: 'grammar',
+    emoji: '🧱',
+  },
+  'en-c11-sentential-relatives': {
+    label: ', which …, at which point, in which case, whereby',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-c11-concessive-c1': {
+    label: 'notwithstanding, albeit, much as, even so, granted that',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c11-cause-consequence-c1': {
+    label: 'stem from, give rise to, hence, thereby, on the grounds that',
+    group: 'grammar',
+    emoji: '➡️',
+  },
+  'en-c11-perfect-infinitive': {
+    label: 'seem to have done, claim to have been, glad to have met',
+    group: 'grammar',
+    emoji: '⏳',
+  },
+  'en-c11-verb-preposition-ing': {
+    label: 'insist on, object to, resent, be accustomed to + -ing',
+    group: 'grammar',
+    emoji: '⚙️',
+  },
+  'en-c11-advanced-comparison': {
+    label: 'the more … the more, nowhere near as, all the more',
+    group: 'grammar',
+    emoji: '📏',
+  },
+  'en-c11-gradable-ungradable': {
+    label: 'utterly, virtually, downright, infinitely, marginally',
+    group: 'grammar',
+    emoji: '🌡️',
+  },
+  'en-c11-reporting-verbs-c1': {
+    label: 'allege, concede, refute, urge, boast, hint, vow',
+    group: 'grammar',
+    emoji: '🗞️',
+  },
+  'en-c11-impersonal-stance': {
+    label: 'It stands to reason, It remains to be seen, Suffice it to say',
+    group: 'grammar',
+    emoji: '🏛️',
+  },
+  // grammar points – English C1.2 (a course for Persian speakers)
+  'en-c12-reference-chains': {
+    label: 'the former / the latter, such + noun, shell nouns',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-c12-textual-ellipsis': {
+    label: 'Gapping, to-ellipsis, VP ellipsis, not so much X as Y',
+    group: 'grammar',
+    emoji: '✂️',
+  },
+  'en-c12-locative-inversion': {
+    label: 'Here comes…, Out rushed…, On the hill stood…',
+    group: 'grammar',
+    emoji: '🧭',
+  },
+  'en-c12-comparative-inversion': {
+    label: 'as did…, than were…, so does…, neither did…',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c12-passive-patterns': {
+    label: 'have/get + O + -ing/pp, need + -ing, be to be done',
+    group: 'grammar',
+    emoji: '🛠️',
+  },
+  'en-c12-ergative-verbs': {
+    label: 'Ergative verbs: The door opened, Sales increased',
+    group: 'grammar',
+    emoji: '🔄',
+  },
+  'en-c12-conditional-alternatives': {
+    label: 'but for, without, supposing, on condition that, were it not for',
+    group: 'grammar',
+    emoji: '🔀',
+  },
+  'en-c12-conditional-nuance': {
+    label: 'if + will/would, if + should, whether or not, even if vs only if',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c12-preparatory-it': {
+    label: 'find/make/consider it + adj + to/that, take it for granted',
+    group: 'grammar',
+    emoji: '📌',
+  },
+  'en-c12-existential-there': {
+    label: 'There appears to be, There is no point -ing, There being…',
+    group: 'grammar',
+    emoji: '📍',
+  },
+  'en-c12-postpositive-adjectives': {
+    label: 'the people involved, the only solution available, matters concerned',
+    group: 'grammar',
+    emoji: '🏷️',
+  },
+  'en-c12-compound-modifiers': {
+    label: 'well-documented, far-reaching, state-of-the-art',
+    group: 'grammar',
+    emoji: '🧱',
+  },
+  'en-c12-complex-prepositions': {
+    label: 'in light of, in lieu of, with a view to -ing, by virtue of',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-c12-adj-noun-preps': {
+    label: 'averse to, conducive to, tantamount to, discrepancy between',
+    group: 'grammar',
+    emoji: '📎',
+  },
+  'en-c12-evaluative-language': {
+    label: 'tellingly, ironically, ostensibly, purportedly, evaluative framing',
+    group: 'grammar',
+    emoji: '🔍',
+  },
+  'en-c12-diplomatic-softening': {
+    label: 'I was wondering if…, It might be worth -ing, With respect…',
+    group: 'grammar',
+    emoji: '🪶',
+  },
+  // grammar points – English C2.1 (a course for Persian speakers)
+  'en-c21-register-shift': {
+    label: 'Register shift: ask / question / interrogate, whereby',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c21-understatement': {
+    label: 'Litotes & meiosis: not unimpressive, hardly ideal',
+    group: 'grammar',
+    emoji: '🫖',
+  },
+  'en-c21-parallelism': {
+    label: 'Tricolon, antithesis, chiasmus & parallel clauses',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c21-rhetorical-devices': {
+    label: 'Rhetorical questions & formal concessions',
+    group: 'grammar',
+    emoji: '🎙️',
+  },
+  'en-c21-metaphor-families': {
+    label: 'Conceptual metaphors: weather the storm, erode, bolster',
+    group: 'grammar',
+    emoji: '🌊',
+  },
+  'en-c21-fixed-binomials': {
+    label: 'Fixed binomials: by and large, null and void',
+    group: 'grammar',
+    emoji: '🔗',
+  },
+  'en-c21-absolute-clauses': {
+    label: 'Nominative absolutes: Weather permitting, That said',
+    group: 'grammar',
+    emoji: '🏛️',
+  },
+  'en-c21-extraposition-weight': {
+    label: 'End-weight, extraposition & That-clause subjects',
+    group: 'grammar',
+    emoji: '🏋️',
+  },
+  'en-c21-irony-implicature': {
+    label: 'Irony & implicature: As if…, Tell me about it',
+    group: 'grammar',
+    emoji: '😏',
+  },
+  'en-c21-vague-distancing': {
+    label: 'Distancing: so to speak, as it were, supposedly',
+    group: 'grammar',
+    emoji: '🌫️',
+  },
+  'en-c21-formulaic-subjunctive': {
+    label: 'Formulaic subjunctive: Suffice it to say, Come what may',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-c21-modal-subtlety': {
+    label: 'might as well, would rather have, dare / need',
+    group: 'grammar',
+    emoji: '🎛️',
+  },
+  'en-c21-headlinese': {
+    label: 'Headlinese: present for past, to-inf for future',
+    group: 'grammar',
+    emoji: '🗞️',
+  },
+  'en-c21-framing-bias': {
+    label: 'Framing & reporting verbs: claim vs reveal, allegedly',
+    group: 'grammar',
+    emoji: '🔎',
+  },
+  'en-c21-neologisms-blends': {
+    label: 'Blends, conversion & prefixes (meta-, quasi-, hyper-)',
+    group: 'grammar',
+    emoji: '🧪',
+  },
+  'en-c21-subtle-synonyms': {
+    label: 'Connotation: frugal/stingy, candid/blunt, meticulous/pedantic',
+    group: 'grammar',
+    emoji: '🎨',
+  },
+  // grammar points – English C2.2 (a course for Persian speakers)
+  'en-c22-literary-syntax': {
+    label: 'Free indirect discourse, poetic inversion & zeugma',
+    group: 'grammar',
+    emoji: '🪶',
+  },
+  'en-c22-figurative-devices': {
+    label: 'Metonymy, synecdoche, oxymoron & hyperbole',
+    group: 'grammar',
+    emoji: '🎭',
+  },
+  'en-c22-legal-structures': {
+    label: 'shall, whereas, notwithstanding, pursuant to',
+    group: 'grammar',
+    emoji: '⚖️',
+  },
+  'en-c22-nominal-density': {
+    label: 'Dense noun phrases & the extent to which',
+    group: 'grammar',
+    emoji: '🏛️',
+  },
+  'en-c22-uk-us-grammar': {
+    label: 'UK vs US grammar (team are/is, gotten, just/yet)',
+    group: 'grammar',
+    emoji: '🗺️',
+  },
+  'en-c22-uk-us-lexis': {
+    label: 'UK vs US false friends (table, quite, homely)',
+    group: 'grammar',
+    emoji: '🔀',
+  },
+  'en-c22-proverb-grammar': {
+    label: 'Elliptical proverbs (Easy come, easy go; Waste not)',
+    group: 'grammar',
+    emoji: '📜',
+  },
+  'en-c22-cultural-allusions': {
+    label: 'Achilles’ heel, Pandora’s box, catch-22, Pyrrhic victory',
+    group: 'grammar',
+    emoji: '🏺',
+  },
+  'en-c22-logical-connectors': {
+    label: 'ergo, vis-à-vis, a priori, ipso facto, conversely',
+    group: 'grammar',
+    emoji: '🧠',
+  },
+  'en-c22-counterfactual-chains': {
+    label: 'Even had …, Were it to have …, What if … were to …',
+    group: 'grammar',
+    emoji: '⛓️',
+  },
+  'en-c22-sensory-modifiers': {
+    label: 'painstakingly crafted, hauntingly evocative, richly textured',
+    group: 'grammar',
+    emoji: '🎨',
+  },
+  'en-c22-participle-adjectives-c2': {
+    label: 'awe-inspiring, much-vaunted, hard-won, ill-fated',
+    group: 'grammar',
+    emoji: '✨',
+  },
+  'en-c22-complex-clauses-c2': {
+    label: 'however daunting it may seem, whatever the cost, whoever',
+    group: 'grammar',
+    emoji: '🌍',
+  },
+  'en-c22-precision-quantifiers': {
+    label: 'a fraction of, upwards of, scarcely any, all but',
+    group: 'grammar',
+    emoji: '📊',
+  },
+  'en-c22-nuance-particles': {
+    label: 'incidentally, admittedly, mind you, if anything, for all that',
+    group: 'grammar',
+    emoji: '🎚️',
+  },
+  'en-c22-c2-synthesis': {
+    label: 'like/as, fewer/less, lie/lay, imply/infer, comprise',
+    group: 'grammar',
+    emoji: '🏆',
+  },
   // grammar points – French B1.1, unit 2
   'fr-b11-imparfait-pc': { label: 'Imparfait or passé composé?', group: 'grammar', emoji: '🎞️' },
   'fr-b11-narration': { label: 'Connectors of a story', group: 'grammar', emoji: '📖' },
