@@ -80,6 +80,7 @@ function SceneView({
       index={seq.index}
       total={seq.total}
       title={scene.title}
+      onSkip={done ? undefined : () => seq.answerAndAdvance(false)}
       footer={
         done && seq.phase === 'feedback' ? (
           <FeedbackFooter

@@ -43,6 +43,10 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
     setVerdict(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
   const insert = (ch: string) => {
     setTyped((v) => v + ch);
     inputRef.current?.focus();
@@ -55,6 +59,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.spell')}
+      onSkip={verdict ? undefined : skip}
       footer={
         verdict ? (
           <FeedbackFooter

@@ -28,6 +28,10 @@ export function Listen({ config, seed, onFinish }: GameProps<'listen'>) {
     setPicked(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
   const correct = picked === q.answer;
 
   return (
@@ -35,6 +39,7 @@ export function Listen({ config, seed, onFinish }: GameProps<'listen'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.listen')}
+      onSkip={seq.phase === 'answering' ? skip : undefined}
       footer={
         seq.phase === 'feedback' ? (
           <FeedbackFooter

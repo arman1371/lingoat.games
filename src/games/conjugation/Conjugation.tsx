@@ -31,12 +31,17 @@ export function Conjugation({ config, seed, onFinish }: GameProps<'conjugation'>
     setOverall(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
 
   return (
     <GameFrame
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.conjugation')}
+      onSkip={overall ? undefined : skip}
       footer={
         overall ? (
           <FeedbackFooter

@@ -13,6 +13,8 @@ interface FrameProps {
   title?: string;
   children: ReactNode;
   footer?: ReactNode;
+  /** Offers a Skip button; leave it out once the question is answered. */
+  onSkip?: () => void;
 }
 
 /**
@@ -22,7 +24,7 @@ interface FrameProps {
  * a table) scrolls behind it. The "3 / 8" counter
  * is only for screen readers; sighted learners see the bar.
  */
-export function GameFrame({ index, total, title, children, footer }: FrameProps) {
+export function GameFrame({ index, total, title, children, footer, onSkip }: FrameProps) {
   const slot = useContext(ProgressSlotContext);
   const bar = (
     <>
@@ -40,8 +42,16 @@ export function GameFrame({ index, total, title, children, footer }: FrameProps)
       {slot ? createPortal(bar, slot) : <div className="pb-2">{bar}</div>}
       <div className="flex flex-1 flex-col gap-4 pb-4 pt-2">{children}</div>
       {/* a feedback panel in here pulls this padding back so its tint reaches the screen edges */}
-      {footer ? (
+      {footer || onSkip ? (
         <div className="sticky bottom-0 z-10 bg-bg pb-[max(1rem,env(safe-area-inset-bottom))] pt-3">
+          {/* at the end and above the main button, so a double tap on Continue cannot hit it */}
+          {onSkip ? (
+            <div className="flex justify-end">
+              <Button variant="ghost" onClick={onSkip} data-testid="skip">
+                {t('common.skip')}
+              </Button>
+            </div>
+          ) : null}
           {footer}
         </div>
       ) : null}

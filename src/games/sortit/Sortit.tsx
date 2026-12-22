@@ -128,6 +128,10 @@ export function Sortit({ config, seed, onFinish }: GameProps<'sortit'>) {
     setChosen(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
   useNumberKeys(config.buckets.length, !locked, (i) => choose(config.buckets[i]!.id));
   const onDragEnd = ({ over }: DragEndEvent) => {
     if (over) choose(String(over.id));
@@ -138,6 +142,7 @@ export function Sortit({ config, seed, onFinish }: GameProps<'sortit'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.sortit')}
+      onSkip={locked ? undefined : skip}
       footer={
         locked ? (
           <FeedbackFooter

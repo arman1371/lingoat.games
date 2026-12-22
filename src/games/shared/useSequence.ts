@@ -75,5 +75,18 @@ export function useSequence<T extends { id: string }>(
     [record, advance, sounds, playAnswerSound],
   );
 
-  return { item, index, total: order.length, phase, isLast, answer, advance, answerAndAdvance };
+  /** Counts the item as a mistake without a sound; follow with `advance`. */
+  const skip = useCallback(() => record(false), [record]);
+
+  return {
+    item,
+    index,
+    total: order.length,
+    phase,
+    isLast,
+    answer,
+    advance,
+    answerAndAdvance,
+    skip,
+  };
 }
