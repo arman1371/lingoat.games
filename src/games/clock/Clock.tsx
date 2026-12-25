@@ -34,6 +34,10 @@ export function ClockMaster({ config, seed, onFinish }: GameProps<'clock'>) {
     setSet({ hour: 12, minute: 0 });
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
 
   const finishRead = (option: string) => {
     if (picked !== null) return;
@@ -52,6 +56,7 @@ export function ClockMaster({ config, seed, onFinish }: GameProps<'clock'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.clock')}
+      onSkip={verdict !== null ? undefined : skip}
       footer={
         verdict !== null ? (
           <FeedbackFooter

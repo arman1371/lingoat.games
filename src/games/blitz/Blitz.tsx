@@ -96,6 +96,15 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
     else setIndex(index + 1);
   };
 
+  const skip = () => {
+    if (finished.current) return;
+    verdicts.current.set(statement.id, false);
+    setCombo(0);
+    setFlash(null);
+    if (index + 1 >= order.length) finish();
+    else setIndex(index + 1);
+  };
+
   return (
     <section
       className="mx-auto flex w-full max-w-2xl flex-col gap-5"
@@ -124,6 +133,9 @@ export function Blitz({ config, seed, onFinish }: GameProps<'blitz'>) {
           {t('game.blitz.correct')}
         </Button>
       </div>
+      <Button variant="ghost" className="self-end" onClick={skip} data-testid="skip">
+        {t('common.skip')}
+      </Button>
       <p
         role="status"
         aria-live="polite"

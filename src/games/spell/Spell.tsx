@@ -3,14 +3,14 @@ import { Button } from '@/components/ui/Button';
 import { SpeakButton } from '@/components/ui/SpeakButton';
 import { UmlautKeyboard } from '@/components/ui/UmlautKeyboard';
 import { WordImage } from '@/components/WordImage';
-import { checkAnswer, checkNumeric, type AnswerVerdict } from '@/lib/answer-check';
+import type { AnswerVerdict } from '@/lib/answer-check';
 import { ttsSupported } from '@/lib/tts';
 import { t } from '@/i18n';
 import { FeedbackFooter, GameFrame, verdictTitle } from '../shared/GameFrame';
 import { useAutoSpeak } from '../shared/useAutoSpeak';
 import { useSequence } from '../shared/useSequence';
 import type { GameProps } from '../types';
-import { scrambleForItem } from './logic';
+import { gradeSpelling, scrambleForItem } from './logic';
 
 export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
   const seq = useSequence(config.items, seed, onFinish);
@@ -33,7 +33,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
 
   const check = () => {
     if (verdict) return;
-    const v = item.numeric ? checkNumeric(current, item.answer) : checkAnswer(current, item.answer);
+    const v = gradeSpelling(current, item);
     setVerdict(v);
     seq.answer(v !== 'wrong');
   };
@@ -42,6 +42,10 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
     setPicked([]);
     setVerdict(null);
     seq.advance();
+  };
+  const skip = () => {
+    seq.skip();
+    next();
   };
   const insert = (ch: string) => {
     setTyped((v) => v + ch);
@@ -55,6 +59,7 @@ export function Spell({ config, seed, onFinish }: GameProps<'spell'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.spell')}
+      onSkip={verdict ? undefined : skip}
       footer={
         verdict ? (
           <FeedbackFooter

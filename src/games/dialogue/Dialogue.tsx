@@ -42,6 +42,13 @@ function SceneView({
   useSpeakSentence(latestNpcText(lines));
   const done = pending >= scene.turns.length;
   const sceneCorrect = wrongPicks.length === 0;
+  const feedback = sceneCorrect
+    ? { kind: 'correct' as const, title: t('game.dialogue.perfect'), detail: null }
+    : {
+        kind: 'almost' as const,
+        title: t('game.dialogue.finished'),
+        detail: <p>{t('game.dialogue.retryLater')}</p>,
+      };
 
   const current = !done ? scene.turns[pending] : undefined;
   const youTurn = current?.kind === 'you' ? current : undefined;
@@ -80,15 +87,10 @@ function SceneView({
       index={seq.index}
       total={seq.total}
       title={scene.title}
+      onSkip={done ? undefined : () => seq.answerAndAdvance(false)}
       footer={
         done && seq.phase === 'feedback' ? (
-          <FeedbackFooter
-            kind={sceneCorrect ? 'correct' : 'almost'}
-            title={t(sceneCorrect ? 'game.dialogue.perfect' : 'game.dialogue.finished')}
-            detail={sceneCorrect ? null : <p>{t('game.dialogue.retryLater')}</p>}
-            isLast={seq.isLast}
-            onNext={seq.advance}
-          />
+          <FeedbackFooter {...feedback} isLast={seq.isLast} onNext={seq.advance} />
         ) : null
       }
     >

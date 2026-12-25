@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { SpeakButton } from '@/components/ui/SpeakButton';
 import { ttsSupported } from '@/lib/tts';
 import { t } from '@/i18n';
@@ -8,33 +8,25 @@ import { shuffledOptions } from '../shared/choices';
 import { useAutoSpeak } from '../shared/useAutoSpeak';
 import { MistakeHint } from '../shared/MistakeHint';
 import { mistakeWhy } from '../shared/hints';
+import { useChoiceAnswer } from '../shared/useChoiceAnswer';
 import { useSequence } from '../shared/useSequence';
 import type { GameProps } from '../types';
 
 export function Listen({ config, seed, onFinish }: GameProps<'listen'>) {
   const seq = useSequence(config.items, seed, onFinish);
   const q = seq.item;
-  const [picked, setPicked] = useState<string | null>(null);
   const options = useMemo(() => shuffledOptions(q.options, seed, q.id), [q, seed]);
   useAutoSpeak(q.speak);
   const canSpeak = ttsSupported();
 
-  const select = (option: string) => {
-    if (picked !== null) return;
-    setPicked(option);
-    seq.answer(option === q.answer);
-  };
-  const next = () => {
-    setPicked(null);
-    seq.advance();
-  };
-  const correct = picked === q.answer;
+  const { picked, correct, select, next, onSkip } = useChoiceAnswer(seq, q.answer);
 
   return (
     <GameFrame
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.listen')}
+      onSkip={onSkip}
       footer={
         seq.phase === 'feedback' ? (
           <FeedbackFooter

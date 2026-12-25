@@ -21,6 +21,16 @@ const REPRESENTATIVE: [engine: string, activityId: string][] = [
   ['market', 'a1-1-einkaufen-market-bakery'],
 ];
 
+test('a question can be skipped: it counts as a mistake', async ({ page }) => {
+  const quiz = activity('a1-1-hallo-time-of-day');
+  if (quiz.gameType !== 'quiz') throw new Error('expected quiz');
+  await page.goto(`/play/${quiz.id}?seed=${SEED}`);
+  await page.getByTestId('start').click();
+  for (let n = 0; n < quiz.config.questions.length; n++) await page.getByTestId('skip').click();
+  await expect(page.getByTestId('accuracy')).toHaveText('0% correct');
+  await expect(page.getByTestId('mistakes-note')).toBeVisible();
+});
+
 test.describe('game engines', () => {
   test.beforeEach(async ({ page }) => {
     await captureSpeech(page);

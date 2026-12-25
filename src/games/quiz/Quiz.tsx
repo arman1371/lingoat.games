@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { SpeakButton } from '@/components/ui/SpeakButton';
 import { WordImage } from '@/components/WordImage';
 import { ChoiceList } from '../shared/ChoiceList';
@@ -8,6 +8,7 @@ import { MistakeHint } from '../shared/MistakeHint';
 import { NounArticle } from '../shared/NounArticle';
 import { SentenceNouns } from '../shared/SentenceNouns';
 import { mistakeWhy } from '../shared/hints';
+import { useChoiceAnswer } from '../shared/useChoiceAnswer';
 import { useSequence } from '../shared/useSequence';
 import type { GameProps } from '../types';
 import { t } from '@/i18n';
@@ -15,25 +16,16 @@ import { t } from '@/i18n';
 export function Quiz({ config, seed, onFinish }: GameProps<'quiz'>) {
   const seq = useSequence(config.questions, seed, onFinish);
   const q = seq.item;
-  const [picked, setPicked] = useState<string | null>(null);
   const options = useMemo(() => shuffledOptions(q.options, seed, q.id), [q, seed]);
 
-  const select = (option: string) => {
-    if (picked !== null) return;
-    setPicked(option);
-    seq.answer(option === q.answer);
-  };
-  const next = () => {
-    setPicked(null);
-    seq.advance();
-  };
-  const correct = picked === q.answer;
+  const { picked, correct, select, next, onSkip } = useChoiceAnswer(seq, q.answer);
 
   return (
     <GameFrame
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.quiz')}
+      onSkip={onSkip}
       footer={
         seq.phase === 'feedback' ? (
           <FeedbackFooter

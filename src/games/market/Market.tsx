@@ -54,12 +54,17 @@ export function Market({ config, seed, onFinish }: GameProps<'market'>) {
     setDone(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
 
   return (
     <GameFrame
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.market')}
+      onSkip={done ? undefined : skip}
       footer={
         done ? (
           <FeedbackFooter

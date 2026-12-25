@@ -41,6 +41,10 @@ export function Gapfill({ config, seed, onFinish }: GameProps<'gapfill'>) {
     setVerdict(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
 
   const shown = options ? (picked ?? '…') : null;
 
@@ -49,6 +53,7 @@ export function Gapfill({ config, seed, onFinish }: GameProps<'gapfill'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.gapfill')}
+      onSkip={verdict ? undefined : skip}
       footer={
         verdict ? (
           <FeedbackFooter

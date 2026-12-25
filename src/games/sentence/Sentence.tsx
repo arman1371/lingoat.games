@@ -76,6 +76,10 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
     setVerdict(null);
     seq.advance();
   };
+  const skip = () => {
+    seq.skip();
+    next();
+  };
   const onDragEnd = ({ active, over }: DragEndEvent) => {
     if (!over || active.id === over.id) return;
     setPlaced((p) => moveItem(p, p.indexOf(String(active.id)), p.indexOf(String(over.id))));
@@ -87,6 +91,7 @@ export function Sentence({ config, seed, onFinish }: GameProps<'sentence'>) {
       index={seq.index}
       total={seq.total}
       title={t('gameTypes.sentence')}
+      onSkip={verdict ? undefined : skip}
       footer={
         verdict ? (
           <FeedbackFooter
