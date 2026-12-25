@@ -24,7 +24,7 @@ interface FrameProps {
  * a table) scrolls behind it. The "3 / 8" counter
  * is only for screen readers; sighted learners see the bar.
  */
-export function GameFrame({ index, total, title, children, footer, onSkip }: FrameProps) {
+export function GameFrame({ index, total, title, children, footer, onSkip }: Readonly<FrameProps>) {
   const slot = useContext(ProgressSlotContext);
   const bar = (
     <>
