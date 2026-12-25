@@ -14,6 +14,9 @@
    to move to another device, Profile → Export/Import saves and loads one versioned JSON file
    (`src/lib/progressTransfer.ts`). Import validates the file with zod; the learner then chooses Merge ("best of both":
    XP, stars, accuracy and plays never go down; the default) or Replace (exact copy of the file).
+   The same JSON also travels by QR code, offline: "Send with QR codes" shows a looping sequence of codes, "Scan QR codes"
+   reads them with the camera (`src/lib/qrTransfer.ts`: gzip, base64url, frames `LGQ1|id|i|n|chunk`; the result goes
+   through `parseImport`, so the confirm dialog and validation are shared). `jsqr` and `qrcode-generator` load lazily.
    Settings always come from the file. Bump
    `TRANSFER_VERSION` when the file shape changes.
 5. **One language per page.** `src/content/languages.ts` lists the languages (`de`, `fr`, `en`). German is the default and
