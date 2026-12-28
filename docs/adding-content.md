@@ -1,8 +1,8 @@
 # Adding content
 
-## A new level (e.g. B2.2)
+## A new level
 
-A1.2 (`src/content/a1-2/`), A2.1 (`src/content/a2-1/`), A2.2 (`src/content/a2-2/`), B1.1 (`src/content/b1-1/`), B1.2 (`src/content/b1-2/`), B2.1 (`src/content/b2-1/`), B2.2 (`src/content/b2-2/`) and C1.1 (`src/content/c1-1/`) are the worked examples:
+A1.2 (`src/content/a1-2/`), A2.1 (`src/content/a2-1/`), A2.2 (`src/content/a2-2/`), B1.1 (`src/content/b1-1/`), B1.2 (`src/content/b1-2/`), B2.1 (`src/content/b2-1/`), B2.2 (`src/content/b2-2/`) and C1.1 (`src/content/c1-1/`) are the worked examples (C1.2, C2.1 and C2.2 follow the same pattern):
 one file per unit, plus `index.ts`. A2.1 re-exports the A1.2 authoring helpers from `a2-1/helpers.ts` and only
 adds `unit21` and `reflexiveTable`; A2.2 does the same from `a2-2/helpers.ts` and adds `unit22`, `k2Table`
 (Konjunktiv II), `passiveTable`, `reflexiveDativeTable` and `adjGap` (adjective endings generated from
@@ -11,17 +11,19 @@ adds `unit21` and `reflexiveTable`; A2.2 does the same from `a2-2/helpers.ts` an
 `passiveModalTable` (muss … gemacht werden). B1.2 (`b1-2/helpers.ts`) adds `unitB12`, `passivePastTable` / `passivePerfektTable` and `hint` (attaches `why` and `lesson` to an item). B2.1 (`b2-1/helpers.ts`) adds `unitB21`, `statePassiveTable` (Zustandspassiv), `futur2Table` and `k1Table` (Konjunktiv I). B2.2 (`b2-2/helpers.ts`) adds only `unitB22` and re-uses `k1Table`. C1.1 (`c1-1/helpers.ts`) re-exports the B1.1 helpers and adds `unitC11`, `lx` (attaches a mini lesson to one item, for mixed challenge quizzes) and its own `k1Table` / `k1PerfectTable` (forms from `src/lib/german/konjunktiv1.ts`). Copy the helpers file of the latest level as the starting point.
 
 **Integrity between levels:** before writing a level, map its syllabus against the units that exist (see
-`docs/a2-2-coverage.md`, `docs/b1-1-coverage.md`, `docs/b1-2-coverage.md`, `docs/b2-1-coverage.md`, `docs/b2-2-coverage.md` and `docs/c1-1-coverage.md`, which also lists the course books and exam documents the
+`docs/a2-2-coverage.md`, `docs/b1-1-coverage.md`, `docs/b1-2-coverage.md`, `docs/b2-1-coverage.md`, `docs/b2-2-coverage.md`, `docs/c1-1-coverage.md`, `docs/c1-2-coverage.md`, `docs/c2-1-coverage.md` and `docs/c2-2-coverage.md`; `docs/c1-1-coverage.md` also lists the course books and exam documents the
 unit list was researched from): what is new, what extends an earlier topic and what is only reviewed. A level's
 `content.test.ts` should also check that its word cards do not repeat vocabulary from earlier levels
 (`REVIEW_WORDS` lists the deliberate exceptions).
 
-1. Create `src/content/b1-1/` with `index.ts` that default-exports a `LevelContent`
+German has every CEFR level, so these steps are for a level of a new course (or a rebuild).
+
+1. Create `src/content/<level-id>/` with `index.ts` that default-exports a `LevelContent`
    (copy the shape of `src/content/a1-2/index.ts`) and one file per unit (`u1-….ts`).
-   Unit and activity ids are prefixed with the level id (`b1-1-…`); units pass `levelId: 'b1-1'`
+   Unit and activity ids are prefixed with the level id (`b1-1-…` for B1.1); units pass `levelId: 'b1-1'`
    (`unit22()` in `a2-2/helpers.ts` shows how – copy or generalise it).
 2. In `src/content/levels.ts` change the entry to `status: 'available'` and add
-   `load: () => import('./b1-1')`, then add the next "coming soon" level.
+   `load: () => import('./<level-id>')`.
 3. Add two three-line test files that reuse the shared harnesses:
    - `content.test.ts` → `describeLevelContent('B1.1', content, 'b1-1')` (`src/test/contentSuite.ts`: schema,
      unique ids, canonical tags, unit shape, distinguishable items, level prefix),
@@ -61,8 +63,8 @@ two shared test harnesses (`content.test.ts`, `playability.test.tsx`), plus Fren
 - Conjugation tables use the six French persons (`je, tu, il/elle/on, nous, vous, ils/elles`, `src/lib/persons.ts`);
   generate the forms with `conjugateFr` / `reflexiveFr` (`src/lib/french`, irregular verbs from a table, regular -er and
   -ir verbs with the usual spelling changes) through `frTable` in `fr-a1-1/helpers.ts`. A table is written in one
-  language's persons only (the schema checks it). The clock and market engines still depend on German helpers and need a
-  French counterpart before a unit can use them.
+  language's persons only (the schema checks it). The clock and market engines speak times and prices in the course
+  language through `src/lib/spoken.ts`.
 - Other French levels (`fr-b2-2`) follow the same layout. Their tags and lessons carry a level prefix (`fr-b22-…`) so parallel
   threads do not clash; tenses other than the present are written out by hand in conjugation tables.
 - Later French levels add their own helpers in `<level>/helpers.ts`: French B1.1 (`fr-b1-1/helpers.ts`) has `subjTable` (present subjunctive from `subjunctiveFr`, `src/lib/french/subjunctive.ts`), `pqpTable` (plus-que-parfait) and `condTable` (conditional), both from `src/lib/french/moreTenses.ts`. Every unit of a French level ships its mini lessons (`lessons.ts`) **and** full lessons (`src/content/grammar/<level>.ts`) in the same PR, because the grammar test needs a full lesson for every `fr-` mini lesson. See `docs/fr-b1-1-coverage.md`.
@@ -115,10 +117,10 @@ Order = guided path order (easy → hard). Aim for vocabulary → listening/spel
 
 ## Persian explanations
 
-Whenever you add or change an English string of a German level (`en`, `translation`, `hint`, `why`, `explanation`,
+Whenever you add or change an English string of a German or French level (`en`, `translation`, `hint`, `why`, `explanation`,
 unit text, activity titles/descriptions, custom prompts and options), add or update its entry in `src/content/fa/<level>.ts`.
 `npx vitest run src/content/fa` lists what is missing (`translates every English string of the level`) and what is stale.
-Keep German words and examples in Latin script inside the Persian sentence, keep `**bold**`/`___`/emoji, and give strings
+Keep German and French words and examples in Latin script inside the Persian sentence, keep `**bold**`/`___`/emoji, and give strings
 that must stay different different Persian text (answer options must stay unique). Mini lessons live in
 `src/content/fa/lessons.ts`. Grammar lessons (`src/content/fa/grammar-<level>.ts`) are keyed by `hashText(English)`: list the
 English sentences of a level's topics with their hashes (walk `GRAMMAR_TOPICS` like `grammarStrings` in `fa.test.ts`), write
@@ -164,7 +166,7 @@ typical mistakes and examples. Full lessons are written once per topic and linke
 3. `src/games/<engine>/<Engine>.tsx` implementing `GameProps<'x'>` (use `useSequence` + `GameFrame`), with
    `logic.ts` for anything non-trivial.
 4. Register it in `src/games/registry.ts` (lazy import + help text) and `GAME_TYPE_LABELS` in `src/lib/filters.ts`.
-5. Tests: `logic.test.ts`, `<Engine>.test.tsx`, a solver in `src/content/a1-1/playability.test.tsx`
+5. Tests: `logic.test.ts`, `<Engine>.test.tsx`, a solver in `src/test/playability.tsx`
    and `e2e/helpers.ts`, and an entry in `e2e/games.spec.ts`.
 
 ## Writing good German content

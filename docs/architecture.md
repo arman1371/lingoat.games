@@ -5,8 +5,8 @@
 1. **Content is data, engines are generic.** A game is `{ gameType, config, tags, difficulty, … }`.
    The engine for `gameType` renders any config of that type.
 2. **Levels are lazy content packs.** `src/content/levels.ts` lists levels; each `available` level has a
-   `load()` that dynamically imports its pack (own chunk). A1.1, A1.2, A2.1, A2.2, B1.1, B1.2, B2.1, B2.2 and C1.1 are available; C1.2 is
-   already in the catalogue as "coming soon".
+   `load()` that dynamically imports its pack (own chunk). Every level of every course, A1.1 to C2.2, is
+   available; an entry with `status: 'coming-soon'` and no `load()` would be listed without content.
 3. **Everything is deterministic with a seed.** `?seed=` drives all shuffles and distractors
    (`src/lib/rng.ts`), which makes bugs reproducible and e2e tests stable.
 4. **Local-first.** Progress/settings are zustand stores persisted through `ProgressRepository`
@@ -103,7 +103,7 @@ files) for every verdict. Dialogue (a cue per reply), blitz and memory call `use
 dialogue and self-graded flashcards pass `sounds: false` to `useSequence`. The "Sound effects" setting mutes
 them.
 
-Speech: `src/lib/tts.ts` wraps the browser voice (de-DE); every `speak()` cancels the previous utterance.
+Speech: `src/lib/tts.ts` wraps the browser voice (the course language's `bcp47`); every `speak()` cancels the previous utterance.
 Listening engines use `useAutoSpeak`; the other engines use `useSentenceSpeech`. Both sit behind the single
 "Read aloud automatically" setting (`autoSpeak`, default on; v1 also had `speakSentences`, merged in the
 store migration). `useSentenceSpeech`: gap fill reads
@@ -138,25 +138,25 @@ dictionary is complete with matching `{placeholders}`.
 
 Write layout with logical Tailwind classes (`ms-`/`me-`/`ps-`/`pe-`/`start-`/`end-`/`text-start`), not `ml-`/`pr-`/
 `left-`/`text-left`, so right-to-left works. Keep physical classes only for safe-area insets. Arrow icons mirror
-themselves (`Icon`). German and French text stays left-to-right (`:lang(de)`/`:lang(fr)` in `index.css`).
+themselves (`Icon`). Learned-language text stays left-to-right (`:lang(de)`/`:lang(en)`/`:lang(fr)` in `index.css`).
 
-### Persian explanations in the German course
+### Persian explanations in the German and French courses
 
-The German level packs are written in English (meanings, hints, explanations, grammar). When the app language is Persian
+The German and French level packs are written in English (meanings, hints, explanations, grammar). When the app language is Persian
 the same content is shown in Persian by an overlay, not a second copy: `src/content/fa/<level>.ts` is a dictionary
 English string → Persian string, and `translateDeep` (`src/content/fa/translate.ts`) replaces every string found in it.
-`ContentProvider` applies it when a German level loads and again when the language changes. A level also uses the packs of
-the levels before it (the same English word keeps its meaning) and may override them (`orange` the colour). Entries with
+`ContentProvider` applies it when a level loads and again when the language changes. A level also uses the packs of
+the earlier levels of its language (the same English word keeps its meaning) and may override them (`orange` the colour). Entries with
 `{1}`, `{2}` are templates for generated families of strings (`Plural: {1}`, `Type what you hear ({1})`, the shared
-`common.ts`). German text is never translated: id-like fields are skipped and a test fails if an entry would rewrite a
+`common.ts`). Learned-language text is never translated: id-like fields are skipped and a test fails if an entry would rewrite a
 German word (identical German/English words such as `April` stay as they are).
 
 Grammar lessons and unit notes use the same `translateDeep`, but their packs (`src/content/fa/grammar-<level>.ts`, listed in
 `GRAMMAR_DICTS`) are keyed by `hashText(English)` – a 7-character hash – instead of the English text, because the lesson
 paragraphs are long; the generated files keep the English as a comment above each entry. `src/content/grammar/load.ts`
 builds a translated copy of the lessons for Persian users. The mini lessons shown after a mistake use
-`src/content/fa/lessons.ts` via `useLessons`. Covered: every German level (A1.1 – C2.2), all grammar lessons and unit notes.
-Anything without an entry (levels without a pack, French) falls back to English. `src/content/fa/fa.test.ts` checks that
+`src/content/fa/lessons.ts` via `useLessons`. Covered: every German and French level (A1.1 – C2.2), their grammar lessons and unit notes.
+Anything without an entry falls back to English; the English course needs no overlay (it is written in Persian). `src/content/fa/fa.test.ts` checks that
 every pack covers its level, has no stale entries and keeps the translated level valid.
 
 ## Tags and filters
@@ -172,6 +172,6 @@ topic, grammar, game type, difficulty, duration + free text. Within a facet opti
 - `src/content/**`: schema, ids, tags and **playability** – every activity is solved through the real engine.
   Both checks are shared harnesses (`src/test/contentSuite.ts`, `src/test/playability.tsx`) that each level
   pack calls with its content.
-- `src/pages/pages.test.tsx`: whole app in jsdom with the real A1.1 to C1.1 content.
+- `src/pages/pages.test.tsx`: whole app in jsdom with the real German content.
 - `e2e/`: Playwright on desktop + mobile: all engines, navigation, filters, persistence, review, keyboard, axe;
-  `e2e/a1-2.spec.ts`, `e2e/a2-1.spec.ts`, `e2e/a2-2.spec.ts`, `e2e/b1-1.spec.ts`, `e2e/b1-2.spec.ts`, `e2e/b2-1.spec.ts`, `e2e/b2-2.spec.ts` and `e2e/c1-1.spec.ts` cover the level navigation, the level facet and one activity per engine and unit.
+  each level also has its own spec (`e2e/<level>.spec.ts`, plus `fr-*` and `en-*`).

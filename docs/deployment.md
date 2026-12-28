@@ -1,11 +1,12 @@
 # Deployment
 
-## Recommendation: Cloudflare Pages
+## Hosting: Cloudflare Workers
 
-The app is a static single-page app (Vite build in `dist/`), so any static host works. For _personal use
-on a free plan, with room to grow_, Cloudflare Pages is the best fit:
+The app is a static single-page app (Vite build in `dist/`), so any static host works. lingoat.games runs on
+Cloudflare Workers with static assets (`wrangler.jsonc`): free static hosting, plus a Worker on the same domain for
+word photos (R2) and problem reports (Durable Object). The hosts compared when choosing:
 
-|                       | Cloudflare Pages                                                                           | Vercel (Hobby)                            | Netlify (Free)              | Render (Static)                 |
+|                       | Cloudflare                                                                                 | Vercel (Hobby)                            | Netlify (Free)              | Render (Static)                 |
 | --------------------- | ------------------------------------------------------------------------------------------ | ----------------------------------------- | --------------------------- | ------------------------------- |
 | Static hosting        | ✅ unlimited bandwidth                                                                     | ✅ 100 GB/mo                              | ✅ 100 GB/mo, 300 build min | ✅ 100 GB/mo                    |
 | Preview per branch/PR | ✅                                                                                         | ✅                                        | ✅                          | ✅                              |
