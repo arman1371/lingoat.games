@@ -2,7 +2,8 @@
 
 The full grammar lessons (`src/content/grammar/`) are written in our own words. Every rule was checked against the
 pages below, which were fetched and read while writing; the same list is kept with each topic (`sources`, not shown
-on the lesson page). The German content has **not yet been reviewed by a native speaker**.
+on the lesson page). The German content has **not yet been reviewed by a native speaker**. The English lessons
+(`src/content/grammar/en-*.ts`) list their sources per topic and have no overview here yet.
 
 Forms in tables are generated from `src/lib/german` where possible (articles, conjugation, Präteritum, Konjunktiv II,
 ordinals), so they are covered by the unit tests of those helpers.

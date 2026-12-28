@@ -1,6 +1,7 @@
 # Word photos
 
-Words that name a concrete thing show a photo next to the German word in flashcards, the "What is this?"
+Words that name a concrete thing show a photo next to the German word (the French and English courses have no
+photos yet) in flashcards, the "What is this?"
 quiz and spelling. **Every word keeps its emoji**: the photo is drawn on top of it and only stays when it loads,
 so a word without a photo, a failed download or being offline all look like before (Penpot component
 "Word Image": Photo / Emoji fallback / Loading).

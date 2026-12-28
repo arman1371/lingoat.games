@@ -1,9 +1,6 @@
 import { DEFAULT_LANGUAGE, type LanguageId } from './languages';
 import type { LevelMeta } from './schema';
 
-/** French is on its way: A1.1 is the pilot, the other CEFR half-levels are listed without content. */
-const FRENCH_COMING_SOON: LevelMeta[] = [];
-
 /** CEFR order of the French levels, so a level that becomes available stays in its place. */
 const FRENCH_ORDER = [
   'a1-1',
@@ -120,7 +117,6 @@ const FRENCH_LEVELS: LevelMeta[] = (
       status: 'available',
       load: () => import('./fr-c1-1'),
     },
-    ...FRENCH_COMING_SOON,
     {
       language: 'fr',
       id: 'fr-c2-2',

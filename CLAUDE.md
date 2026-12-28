@@ -1,7 +1,7 @@
 # Lingoat – notes for Claude
 
-Vite + React 19 + TypeScript + Tailwind 4 SPA with games for learning German (A1.1, A1.2, A2.1, A2.2, B1.1, B1.2, B2.1 and B2.2 done; later levels are
-content packs). Read `docs/architecture.md` and `docs/adding-content.md` before changing structure.
+Vite + React 19 + TypeScript + Tailwind 4 SPA with games for learning German, French and English (English is offered
+to Persian speakers only). All three courses run from A1.1 to C2.2; each level is a content pack. Read `docs/architecture.md` and `docs/adding-content.md` before changing structure.
 
 ## Rules of this repo
 
@@ -9,7 +9,7 @@ content packs). Read `docs/architecture.md` and `docs/adding-content.md` before 
   component test, playability solver, e2e entry.
 - Content is data validated by zod (`src/content/schema.ts`); only tags from `src/content/tags.ts`.
 - Randomness only through `src/lib/rng.ts` (seeded) – never `Math.random()` inside a game.
-- UI strings go through `t()` (`src/i18n`, one dictionary per UI language, see `docs/architecture.md` → UI languages); German learning
+- UI strings go through `t()` (`src/i18n`, one dictionary per UI language, see `docs/architecture.md` → UI languages); learning
   content stays in `src/content`. Use logical Tailwind classes (`ms-`/`pe-`/`start-`/`text-start`) so right-to-left works.
 - Every bundled font needs its licence file in `public/licenses/fonts/` and an entry in `src/lib/fonts.ts` (OFL: keep the notice).
 - Accessibility is a hard requirement: axe must stay green (`e2e/a11y.spec.ts`), no nested interactive

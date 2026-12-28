@@ -8,11 +8,19 @@
 **[lingoat.games](https://lingoat.games)**: short, focused games that follow the CEFR levels unit by
 unit, run entirely in the browser and need no account.
 
-The first language is **German** (the app currently ships as _Lingoat_). More languages are
-planned; the engines and the content model are built so that a course is data, not code, but the app does
-not support a second language yet (see [Roadmap](#roadmap)).
+The app, _Lingoat_, has three courses, each from **A1.1 to C2.2**: **German**, **French** and **English** (the
+English course is written in Persian and is only offered when the app language is Persian). The app itself is
+available in English and Persian. The engines and the content model are built so that a course is data, not code.
 
 ## What's in it today
+
+| Course                 | Levels      | Units | Games |
+| ---------------------- | ----------- | ----: | ----: |
+| German (`/`)           | A1.1 – C2.2 |   129 | 1,853 |
+| French (`/fr`)         | A1.1 – C2.2 |   117 | 1,712 |
+| English (`/en`, in fa) | A1.1 – C2.2 |    96 | 1,248 |
+
+The German course:
 
 | Level    | Units | Games | Topics (short)                                                               |
 | -------- | ----: | ----: | ---------------------------------------------------------------------------- |
@@ -33,6 +41,8 @@ Unit lists are researched from course books and the CEFR rather than invented; s
 [docs/a2-2-coverage.md](docs/a2-2-coverage.md), [docs/b1-1-coverage.md](docs/b1-1-coverage.md),
 [docs/b1-2-coverage.md](docs/b1-2-coverage.md), [docs/b2-1-coverage.md](docs/b2-1-coverage.md), [docs/b2-2-coverage.md](docs/b2-2-coverage.md),
 [docs/c1-1-coverage.md](docs/c1-1-coverage.md), [docs/c1-2-coverage.md](docs/c1-2-coverage.md), [docs/c2-1-coverage.md](docs/c2-1-coverage.md) and [docs/c2-2-coverage.md](docs/c2-2-coverage.md).
+The French levels have their own notes, `docs/fr-<level>-coverage.md` (for example
+[docs/fr-a1-1-coverage.md](docs/fr-a1-1-coverage.md)).
 
 ### Features
 
@@ -40,12 +50,15 @@ Unit lists are researched from course books and the CEFR rather than invented; s
   sort it (drag & drop), conjugation grid, blitz, dialogue, clock master and market stand.
 - **Guided path or free play**: follow a unit step by step, or filter the library by level, unit, skill,
   topic, grammar point, game type, difficulty and length, and play any filtered list as a queue.
-- **Grammar hints and mini lessons** after a wrong answer, so a mistake explains itself.
+- **Grammar hints and mini lessons** after a wrong answer, so a mistake explains itself, plus full grammar
+  lessons in the Library.
 - **Mistake box**: wrong answers go into a Leitner box and come back for spaced review.
 - **Listening and sound**: speech through the browser's text-to-speech voice, short right/wrong sounds
   (can be muted in Settings).
-- **Local-first and private**: no back end and no account. Progress and settings stay in your browser
-  (`localStorage`).
+- **Local-first and private**: no account and no learner data on a server. Progress (kept separately per course)
+  and settings stay in your browser (`localStorage`) and can be exported to a file and imported on another device.
+- **English or Persian app**, right-to-left included; German and French explanations are translated into Persian.
+- **Report a problem** from any game; it becomes a GitHub issue.
 - **Installable PWA** that works offline, with dark mode and reduced motion.
 - **Accessible**: keyboard path for every game, screen-reader labels and live regions, axe checks in CI.
 
@@ -83,7 +96,7 @@ npm run dev          # http://localhost:5173
 | `npm test`                        | unit + component + content tests (Vitest, jsdom)                         |
 | `npm run test:coverage`           | same with coverage (thresholds enforced)                                 |
 | `npm run test:e2e`                | Playwright on desktop **and** mobile viewports (builds + previews first) |
-| `npm run check`                   | everything above, as in CI                                               |
+| `npm run check`                   | lint, typecheck, unit tests, build and e2e                               |
 | `npm run deploy`                  | build and deploy with Wrangler (needs Cloudflare access)                 |
 
 First e2e run on a fresh machine: `npx playwright install chromium`. In sandboxes that ship their own
@@ -98,16 +111,18 @@ its type. Levels are lazy-loaded content packs, so adding a level never touches 
 ```
 src/
   app/          router, layout, theme, guided-path helpers
-  pages/        Home, Level, Unit, Library, Play, Review, Settings, 404
+  pages/        Home, Level, Unit, Library, Grammar, Play, Review, Notebook, Progress, Settings, Credits, Legal, 404
   components/   UI kit (Button, Chip, Stars, SpeakButton, UmlautKeyboard …) + ActivityCard
   games/        one folder per engine, shared/ building blocks, registry.ts
-  content/      zod schema, canonical tags, levels catalogue, mini lessons, one folder per level
-                (a1-1/, a1-2/, a2-1/, a2-2/, b1-1/, b1-2/, c1-1/, c1-2/)
+  content/      zod schema, canonical tags, languages, levels catalogue, mini lessons, grammar lessons,
+                Persian overlays (fa/), one folder per level (a1-1/ … c2-2/, fr-*/, en-*/)
   lib/          seeded rng, answer checking, filters, spaced repetition, scoring, tts, sfx,
-                german/ (numbers, time, conjugation, articles, adjective endings …)
+                german/, french/, english/ (numbers, time, conjugation …)
   store/        progress + settings stores, storage repository seam
-  i18n/         UI strings (English) + t()
+  i18n/         UI strings (English, Persian) + t()
+  legal/        Impressum, privacy policy and disclaimer texts
   test/         shared test harnesses (content suite, playability solver)
+worker/         Cloudflare Worker: word photos (/img/*) and problem reports (/api/*)
 e2e/            Playwright specs (engines, levels, flows, a11y, keyboard, hints, sounds)
 docs/           architecture, adding content, coverage research, deployment, code quality, problem reports
 ```
@@ -124,7 +139,7 @@ More detail: [docs/architecture.md](docs/architecture.md).
 
 ## Contributing
 
-Contributions are welcome, from fixing a German sentence to adding a level or a new game engine.
+Contributions are welcome, from fixing a sentence to adding a course or a new game engine.
 
 1. Read [docs/architecture.md](docs/architecture.md) and [docs/adding-content.md](docs/adding-content.md).
 2. Create a branch, make your change and run `npm run check` (lint, typecheck, unit tests, build, e2e).
@@ -141,21 +156,15 @@ House rules:
 - Accessibility is a hard requirement: axe must stay green, no nested interactive elements, no
   `autoFocus`, and every game must be playable by keyboard.
 
-**Content review is especially welcome.** The German content has not yet been reviewed by a native speaker,
-so corrections to vocabulary, example sentences and grammar hints are very valuable.
+**Content review is especially welcome.** The German and French content has not yet been reviewed by a native
+speaker, so corrections to vocabulary, example sentences and grammar hints are very valuable.
 
-### Adding a level
+### Adding content
 
-New German levels (B2.2 and up) plug in as content packs: create `src/content/<level>/`, register it in
-`src/content/levels.ts` and add the two shared test files. The step-by-step guide, including how to check
-overlap with earlier levels, is in [docs/adding-content.md](docs/adding-content.md).
-
-### Adding a language
-
-Not supported yet, and help shaping it is welcome. Today the app is German-only by design: there is no
-language dimension in the content schema, routes or level catalogue, text-to-speech uses a German voice,
-and grammar helpers live in `src/lib/german/`. Adding a second language means introducing that dimension
-first; please open an issue to discuss the approach before writing content.
+A level is a content pack: `src/content/<level>/`, registered in `src/content/levels.ts`, plus the two shared
+test files. All three courses are complete from A1.1 to C2.2. A new course also needs an entry in
+`src/content/languages.ts`; please open an issue to discuss it before writing content. The step-by-step guide is
+in [docs/adding-content.md](docs/adding-content.md).
 
 ### Code graph
 
@@ -164,8 +173,7 @@ A workflow refreshes it after every push to `main`; see [docs/graphify.md](docs/
 
 ## Roadmap
 
-- German **B2.2** and later levels
-- Native-speaker review of the German content
+- Native-speaker review of the content
 - Support for more languages
 - Optional progress sync across devices (the storage seam is already there)
 

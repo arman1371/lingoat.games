@@ -1,6 +1,6 @@
 # French A1.1 – syllabus research and plan
 
-French is the second language of Lingoat (pilot). A1.1 is the first half of CEFR A1, the same job A1.1 does for
+French is the second language of Lingoat. A1.1 is the first half of CEFR A1, the same job A1.1 does for
 German: greet people, introduce yourself, numbers, family, likes, food, getting around town. The French content has
 **not yet been reviewed by a native speaker**.
 

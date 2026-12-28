@@ -8,7 +8,7 @@ web
 
 ## Users
 
-Adult self-learners of a foreign language (German and French today) who follow the CEFR levels A1 to C2. They open Lingoat mostly on a phone, in short sessions, often next to a course book or while preparing for an exam. They have no account and do not want one. The UI is in English.
+Adult self-learners of a foreign language (German, French, and English for Persian speakers today) who follow the CEFR levels A1 to C2. They open Lingoat mostly on a phone, in short sessions, often next to a course book or while preparing for an exam. They have no account and do not want one. The UI is in English or Persian.
 
 ## Product Purpose
 
@@ -30,12 +30,12 @@ Lingoat teaches a language through short, focused games that follow the CEFR uni
 
 ## Capabilities and Constraints
 
-- Languages: German (A1.1 to C2.2) and French (A1.1 to C2.2) content packs ship today. README still says German-only; it is stale.
+- Courses: German, French and English (for Persian speakers), each A1.1 to C2.2.
 - Course content is data validated by zod; engines are generic. A new level or language is a content pack, not new engine code.
 - All randomness is seeded (`?seed=`) so bugs and e2e runs are reproducible.
-- UI strings go through `t()` (English only); the language-learning content stays in `src/content`.
+- UI strings go through `t()` (English and Persian); the language-learning content stays in `src/content`.
 - Word photos come only from Pixabay via `scripts/images`; every photo needs a credit; every word keeps its emoji as fallback.
-- Native-speaker review of the German content is still pending (open roadmap item). Optional cross-device progress sync is planned, not built.
+- Native-speaker review of the German and French content is still pending (open roadmap item). Optional cross-device progress sync is planned, not built.
 - Licence of the code is undecided (all rights reserved for now).
 
 ## Brand Commitments
@@ -45,7 +45,7 @@ Lingoat teaches a language through short, focused games that follow the CEFR uni
 
 ## Evidence on Hand
 
-- Real content: about 1,850 German games (README table) plus the French packs under `src/content/fr-*`, with coverage research in `docs/*-coverage.md`.
+- Real content: about 1,850 German, 1,700 French and 1,250 English games (README table), with coverage research in `docs/*-coverage.md`.
 - Image credits manifest at `src/content/images/manifest.json`, legal pages (Impressum, privacy) in `src/legal/legal.ts`.
 - No testimonials, user numbers or learning-outcome studies exist in the repo; do not invent any.
 

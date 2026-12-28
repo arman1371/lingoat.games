@@ -13,7 +13,7 @@ Not legal advice: a careful baseline. German text is binding, English is a court
   "Kontaktformular" link to the Impressum and a paragraph to the privacy policy (§ 7) naming the third party that runs
   the form (Online-Impressum / Clear-Media in the original deployment; a fork with another provider must reword it).
   It is optional and not needed for the pages to count as configured.
-- Texts: `src/legal/legal.ts`. Pages: `src/pages/LegalPage.tsx` at `/impressum`, `/datenschutz` and `/haftungsausschluss` (also under `/fr`).
+- Texts: `src/legal/legal.ts`. Pages: `src/pages/LegalPage.tsx` at `/impressum`, `/datenschutz` and `/haftungsausschluss` (also under `/fr` and `/en`).
 - `/haftungsausschluss` is the AI-content disclaimer and liability limit. It names no operator, so it shows even when the
   operator variables are missing. The footer shows a one-line AI warning that links to it. German law does not allow
   excluding liability for intent, gross negligence, injury to life, body or health, or product liability; the text
